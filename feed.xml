@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GTA 6 PC Port Status — Checksums, DMCA &amp; News Feed</title>
+    <link>https://gta6pcportstatus.com/</link>
+    <description>Public open-data changelog and news dispatches from gta6pcportstatus.com: verified SHA-256 release hashes, malware blocklist alerts, 29-project HTTP/DMCA status updates, and crash-code diagnostics. Zero game files or binaries.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 13 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/czdtech/gta6-pc-port-checksums/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GTA 6 PC Port FPS Benchmarks: GTX 1060 Up to RTX 5090</title>
+      <link>https://gta6pcportstatus.com/news/gta-6-pc-port-fps-benchmarks/</link>
+      <guid isPermaLink="false">gta6pcportstatus:news:gta-6-pc-port-fps-benchmarks</guid>
+      <pubDate>Sun, 13 Dec 2026 20:49:00 GMT</pubDate>
+      <description>Dec 13 GTA 6 PC FPS benchmarks: BuildWatch (Kelvaroq 96% private, VODKA 94%, LarpCity 93%, GIMZZY 93%, JAXE 93%) &amp; actiVIty (#1 clancy-larp 80, #2 vodka 78). (Updated 2026-12-13)</description>
+      <category>News Dispatch</category>
+      <category>Benchmarks</category>
+      <category>fps-benchmarks</category>
+      <category>buildwatch</category>
+      <category>activity</category>
+      <category>vodka</category>
+      <category>larpcity</category>
+    </item>
+    <item>
+      <title>[v22: MiniXS &amp; VILauncher] Added MiniXS v2.1.2 &amp; VILauncher v2.5.0 (29 repos), native /rss.xml, WebGL GPU Detect &amp; Console Parity; kelvaroq/kelvaroq 404</title>
+      <link>https://gta6pcportstatus.com/projects/minixs/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-13:00:v22-minixs-vilauncher</guid>
+      <pubDate>Sun, 13 Dec 2026 18:59:00 GMT</pubDate>
+      <description>Added low-VRAM MiniXS (Androtim/MiniXS, 451★, v2.1.2, 86 HLSL shaders, VIPortLive #3 90.3% &amp; 21,292 verified runs) and VILauncher (dazacode/vilauncher, 1,129★, v2.5.0 NOT A PORT) -&gt; 29 tracked projects. Synced 16h releases (LarpCity Neo neo-t10, LARP-AMD amd-4.7.3, AmericasLauncher v3.2.1, XSEmu v0.7.7, VODKA 7,384★, 0 new DMCA) and confirmed spoofed kelvaroq/kelvaroq removed (HTTP 404; hash stays blocklisted). Enabled native /rss.xml and added WebGL GPU Auto-Detect + Console Hardware Parity.</description>
+      <category>Changelog</category>
+      <category>v22: MiniXS &amp; VILauncher</category>
+    </item>
+    <item>
+      <title>[Kelvaroq &amp; v0.7.0] Added Kelvaroq dossier (DMCA 451, private 96% audit &amp; .7z trojan); VODKA v0.7.0 adds Experimental AMD &amp; Linux</title>
+      <link>https://gta6pcportstatus.com/projects/kelvaroq/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-13:01:kelvaroq-v0-7-0</guid>
+      <pubDate>Sun, 13 Dec 2026 18:58:00 GMT</pubDate>
+      <description>Added Kelvaroq (stellarr-studio/kelvaroq, HTTP 451 Wave 3, private kelvaroq.eu 0.3.1 test 37) as #27 tracked project — debunking unverified BuildWatch #1 (96% / 100% story) hype and blocklisting fake kelvaroq/kelvaroq Kelvaroq-x64.7z trojan. Synced VODKA v0.7.0 (5,600+★, Experimental AMD RDNA 2+ &amp; Linux CLI + vodka-rdna v1.3.0), LARP-AMD amd-4.7.2, Darner v2026.12.12.03, AmericasLauncher v3.0.6, XSEmu v0.7.6 (12 runners), and Gimzzy V4.7.</description>
+      <category>Changelog</category>
+      <category>Kelvaroq &amp; v0.7.0</category>
+    </item>
+    <item>
+      <title>[v1.3.1 &amp; CF DMCA] LarpCity v1.3.1 Final Stable (16.4k★), Neo t9 &amp; reported Take-Two Cloudflare DMCA notice on git.larpcity.xyz</title>
+      <link>https://gta6pcportstatus.com/dmca-takedowns/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-12:02:v1-3-1-cf-dmca</guid>
+      <pubDate>Sat, 12 Dec 2026 18:57:00 GMT</pubDate>
+      <description>LarpCity (larpcity/larp, 16,461+★) shipped v1.3.1 Final Stable (4 platforms incl. first stable Intel Arc B-series; next work moves to v1.4) alongside pure-C++ Neo t9 (443★). Separately, GameGPU &amp; PortWatch reported a Dec 11 Take-Two Cloudflare DMCA notice naming git.larpcity.xyz — all endpoints remain HTTP 200 (0 Wave 4 GitHub notices), though official v1.3.1 binaries publish only on GitHub.</description>
+      <category>Changelog</category>
+      <category>v1.3.1 &amp; CF DMCA</category>
+    </item>
+    <item>
+      <title>[v20 Tools] Launched Exit-Code Decoder, local SHA-256 Verifier, PC Pre-Flight Checker &amp; Build Comparator</title>
+      <link>https://gta6pcportstatus.com/compare/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-11:03:v20-tools</guid>
+      <pubDate>Fri, 11 Dec 2026 18:56:00 GMT</pubDate>
+      <description>Launched four zero-upload browser tools: Exit-Code &amp; Crash-Offset Decoder (/crash-fixes/), local WebCrypto SHA-256 Verifier across 65+ official hashes (/larpcity/, /projects/vodka/, /projects/darner/, /scam-check/), Pre-Flight PC &amp; Runner Checker (/pc-requirements/), and Side-by-Side Build Comparator (/compare/), plus live board filters &amp; shareable status badges.</description>
+      <category>Changelog</category>
+      <category>v20 Tools</category>
+    </item>
+    <item>
+      <title>[Vodka &amp; Dec 11 Sync] Added VODKA v0.5.5 (BuildWatch #1); LarpCity moves to larpcity.xyz (rc.4), AmericasLauncher v2.7.1 &amp; Darner .12.10.05</title>
+      <link>https://gta6pcportstatus.com/projects/vodka/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-11:04:vodka-dec-11-sync</guid>
+      <pubDate>Fri, 11 Dec 2026 18:55:00 GMT</pubDate>
+      <description>Added VODKA (skuza-oss/vodka, 1,976+★, v0.5.5, BuildWatch #1 at 94%, Tauri GUI &amp; ~10s warm start) as #26 tracked repo. LarpCity (15,782+★) moved official releases to larpcity.xyz / git.larpcity.xyz with v1.3.1-rc.4 &amp; Neo t6; Darner hit v2026.12.10.05 (38.7 MB, bundled D3D12); AmericasLauncher v2.7.1 added Vodka source builds; XSEmu v0.7.4 pins 11 runners; Xbox patch 1.0.3.1 / PS5 1.003.001 remains untested.</description>
+      <category>Changelog</category>
+      <category>Vodka &amp; Dec 11 Sync</category>
+    </item>
+    <item>
+      <title>[v1.3.1-rc.3 &amp; Dec 10 Sync] LarpCity v1.3.1-rc.3 (15.3k★), Neo t5, Darner v2026.12.10.03 &amp; AmericasLauncher v2.6.7</title>
+      <link>https://gta6pcportstatus.com/larpcity/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-10:05:v1-3-1-rc-3-dec-10-sync</guid>
+      <pubDate>Thu, 10 Dec 2026 18:54:00 GMT</pubDate>
+      <description>larpcity/larp reached 15.3k★ with prerelease v1.3.1-rc.3 (stable is still v1.3.0; AMD black roads not fixed), LarpCity Neo t5 is a separate build, Darner shipped v2026.12.10.03 (~33.9 MB, fresh settings), AmericasLauncher v2.6.7 adds Stable Last + Windows-AMD selector, and Rockstar's console patch 1.003.001 has zero PC news; fake Larp-City/larp “v1.3.1” has no files.</description>
+      <category>Changelog</category>
+      <category>v1.3.1-rc.3 &amp; Dec 10 Sync</category>
+    </item>
+    <item>
+      <title>GTA 6 PC Port Malware Wave: Cloned GitHub Repos &amp; Traps</title>
+      <link>https://gta6pcportstatus.com/news/gta-6-pc-port-github-malware-traps/</link>
+      <guid isPermaLink="false">gta6pcportstatus:news:gta-6-pc-port-github-malware-traps</guid>
+      <pubDate>Wed, 09 Dec 2026 20:48:00 GMT</pubDate>
+      <description>Inside the post-DMCA GTA 6 PC port malware wave: cloned GitHub release repos (.7z &amp; 115 MB .zip traps), ClickFix prompts, and riskware tracker blocks. (Updated 2026-12-09)</description>
+      <category>News Dispatch</category>
+      <category>Security</category>
+      <category>malware</category>
+      <category>scam-check</category>
+      <category>clickfix</category>
+      <category>github-clones</category>
+    </item>
+    <item>
+      <title>GTA 6 PC Port Repos Move Off GitHub After DMCA Sweeps</title>
+      <link>https://gta6pcportstatus.com/news/gta-6-pc-port-off-github-shift/</link>
+      <guid isPermaLink="false">gta6pcportstatus:news:gta-6-pc-port-off-github-shift</guid>
+      <pubDate>Wed, 09 Dec 2026 20:47:00 GMT</pubDate>
+      <description>Why surviving GTA 6 PC port developers shifted to Codeberg, self-hosted Gitea, and external title profiles after ~14,000 GitHub forks were disabled. (Updated 2026-12-09)</description>
+      <category>News Dispatch</category>
+      <category>Ecosystem</category>
+      <category>dmca</category>
+      <category>codeberg</category>
+      <category>gitea</category>
+      <category>foxhound</category>
+      <category>off-github</category>
+    </item>
+    <item>
+      <title>[v1.3.0 Sync] LarpCity v1.3.0 (12.9k★), LARP-AMD 2.8k★, Darner v2026.12.08.01, ReVIctory v0.10.0 &amp; AmericasLauncher v2.5.5</title>
+      <link>https://gta6pcportstatus.com/larpcity/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-09:06:v1-3-0-sync</guid>
+      <pubDate>Wed, 09 Dec 2026 18:53:00 GMT</pubDate>
+      <description>larpcity/larp promoted unified LarpCity v1.3.0 for Windows NVIDIA, Windows AMD &amp; Linux (12,934+★, 162k+ downloads, scoped shader cache) plus v1.3.0-arc-rc.1 for Intel Arc B570/B580; synced alongside LARP-AMD (2,802+★, amd-4.6.1), Darner v2026.12.08.01 (2,049+★, 29.9 MB sparse-RT exe), ReVIctory v0.10.0 (1,172+★), and AmericasLauncher v2.5.5 (2,684+★) with 0 Wave 4 DMCA notices.</description>
+      <category>Changelog</category>
+      <category>v1.3.0 Sync</category>
+    </item>
+    <item>
+      <title>GTA 6 PC Port AI Race: Claude Limits &amp; Coding Reality</title>
+      <link>https://gta6pcportstatus.com/news/gta-6-pc-port-claude-ai-coding/</link>
+      <guid isPermaLink="false">gta6pcportstatus:news:gta-6-pc-port-claude-ai-coding</guid>
+      <pubDate>Mon, 07 Dec 2026 20:50:00 GMT</pubDate>
+      <description>How AI coding tools shaped the GTA 6 PC port wave: Foxhound's viral Claude lockout, 15-year-old vibecoders, and why AI stalled on 26,500+ Xbox shaders. (Updated 2026-12-07)</description>
+      <category>News Dispatch</category>
+      <category>Engineering</category>
+      <category>ai-coding</category>
+      <category>claude</category>
+      <category>shaders</category>
+      <category>foxhound</category>
+    </item>
+    <item>
+      <title>[Live Sync] Added CNF/LARP (7,300+★), AmericasLauncher, ReVIctory &amp; XSEmu; Foxhound restored, Neptune 404</title>
+      <link>https://gta6pcportstatus.com/projects/cnf-larp/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-07:07:live-sync</guid>
+      <pubDate>Mon, 07 Dec 2026 18:52:00 GMT</pubDate>
+      <description>Expanded live patrol to 24 entries (9 LIVE HTTP 200 ports + 3 utilities). Added CNF/LARP (larpcity/larp 7,300+★, 10–18 GB RAM), LARP-AMD, AmericasLauncher, ReVIctory &amp; XSEmu; confirmed Foxhound returned public source-only (0 releases) while nebb31/ProjectNeptuneVI flipped HTTP 404 (0 new Take-Two DMCA filings after Dec 3).</description>
+      <category>Changelog</category>
+      <category>Live Sync</category>
+    </item>
+    <item>
+      <title>[New Trackers] Added VIctory-xmem (Linux AMD) and Darner (ex-VIctory-NVIDIA) to live board</title>
+      <link>https://gta6pcportstatus.com/projects/darner/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-05:08:new-trackers</guid>
+      <pubDate>Sat, 05 Dec 2026 18:51:00 GMT</pubDate>
+      <description>Added lobomfz/VIctory-xmem (2,180+ stars, Linux + AMD RADV 28.5–45 FPS) and TrustNo1’s Darner rebrand (git.gtahub.st + tyr0nsur/Darner mirror, 1,540+ stars; CodeFloe already 404) to the live board and 4-hour patrol.</description>
+      <category>Changelog</category>
+      <category>New Trackers</category>
+    </item>
+    <item>
+      <title>[Repo Offline] Foxhound (readmet3xt-lab/foxhound) goes offline with HTTP 404</title>
+      <link>https://gta6pcportstatus.com/projects/foxhound/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-05:09:repo-offline</guid>
+      <pubDate>Sat, 05 Dec 2026 18:50:00 GMT</pubDate>
+      <description>Main surviving compatibility branch readmet3xt-lab/foxhound now returns HTTP 404 (deleted or set private by owner; user profile remains HTTP 200 with 0 public repos and github/dmca has zero new Dec 5 filings).</description>
+      <category>Changelog</category>
+      <category>Repo Offline</category>
+    </item>
+    <item>
+      <title>[Patrol] XCL disabled (HTTP 451); Foxhound, Broadside-RT &amp; Neptune remain up</title>
+      <link>https://gta6pcportstatus.com/news/gta-6-pc-port-off-github-shift/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-04:10:patrol</guid>
+      <pubDate>Fri, 04 Dec 2026 18:49:00 GMT</pubDate>
+      <description>Live check confirmed xcl-dev/xcl and ivall/xcl now return HTTP 451 under Take-Two's Dec 3 DMCA notice; Foxhound, Broadside-RT, and two Project Neptune repos remain HTTP 200.</description>
+      <category>Changelog</category>
+      <category>Patrol</category>
+    </item>
+    <item>
+      <title>[DMCA Wave 3] Take-Two's 10 Wave 3 notices take ~3,000 more repos offline (incl. XCL)</title>
+      <link>https://gta6pcportstatus.com/dmca-takedowns/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-03:11:dmca-wave-3</guid>
+      <pubDate>Thu, 03 Dec 2026 18:48:00 GMT</pubDate>
+      <description>Ten new Take-Two DMCA filings disabled xcl-dev/xcl (~1,200 repos), ProjectLeonida/mandy (~1,200), Xbox2Windows (242), kelvaroq (141), VIctory-macOS (132), and TuxBox (62).</description>
+      <category>Changelog</category>
+      <category>DMCA Wave 3</category>
+    </item>
+    <item>
+      <title>[DMCA Wave 2] Take-Two's 11 DMCA notices take ~7,900 repos offline</title>
+      <link>https://gta6pcportstatus.com/dmca-takedowns/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-01:12:dmca-wave-2</guid>
+      <pubDate>Tue, 01 Dec 2026 18:47:00 GMT</pubDate>
+      <description>GitHub disabled Marvisak/VIctory (~2,700 forks), VIctory-NVIDIA (~3,400 forks), victory-fork (~1,000 forks), ScarlettPort (282 forks), AnyXboxX, KLBF Lab, and Vice-Tay with HTTP 451.</description>
+      <category>Changelog</category>
+      <category>DMCA Wave 2</category>
+    </item>
+    <item>
+      <title>[Ecosystem] Foxhound dev burns through company's Claude limit</title>
+      <link>https://gta6pcportstatus.com/news/gta-6-pc-port-claude-ai-coding/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-01:13:ecosystem</guid>
+      <pubDate>Tue, 01 Dec 2026 18:46:00 GMT</pubDate>
+      <description>Developer fatalgeck0 shared an Anthropic org lockout notice on Reddit while patching Foxhound shoreline rendering; repo survived the Dec 1 sweep because it was not forked from VIctory.</description>
+      <category>Changelog</category>
+      <category>Ecosystem</category>
+    </item>
+    <item>
+      <title>[Security] Malwarebytes flags portwatch-vi.xyz (riskware); GTX 1060 hits 6–10 FPS</title>
+      <link>https://gta6pcportstatus.com/news/gta-6-pc-port-github-malware-traps/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-11-30:14:security</guid>
+      <pubDate>Mon, 30 Nov 2026 18:45:00 GMT</pubDate>
+      <description>Malwarebytes flagged portwatch-vi.xyz for riskware. Separately, VideoCardz documented @Lanza1717 hitting 6–10 FPS in the prison prologue on a 2016 GTX 1060 6GB with all shadows/lighting stripped.</description>
+      <category>Changelog</category>
+      <category>Security</category>
+    </item>
+    <item>
+      <title>[ToS Removal] Belobug and VIctory-7900XTX vanish on GitHub (HTTP 404)</title>
+      <link>https://gta6pcportstatus.com/projects/belobug/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-11-27:15:tos-removal</guid>
+      <pubDate>Fri, 27 Nov 2026 18:44:00 GMT</pubDate>
+      <description>Belobug/VIctory-Belobug-AMD and avatarmanz/VIctory-7900XTX — plus both user accounts — went HTTP 404 ahead of the Dec 1 DMCA wave.</description>
+      <category>Changelog</category>
+      <category>ToS Removal</category>
+    </item>
+    <item>
+      <title>[DMCA Wave 1] First DMCA wipes Project Leonida (3,007 repos)</title>
+      <link>https://gta6pcportstatus.com/projects/leonida/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-11-24:16:dmca-wave-1</guid>
+      <pubDate>Tue, 24 Nov 2026 18:43:00 GMT</pubDate>
+      <description>Take-Two enforced copyright claims against ItsNotRexed/Leonida, disabling all 3,007 forks in its network.</description>
+      <category>Changelog</category>
+      <category>DMCA Wave 1</category>
+    </item>
+    <item>
+      <title>[Official] GTA VI launches on PS5 and Xbox Series only</title>
+      <link>https://gta6pcportstatus.com/official-pc-release/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-11-19:17:official</guid>
+      <pubDate>Thu, 19 Nov 2026 18:42:00 GMT</pubDate>
+      <description>Rockstar released GTA VI on current-gen consoles with PC absent from the official product page.</description>
+      <category>Changelog</category>
+      <category>Official</category>
+    </item>
+  </channel>
+</rss>

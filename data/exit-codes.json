@@ -1,0 +1,349 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-13",
+  "source_url": "https://gta6pcportstatus.com/crash-fixes/",
+  "interactive_decoder_url": "https://gta6pcportstatus.com/crash-fixes/#interactive-tool",
+  "count": 18,
+  "entries": [
+    {
+      "id": "err-dec-exit-78",
+      "code": "exit code 78 (0x4E) — host device: unsupported GPU",
+      "display_title": "exit 78 / 0x4E — host device: unsupported GPU",
+      "severity": "HARD FLOOR",
+      "runners": [
+        "LarpCity",
+        "LARP-AMD",
+        "VODKA",
+        "Darner"
+      ],
+      "tags": [
+        "exit-78"
+      ],
+      "cause": "Since PR #2761 (v1.2.5+), larp enforces Shader Model 6.6 (SV_Barycentrics + Mesh Shaders) at startup before checking LARP_ALLOW_NO_RT=1, immediately blocking GTX 10/16-series, RX 580/Vega, RX 5000 (RDNA 1), Intel Arc A380–A770, hybrid iGPUs, or Linux launches carrying VKD3D_CONFIG=nodxr.",
+      "fix": "Requires RTX 20+, RX 6000+, or Intel Arc B570/B580 (first stable Arc build in LarpCity v1.3.1). On hybrid laptops/Ryzen CPUs, pin bin\\larp.exe to High-Performance dGPU in Windows Graphics settings. On Linux, strip VKD3D_CONFIG=nodxr and use GE-Proton 11-16+.",
+      "powershell_label": "PowerShell GPU check",
+      "powershell_command": "Get-CimInstance Win32_VideoController | Select-Object Name, DriverVersion",
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-exit-78"
+    },
+    {
+      "id": "err-dec-nv-2005270523",
+      "code": "exit -2005270523 (0x887A0005) — NVIDIA DXGI_ERROR_DEVICE_REMOVED",
+      "display_title": "exit -2005270523 / 0x887A0005 (NVIDIA DEVICE_REMOVED)",
+      "severity": "NVIDIA HEAP",
+      "runners": [
+        "LarpCity",
+        "VODKA",
+        "Darner"
+      ],
+      "tags": [
+        "gpu-lost"
+      ],
+      "cause": "NVIDIA's default 512 MiB D3D12 shader heap limit overflows right after world load, a manual NVIDIA Profile Inspector override (#3281) overrides larp.exe, OptiScaler + DLSS trips on save load, or 8–10 GB RTX cards exhaust VRAM residency.",
+      "fix": "Delete manual Profile Inspector profiles for larp.exe, run Administrator .\\bin\\larp.exe nv-profile --mb 2048 (--mb 1024 on 8–10 GB RTX), enable ReBAR + HAGS, boot series-s.cmd, or run VODKA v0.7.0 (tighter memory + Blackwell shadow shader rework) / LarpCity v1.3.1 Final Stable (<10 GB residency alias pool on by default) + DelusionFix v1.7.2.",
+      "powershell_label": "Admin PowerShell (12 GB+ RTX; use --mb 1024 on 8-10 GB)",
+      "powershell_command": ".\\bin\\larp.exe nv-profile --mb 2048",
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-nv-2005270523"
+    },
+    {
+      "id": "err-dec-amd-2005270522",
+      "code": "exit -2005270522 (0x887A0006) & AMD -2005270523 (RX 6000 / 8 GB Radeon Hang)",
+      "display_title": "exit -2005270522 (0x887A0006) & AMD -2005270523",
+      "severity": "RADEON HANG",
+      "runners": [
+        "LARP-AMD",
+        "LarpCity"
+      ],
+      "tags": [
+        "gpu-lost"
+      ],
+      "cause": "RDNA 2 RT/tile map hang, 8 GB XeSS FG VRAM spill (amd-4.6 RX 7600 22→8 FPS / RX 6600 3–6 FPS), Adrenalin 26.11.2 page faults on v1.3.0 AMD (#4192), or installing the NVIDIA zip because AmericasLauncher defaults LarpCity to Windows-Nvidia.",
+      "fix": "Use LARP-AMD amd-4.7.2 (includes amd-4.7.1 RX 6000 device-loss fix, #698 tile sync, and xess_fg = off) via series-s.cmd + stream_budget = 2500-3000, or test VGLALALA/vodka-rdna v1.3.0 (slotfree + t255 RX 6800 XT / 9070 XT hang fix) / VODKA v0.7.0 Experimental Radeon (start FSR + FG off; RX 9000 car glass stays off by default). In AmericasLauncher v3.0.6, switch LarpCity to Windows-AMD or pick Larp-AMD. On v1.3.0 AMD, add $env:LARP_OWNED_SLAB = \"0\" inside bin\\launch.ps1.",
+      "powershell_label": "Add inside bin\\launch.ps1 or user.ps1 (v1.3.0 AMD #4192 workaround)",
+      "powershell_command": "$env:LARP_OWNED_SLAB = \"0\"",
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-amd-2005270522"
+    },
+    {
+      "id": "err-dec-amdxc64",
+      "code": "exit -1073741819 (0xC0000005) — amdxc64.dll+0x861b9f & 0x887A0020",
+      "display_title": "exit -1073741819 (0xC0000005) — amdxc64.dll+0x861b9f",
+      "severity": "RDNA 4 CRASH",
+      "runners": [
+        "LARP-AMD",
+        "LarpCity"
+      ],
+      "tags": [
+        "amd-crash"
+      ],
+      "cause": "AMD's Windows DXIL compiler (amdxc64.dll) hits a null-pointer fault on RX 9060 XT, RX 9070, and RX 9070 XT (0x887A0020 appears on multithreaded shader build races; FSR 4.0.2 FG can also crash on world entry with Ultra GI).",
+      "fix": "Update to LARP-AMD amd-4.7.2 (standalone launcher, HDR10, #419 + #584 LARP_COMPILER_GUARD + #622 0-black-frame FSR FG) or LarpCity v1.3.1 Win-AMD. On experimental VODKA v0.7.0 Radeon, start with FSR + FG off and keep car glass off on RX 9000. Delete Larp\\cache once (never touches data\\7952987A\\ saves), set wave_lanes = Auto, set Shader build threads to Fewer for 0x887A0020, pin fsr_fg_version = 3.1, and drop GI to High.",
+      "powershell_label": "Safe shader cache wipe (keeps data\\7952987A saves intact)",
+      "powershell_command": "Remove-Item -Recurse -Force .\\cache",
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-amdxc64"
+    },
+    {
+      "id": "err-dec-watertarget",
+      "code": "exit -1073740791 (0xC0000409) — WaterTarget / no D3D12 device / iGPU",
+      "display_title": "exit -1073740791 (0xC0000409) — WaterTarget Abort",
+      "severity": "D3D12 / iGPU",
+      "runners": [
+        "LarpCity",
+        "LARP-AMD",
+        "Darner"
+      ],
+      "tags": [
+        "watertarget"
+      ],
+      "cause": "STATUS_STACK_BUFFER_OVERRUN triggered by missing ID3D12Device10 Enhanced Barriers (host device: no D3D12 device in logs\\play.log), silent Windows routing onto Ryzen 7000/9000 or Intel iGPUs (~90% of cases), or low commit pagefile on 16–32 GB PCs.",
+      "fix": "Check logs\\play.log first for no D3D12 device and process commit; update GPU drivers (Darner v2026.12.12.03 auto-unpacks Microsoft's D3D12 runtime; older Win10 builds use .\\darner.exe get-d3d12), pin bin\\larp.exe to High-Performance dGPU, and set a 32–64 GB NVMe pagefile.",
+      "powershell_label": "Inspect play.log for D3D12 device and commit ceiling",
+      "powershell_command": "Select-String -Path .\\logs\\play.log -Pattern \"no D3D12|host device|commit\"",
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-watertarget"
+    },
+    {
+      "id": "err-dec-exit-1",
+      "code": "exit 1 — not an option: wave_lanes / recording_threads & wiped LARP_* vars",
+      "display_title": "exit 1 — not an option (wave_lanes / recording_threads)",
+      "severity": "CONFIG / CLI",
+      "runners": [
+        "LarpCity",
+        "LARP-AMD",
+        "Gimzzy"
+      ],
+      "tags": [
+        "watertarget"
+      ],
+      "cause": "Extracting Gimzzy, LARP-AMD, and LarpCity into the same folder leaves cross-fork keys (recording_threads, wave_lanes) in options.ini. Separately, bin\\launch.ps1 clears outer-shell LARP_* environment variables before launch.",
+      "fix": "Keep Gimzzy isolated (uses %APPDATA%\\GimzzyLarp), upgrade to LarpCity v1.3.1 Final Stable (skips unknown INI keys automatically), and store custom LARP_* flags inside Larp\\user.ps1 or user.env so UPDATE.zip never overwrites them.",
+      "powershell_label": "Print resolved LarpCity data, config, and cache paths",
+      "powershell_command": ".\\bin\\larp.exe config",
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-exit-1"
+    },
+    {
+      "id": "err-dec-247af2d",
+      "code": "exit -2147483645 (0x80000003) at +0x247af2d — Frame 0 Res / Ultrawide Pool",
+      "display_title": "exit -2147483645 / 0x80000003 at +0x247af2d (Frame 0 Res)",
+      "severity": "OFFSET +0x247af2d",
+      "runners": [
+        "LarpCity",
+        "LARP-AMD",
+        "VODKA"
+      ],
+      "tags": [
+        "offsets"
+      ],
+      "cause": "int3 assertion in data\\7952987A\\crashes.log at +0x247af2d caused by a manual resolution = ... line in settings.ini or a Series S ultrawide UI memory-pool overflow.",
+      "fix": "Delete any custom resolution = ... line from data\\7952987A\\settings.ini, configure aspect ratio inside F10, and update to LarpCity v1.3.1 Final Stable (adds native 3840x1200 #1117), LARP-AMD amd-4.7.2, or VODKA v0.7.0 (native 3440x1440 + 5440x1440 Series X buffer fix).",
+      "powershell_label": "Extract exact +0x offsets from crashes.log",
+      "powershell_command": "Select-String -Path .\\data\\7952987A\\crashes.log -Pattern \"\\+0x[0-9a-fA-F]+\"",
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-247af2d"
+    },
+    {
+      "id": "err-dec-2219650",
+      "code": "exit -2147483645 (0x80000003) at +0x2219650 — Series S Native DLAA 1.0",
+      "display_title": "exit -2147483645 / 0x80000003 at +0x2219650 (Series S DLAA)",
+      "severity": "OFFSET +0x2219650",
+      "runners": [
+        "LarpCity",
+        "LARP-AMD"
+      ],
+      "tags": [
+        "offsets"
+      ],
+      "cause": "Running the Xbox Series S profile (series-s.cmd) with native 1.0 DLAA scaling (upscaler_scale = 1.0) triggers an immediate title-side breakpoint assertion at +0x2219650.",
+      "fix": "Edit data\\7952987A\\settings.ini and change upscaler_scale from 1.0 to quality (0.67) or performance (0.5). Native DLAA is Series X-only (16 GB+ GPUs via series-x.cmd).",
+      "powershell_label": null,
+      "powershell_command": null,
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-2219650"
+    },
+    {
+      "id": "err-dec-3e42541",
+      "code": "exit -2147483645 (0x80000003) at +0x3e42541 — Missing ttdb_graphics.ttpf",
+      "display_title": "exit -2147483645 / 0x80000003 at +0x3e42541 (Missing .ttpf)",
+      "severity": "OFFSET +0x3e42541",
+      "runners": [
+        "LarpCity",
+        "LARP-AMD",
+        "VODKA",
+        "Darner"
+      ],
+      "tags": [
+        "offsets"
+      ],
+      "cause": "data\\ttdb\\graphics\\ttdb_graphics.ttpf is missing, mislocated, or truncated inside your Xbox 1.0.2.1 game directory.",
+      "fix": "Re-run configure.cmd and confirm data\\ttdb\\graphics\\ttdb_graphics.ttpf exists at exactly 34,411,776 bytes (34.4 MB) inside your game root folder.",
+      "powershell_label": "Verify exact ttdb_graphics.ttpf byte size (expect 34411776)",
+      "powershell_command": "(Get-Item .\\data\\ttdb\\graphics\\ttdb_graphics.ttpf).Length",
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-3e42541"
+    },
+    {
+      "id": "err-dec-2279daa",
+      "code": "exit -2147483645 (0x80000003) at +0x2279daa — 6 GB VRAM Low stream_budget",
+      "display_title": "+0x2279daa (0x80000003) — 6 GB Low stream_budget Crash",
+      "severity": "6 GB STREAM",
+      "runners": [
+        "LarpCity",
+        "LARP-AMD"
+      ],
+      "tags": [
+        "stream-6gb",
+        "offsets"
+      ],
+      "cause": "Manually slashing stream_budget too low on 6 GB VRAM GPUs starves the title's streaming allocator during the prologue, prison break, or bank heist (#4320/#4414), firing int3 at +0x2279daa.",
+      "fix": "Raise stream_budget back up instead of under-budgeting it; launch series-s.cmd and reduce Texture Detail in F10. LarpCity v1.3.1 Final Stable dropped old low-budget advice and now prints a play.log warning whenever the budget sits below what the title needs.",
+      "powershell_label": "Check play.log for stream_budget warnings",
+      "powershell_command": "Select-String -Path .\\logs\\play.log -Pattern \"stream_budget\"",
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-2279daa"
+    },
+    {
+      "id": "err-dec-2473e88",
+      "code": "exit -2147483645 (0x80000003) at +0x2473e88 — RTX 4090/5090 4K All-Ultra",
+      "display_title": "+0x2473e88 (0x80000003) — RTX 4090 / 5090 4K All-Ultra",
+      "severity": "4K ULTRA POOL",
+      "runners": [
+        "LarpCity"
+      ],
+      "tags": [
+        "4k-ultra",
+        "offsets"
+      ],
+      "cause": "Booting 3840x2160 with all-Ultra settings on RTX 4090 / 5090 cards overflows v1.3.0's 2 GiB alias pool during startup (#4585), aborting at +0x2473e88.",
+      "fix": "Fixed in LarpCity v1.3.1 Final Stable (alias pool doubled from 2 GiB to 4 GiB, verified on an RTX 5090). On legacy v1.3.0, drop Global Illumination from Ultra to High or lower internal output resolution below 4K.",
+      "powershell_label": null,
+      "powershell_command": null,
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-2473e88"
+    },
+    {
+      "id": "err-dec-rpf-offsets",
+      "code": "+0x2237178 / +0x2237320 / +0x1ce6e13 / +0x29defb1 — Missing or Corrupt .rpf",
+      "display_title": "+0x2237178 / +0x2237320 / +0x1ce6e13 / +0x29defb1 (.rpf)",
+      "severity": "RPF ARCHIVE",
+      "runners": [
+        "LarpCity",
+        "LARP-AMD",
+        "VODKA",
+        "Darner"
+      ],
+      "tags": [
+        "offsets"
+      ],
+      "cause": "+0x2237178 / +0x2237320 indicates missing or misplaced appdata0.rpf; +0x1ce6e13 / +0x29defb1 indicates a truncated or corrupt .rpf archive read from an incomplete console dump.",
+      "fix": "Confirm appdata0.rpf sits at the root level of your Xbox 1.0.2.1 folder alongside game_scarlett_master.exe, and verify archive integrity against your original console dump before relaunching.",
+      "powershell_label": null,
+      "powershell_command": null,
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-rpf-offsets"
+    },
+    {
+      "id": "err-dec-4dcbc9d",
+      "code": "+0x4dcbc9d (Frame 82 Windows Sonic) & +0x2215c35 / +0x23cf683 (CardWait)",
+      "display_title": "+0x4dcbc9d (Sonic Lock) & +0x2215c35 / +0x23cf683 (CardWait)",
+      "severity": "SONIC / CARDWAIT",
+      "runners": [
+        "LarpCity",
+        "LARP-AMD"
+      ],
+      "tags": [
+        "offsets"
+      ],
+      "cause": "+0x4dcbc9d hits a ~15-second Frame 82 Windows Sonic Spatial Audio deadlock. +0x2215c35 / +0x23cf683 trips the 30-second shader-compile stall watchdog (CardWait) on 8 GB GPUs during initial warm-up.",
+      "fix": "For +0x4dcbc9d, toggle Windows Sonic for Headphones off and back on once in Windows Sound settings, then relaunch. For CardWait, simply relaunch without deleting cache\\ — already compiled pipelines resume immediately.",
+      "powershell_label": null,
+      "powershell_command": null,
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-4dcbc9d"
+    },
+    {
+      "id": "err-dec-vodka-0xc000001d",
+      "code": "0xC000001D (Illegal Instruction / No AVX2) & VODKA 8 GB DLSS-G Shutoff",
+      "display_title": "0xC000001D (No AVX2) & VODKA 8 GB DLSS-G Shutoff",
+      "severity": "VODKA / AVX2",
+      "runners": [
+        "VODKA",
+        "Darner"
+      ],
+      "tags": [
+        "gpu-lost"
+      ],
+      "cause": "Official vodka.exe builds compile with -C target-cpu=x86-64-v3 (AVX2 required; older CPUs abort with 0xC000001D, #308/#319). Pre-v0.5.4 VODKA shut off DLSS-G past ~7 GB VRAM (eWarnOutOfVRAM=39).",
+      "fix": "Update to VODKA v0.7.0 (fixes 8 GB DLSS-G shutoff, 5440x1440 Series X buffer sizing, RTX 50 Blackwell shadow memory, background saves, ~10s Warm Pipeline Manifest, and Experimental AMD Radeon RDNA 2+ with RX 9000 car glass off by default). Non-AVX2 CPUs still cannot run prebuilt vodka.exe or darner.exe.",
+      "powershell_label": "Fetch verified VODKA runtimes (~620 MB, SHA-256 checked)",
+      "powershell_command": ".\\scripts\\get-runtimes.ps1 -Components D3D12,DLSS,Streamline,MFG,FSR,XeSS,SDL3",
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-vodka-0xc000001d"
+    },
+    {
+      "id": "err-dec-f10-sdl3",
+      "code": "F10 / F9 Locked at Boot (#922) & SDL3.dll Disables DualSense Triggers",
+      "display_title": "F10 / F9 Unresponsive (#922) & SDL3.dll DualSense Loss",
+      "severity": "F10 / SDL3",
+      "runners": [
+        "LarpCity",
+        "VODKA"
+      ],
+      "tags": [
+        "controls-build"
+      ],
+      "cause": "LarpCity intentionally locks F10/F9/keyboard overlays until top-edge shader compilation reaches 100% and you press Enter (or controller Start) past the grey screen (#922). Dropping optional SDL3.dll into bin\\ disables native DualSense HID adaptive triggers.",
+      "fix": "Wait until shader progress hits 100%, press Enter, then press F10 (settings), F9 (HUD), or F7 (first-person). Delete bin\\SDL3.dll if using a PS5 DualSense controller; only keep SDL3.dll for Switch Pro / 8BitDo gamepads.",
+      "powershell_label": null,
+      "powershell_command": null,
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-f10-sdl3"
+    },
+    {
+      "id": "err-dec-1031-lock",
+      "code": "Console Update 1.0.3.1 / 1.003.001 Unsupported — Hardcoded 1.0.2.1 Lock",
+      "display_title": "Xbox 1.0.3.1 / PS5 1.003.001 — Hardcoded 1.0.2.1 Check",
+      "severity": "BUILD LOCK",
+      "runners": [
+        "LarpCity",
+        "VODKA",
+        "Darner",
+        "LARP-AMD"
+      ],
+      "tags": [
+        "controls-build"
+      ],
+      "cause": "larpcity/larp, VODKA, and Darner hardcode Xbox Series 1.0.2.1 (BLAKE3 prefix b99f876b74d4a77f) and its memory offsets. Rockstar's Dec 8 console patch (Title Update 930.087.001: Xbox 1.0.3.1 / PS5 1.003.001) fails the hash gate and disables title hooks.",
+      "fix": "Keep your original Xbox 1.0.2.1 dump intact and do not overwrite it with 1.0.3.1. No active runner supports 1.0.3.1 offsets as of Dec 13, 2026.",
+      "powershell_label": null,
+      "powershell_command": null,
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-1031-lock"
+    },
+    {
+      "id": "err-dec-xmem-dll",
+      "code": "\"xmem.dll was not found\" Windows Popup — Malware Trap",
+      "display_title": "\"xmem.dll was not found\" (Direct Binary Launch Popup)",
+      "severity": "MALWARE TRAP",
+      "runners": [
+        "LarpCity",
+        "VODKA",
+        "Darner"
+      ],
+      "tags": [
+        "controls-build"
+      ],
+      "cause": "Double-clicking game_scarlett_master.exe directly in Windows Explorer. xmem.dll is an Xbox Series GDK memory import intercepted in RAM by a runner — Linux VIctory-xmem never builds a Windows DLL.",
+      "fix": "Always launch through series-s.cmd, vodka-launcher.exe, darner.exe, or Foxhound.exe. Never download standalone xmem.dll files from DLL-fixer sites (100% trojan traps).",
+      "powershell_label": null,
+      "powershell_command": null,
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-xmem-dll"
+    },
+    {
+      "id": "err-dec-launcher-bearfoos",
+      "code": "victory.exe 451, git.gtahub.st SSL & Defender Bearfoos.A!ml Clones",
+      "display_title": "victory.exe 451, gtahub.st SSL & Bearfoos.A!ml Clones",
+      "severity": "LAUNCHER / SECURITY",
+      "runners": [
+        "LarpCity",
+        "LARP-AMD",
+        "VODKA",
+        "Darner"
+      ],
+      "tags": [
+        "controls-build"
+      ],
+      "cause": "Pre-Dec 3 AmericasLauncher builds query DMCA-disabled Marvisak/VIctory (451); git.gtahub.st TLS bursts time out on darner.exe; unsigned runners trigger Defender Bearfoos.A!ml, abused by clones (kelvaroq/kelvaroq Kelvaroq-x64.7z, gitapp.click password-123 cluster, larpamd/larp-amd, Larp-City/larp, Viztay/vodka-Copia) and Issue iex (irm ...) bots.",
+      "fix": "Update AmericasLauncher to v3.0.6 (switched LarpCity back to official github.com/larpcity/larp/releases, adds Gimzzy + Windows-Arc), sync Windows clock, use Check manually added exe or Select Build(All), and verify SHA-256 via Get-FileHash before running — never disable Defender globally or paste iex (irm ...) commands.",
+      "powershell_label": "Verify archive SHA-256 locally before bypassing SmartScreen",
+      "powershell_command": "Get-FileHash -Algorithm SHA256 .\\larp-v1.3.1-windows-FULL.zip",
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-launcher-bearfoos"
+    }
+  ]
+}
