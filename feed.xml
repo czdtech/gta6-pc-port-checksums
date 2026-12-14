@@ -3,10 +3,19 @@
   <channel>
     <title>GTA 6 PC Port Status — Checksums, DMCA &amp; News Feed</title>
     <link>https://gta6pcportstatus.com/</link>
-    <description>Public open-data changelog and news dispatches from gta6pcportstatus.com: verified SHA-256 release hashes, malware blocklist alerts, 29-project HTTP/DMCA status updates, and crash-code diagnostics. Zero game files or binaries.</description>
+    <description>Public open-data changelog and news dispatches from gta6pcportstatus.com: 386 verified SHA-256 release hashes &amp; malware blocklist alerts, 34-project HTTP/DMCA status updates, and 20 crash-code diagnostics. Zero game files or binaries.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:50:00 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/czdtech/gta6-pc-port-checksums/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[v23: 5 New Ports &amp; Malware] Added Whiskey, Clancy, JAXE, VIctory-RX580 &amp; Kerosene (34 repos), VODKA v0.7.1 Linux GUI, Darner DLSS 5, Gimzzy V4.8 &amp; veyra-nrv[.]com alert</title>
+      <link>https://gta6pcportstatus.com/projects/whiskey/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-14:v23-5-new-ports-malware</guid>
+      <pubDate>Mon, 14 Dec 2026 04:45:00 GMT</pubDate>
+      <description>Added 5 dossiers -&gt; 34 tracked repos (16 LIVE, 9 DMCA, 4 GONE, 5 tools): Whiskey v0.1.1 (BuildWatch #2; +5.1% real vs '+56% 4K' hype), Clancy v1.8.6 (actiVIty #1 + mothercore clone expose), JAXE v2026.12.13.1 (-26 fair-test penalty), VIctory-RX580 v0.3.5 (8–9.6 FPS vs 35 FPS Lab average), and Kerosene v0.11.1-alpha (NOT A PORT trainer). Synced VODKA v0.7.1 (Linux GUI, 8,416★), Darner v2026.12.13.02 (318 MB DLSS 5), Gimzzy V4.8 (GimzzyLarp.exe GUI, 0 SHA-256 yet), LarpCity 16,775★ / Neo neo-t12, AmericasLauncher v3.2.2, MiniXS rc.8, Broadside-RT discontinued Dec 12, and added veyra-nrv[.]com + 8 new malware SHA-256s (11 total) + syslab[.]sbs ClickFix alerts.</description>
+      <category>Changelog</category>
+      <category>v23: 5 New Ports &amp; Malware</category>
+    </item>
     <item>
       <title>GTA 6 PC Port FPS Benchmarks: GTX 1060 Up to RTX 5090</title>
       <link>https://gta6pcportstatus.com/news/gta-6-pc-port-fps-benchmarks/</link>

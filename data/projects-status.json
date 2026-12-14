@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "source_url": "https://gta6pcportstatus.com/",
   "directory_url": "https://gta6pcportstatus.com/projects/",
   "compare_url": "https://gta6pcportstatus.com/compare/",
@@ -12,13 +12,13 @@
   "policy": "Public HTTP status & DMCA tracking metadata only. Zero game files, zero copyrighted assets, zero binary downloads or mirrors.",
   "counts": {
     "dmca": 9,
-    "port_projects": 25,
-    "public": 12,
+    "port_projects": 29,
+    "public": 16,
     "removed": 4,
-    "tools": 4,
-    "total": 29
+    "tools": 5,
+    "total": 34
   },
-  "dmca_summary": "Dec 1 & Dec 3, 2026: 21 Take-Two DMCA notices disabled ~10,900 repos incl. VIctory, ScarlettPort, XCL & Kelvaroq (HTTP 451); Dec 11 Cloudflare notice reported on git.larpcity.xyz (still 200)",
+  "dmca_summary": "Dec 1 & Dec 3, 2026: 21 Take-Two DMCA notices disabled ~10,900 repos incl. VIctory, ScarlettPort, XCL & Kelvaroq (HTTP 451); 0 new GitHub filings Dec 4–14; Dec 11 Cloudflare notice on git.larpcity.xyz (still 200)",
   "known_december_dmca_filings": [
     "2026-12-01-take-two-10.md",
     "2026-12-01-take-two-11.md",
@@ -54,11 +54,11 @@
       "stage": 4,
       "stage_label": "Stage 4 · In-Game 3D",
       "approach": "Tiled-UMA D3D12 Layer (CNF Enhanced Fork)",
-      "fps_note": "23–29 FPS PortWatch tested (no FG) · 25.2 FPS BuildWatch #3 (93%) · actiVIty #6 (74)",
+      "fps_note": "23–29 FPS PortWatch tested (no FG) · 25.2 FPS BuildWatch #5 (93%) · VIPortLive #2 (90.4%)",
       "detail_url": "https://gta6pcportstatus.com/projects/cnf-larp/",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-larp",
-      "verdict_short": "#1 repo (16.6k★, v1.3.1, Neo t10, CF DMCA).",
-      "checked_on": "2026-12-13",
+      "verdict_short": "#1 repo (16.7k★, v1.3.1, Neo t12, v1.4 in dev).",
+      "checked_on": "2026-12-14",
       "guide_url": "https://gta6pcportstatus.com/larpcity/"
     },
     {
@@ -72,14 +72,48 @@
       "stage": 4,
       "stage_label": "Stage 4 · In-Game 3D",
       "approach": "Multi-GPU D3D12 Fork of CNF / LARP + Tauri GUI",
-      "fps_note": "28.1 FPS BuildWatch #2 (#1 public verified, 94%) · actiVIty #2 (78; 27.1–45.8 FPS)",
+      "fps_note": "27.3 FPS BuildWatch #3 (tied #1 public, 94%) · actiVIty #3 (79) · VIPortLive #1 (92.1%)",
       "detail_url": "https://gta6pcportstatus.com/projects/vodka/",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-vodka",
-      "verdict_short": "CNF fork (7.3k★, v0.7.0 +Exp AMD/Linux, BW 94%).",
-      "checked_on": "2026-12-13"
+      "verdict_short": "CNF fork (8.4k★, v0.7.1 Linux GUI, BW 94%).",
+      "checked_on": "2026-12-14"
     },
     {
       "order": 3,
+      "id": "whiskey",
+      "name": "Whiskey",
+      "repo": "nerofrizzy/Whiskey",
+      "repo_http": 200,
+      "repo_state": "public",
+      "status": "LIVE",
+      "stage": 4,
+      "stage_label": "Stage 4 · In-Game 3D",
+      "approach": "NVIDIA RTX VODKA Fork + Bourbon Launcher",
+      "fps_note": "28.7 FPS BuildWatch #2 (94% verified, +5.1% vs VODKA v0.7.0 — NOT '+56% 4K')",
+      "detail_url": "https://gta6pcportstatus.com/projects/whiskey/",
+      "board_anchor_url": "https://gta6pcportstatus.com/#p-whiskey",
+      "verdict_short": "RTX VODKA fork (198★, v0.1.1, BW #2; +5.1% real).",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "order": 4,
+      "id": "clancy-larp",
+      "name": "Clancy (clancy-larp)",
+      "repo": "ka1qux/clancy-larp",
+      "repo_http": 200,
+      "repo_state": "public",
+      "status": "LIVE",
+      "stage": 4,
+      "stage_label": "Stage 4 · In-Game 3D",
+      "approach": "Multi-GPU Win + Linux LARP-AMD Fork (Opus Thread)",
+      "fps_note": "actiVIty #1 (79 verified, 89% fidelity) · 20.9 FPS RTX 5050 Laptop / 40.0 FPS S RTX 4070",
+      "detail_url": "https://gta6pcportstatus.com/projects/clancy-larp/",
+      "board_anchor_url": "https://gta6pcportstatus.com/#p-clancy-larp",
+      "verdict_short": "Multi-GPU Win/Linux (334★, v1.8.6, actiVIty #1).",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "order": 5,
       "id": "kelvaroq",
       "name": "Kelvaroq",
       "repo": "stellarr-studio/kelvaroq",
@@ -92,13 +126,13 @@
       "fps_note": "27.3 FPS self-reported (BuildWatch #1 96%, unverified) · ~10 FPS pre-DMCA playtest",
       "detail_url": "https://gta6pcportstatus.com/projects/kelvaroq/",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-kelvaroq",
-      "verdict_short": "DMCA 451; private kelvaroq.eu (96% unverified; fake 404).",
-      "checked_on": "2026-12-13",
+      "verdict_short": "DMCA 451; private NDA (LIVE kelvaroq-build .7z trojan).",
+      "checked_on": "2026-12-14",
       "dmca_notice": "2026-12-03-take-two.md",
       "dmca_notice_url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two.md"
     },
     {
-      "order": 4,
+      "order": 6,
       "id": "larp-amd",
       "name": "LARP-AMD",
       "repo": "iceboerg00/larp-amd",
@@ -111,11 +145,11 @@
       "fps_note": "24.8–28.9 FPS PortWatch tested (no FG) · amd-4.7.3 fixes low-RAM pipeline stall & RX 6000 shadows",
       "detail_url": "https://gta6pcportstatus.com/projects/larp-amd/",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-larp-amd",
-      "verdict_short": "AMD fork (3,147★, amd-4.7.3, RX 6000/RAM fix).",
-      "checked_on": "2026-12-13"
+      "verdict_short": "AMD fork (3,177★, amd-4.7.3, 42.6k dls).",
+      "checked_on": "2026-12-14"
     },
     {
-      "order": 5,
+      "order": 7,
       "id": "gimzzy",
       "name": "Gimzzy (GIMZZY LARP)",
       "repo": "atox07/GimmzyLARP-3.0-out-preload",
@@ -125,14 +159,14 @@
       "stage": 4,
       "stage_label": "Stage 4 · In-Game 3D",
       "approach": "Discord CNF Fork (First-Person / Ultrawide)",
-      "fps_note": "21.8 FPS PortWatch Lab · BuildWatch #4 (93%) · actiVIty #15 (70 verified)",
+      "fps_note": "21.8 FPS PortWatch Lab · BuildWatch #6 (93%) · actiVIty #15 (70 verified 4.7)",
       "detail_url": "https://gta6pcportstatus.com/projects/gimzzy/",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-gimzzy",
-      "verdict_short": "Gitea fork V4.7 (BW #4 93%; 0 GitHub repo).",
-      "checked_on": "2026-12-13"
+      "verdict_short": "Gitea V4.8 GUI (BW #6 93%; 0 SHA-256/GH).",
+      "checked_on": "2026-12-14"
     },
     {
-      "order": 6,
+      "order": 8,
       "id": "minixs",
       "name": "MiniXS",
       "repo": "Androtim/MiniXS",
@@ -142,14 +176,48 @@
       "stage": 4,
       "stage_label": "Stage 4 · In-Game 3D",
       "approach": "Low-VRAM Single-Exe D3D12 Fork (86 Embedded HLSL Shaders)",
-      "fps_note": "23.9 FPS PortWatch Lab (VIPortLive #3, 90.3%) · 80.2% crash-free (21,292 runs)",
+      "fps_note": "23.9 FPS PortWatch Lab (VIPortLive #3, 90.3%) · 80.1% crash-free (22,458 runs, 179 GPUs)",
       "detail_url": "https://gta6pcportstatus.com/projects/minixs/",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-minixs",
-      "verdict_short": "Low-VRAM fork (451★, 79.5k dls, v2.1.2, 86 shaders).",
-      "checked_on": "2026-12-13"
+      "verdict_short": "Low-VRAM fork (455★, 99k dls, v2.1.2 / rc.8).",
+      "checked_on": "2026-12-14"
     },
     {
-      "order": 7,
+      "order": 9,
+      "id": "jaxe",
+      "name": "JAXE",
+      "repo": "git.gtahub.st/MrEikka/jaxe",
+      "repo_http": 200,
+      "repo_state": "public",
+      "status": "LIVE",
+      "stage": 4,
+      "stage_label": "Stage 4 · In-Game 3D",
+      "approach": "Off-GitHub Gitea AMD Radeon Fork of LARP-AMD",
+      "fps_note": "51.5 FPS BuildWatch #7 (RX 9070 XT) · actiVIty #20 (67, -26 fair-test penalty)",
+      "detail_url": "https://gta6pcportstatus.com/projects/jaxe/",
+      "board_anchor_url": "https://gta6pcportstatus.com/#p-jaxe",
+      "verdict_short": "Gitea AMD fork (BW 51.5 FPS vs -26 penalty; 0 sums).",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "order": 10,
+      "id": "victory-rx580",
+      "name": "VIctory-RX580 (Old Wolf)",
+      "repo": "bymsec/victory-rx580",
+      "repo_http": 200,
+      "repo_state": "public",
+      "status": "LIVE",
+      "stage": 4,
+      "stage_label": "Stage 4 · In-Game 3D",
+      "approach": "Legacy Non-Mesh GPU Fork (Polaris RX 580 Vertex-Emulated)",
+      "fps_note": "8.0–9.6 FPS real RX 580 8 GB (VIPortLive /fps 35 FPS is skewed by modern GPUs)",
+      "detail_url": "https://gta6pcportstatus.com/projects/victory-rx580/",
+      "board_anchor_url": "https://gta6pcportstatus.com/#p-victory-rx580",
+      "verdict_short": "Legacy RX 580 fork (314★, v0.3.5; real 8–9.6 FPS).",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "order": 11,
       "id": "victory-xmem",
       "name": "VIctory-xmem",
       "repo": "lobomfz/VIctory-xmem",
@@ -162,11 +230,11 @@
       "fps_note": "28.5–45.0 FPS avg at 1080p on 16 GB Linux AMD GPU (no Frame Gen)",
       "detail_url": "https://gta6pcportstatus.com/projects/victory-xmem/",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-victory-xmem",
-      "verdict_short": "Linux AMD RADV fork (2,287★, 28.5–45 FPS).",
-      "checked_on": "2026-12-13"
+      "verdict_short": "Linux AMD RADV (2,284★, Xmemlauncher 0.3.3).",
+      "checked_on": "2026-12-14"
     },
     {
-      "order": 8,
+      "order": 12,
       "id": "darner",
       "name": "Darner",
       "repo": "tyr0nsur/Darner",
@@ -179,11 +247,11 @@
       "fps_note": "17–30 FPS native at 1440p (RTX 5070 dev log) · 23–45 FPS on RTX 4090/5080",
       "detail_url": "https://gta6pcportstatus.com/projects/darner/",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-darner",
-      "verdict_short": "VIctory-NVIDIA rebrand (2,091★, v2026.12.12.03).",
-      "checked_on": "2026-12-13"
+      "verdict_short": "VIctory-NVIDIA fork (2,089★, .12.13.02 DLSS 5).",
+      "checked_on": "2026-12-14"
     },
     {
-      "order": 9,
+      "order": 13,
       "id": "foxhound",
       "name": "Foxhound",
       "repo": "readmet3xt-lab/foxhound",
@@ -196,11 +264,11 @@
       "fps_note": "Early in-game rendering with shoreline/water-tile fixes",
       "detail_url": "https://gta6pcportstatus.com/projects/foxhound/",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-foxhound",
-      "verdict_short": "Source-only Dec 7 (3.3k★, 0 rel); profile.toml.",
-      "checked_on": "2026-12-13"
+      "verdict_short": "Source-only Dec 7 (3,324★, 0 rel); profile.toml.",
+      "checked_on": "2026-12-14"
     },
     {
-      "order": 10,
+      "order": 14,
       "id": "americas-launcher",
       "name": "AmericasLauncher (Manager)",
       "repo": "isaac-btw/AmericasLauncher",
@@ -213,11 +281,11 @@
       "fps_note": "N/A — manages LarpCity, VODKA, Gimzzy, LARP-AMD, Darner, ReVIctory & Foxhound",
       "detail_url": "https://gta6pcportstatus.com/projects/americas-launcher/",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-americas-launcher",
-      "verdict_short": "NOT a port: C# manager (3,182★, v3.2.1, backup).",
-      "checked_on": "2026-12-13"
+      "verdict_short": "NOT a port: C# manager (3,230★, v3.2.2, 7 mods).",
+      "checked_on": "2026-12-14"
     },
     {
-      "order": 11,
+      "order": 15,
       "id": "vilauncher",
       "name": "VILauncher (Multi-Runner)",
       "repo": "dazacode/vilauncher",
@@ -231,10 +299,27 @@
       "detail_url": "https://gta6pcportstatus.com/projects/vilauncher/",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-vilauncher",
       "verdict_short": "NOT a port: Rust/Tauri launcher (1,129★, v2.5.0).",
-      "checked_on": "2026-12-13"
+      "checked_on": "2026-12-14"
     },
     {
-      "order": 12,
+      "order": 16,
+      "id": "kerosene",
+      "name": "Kerosene (Mod Menu)",
+      "repo": "ACDevkit/Kerosene",
+      "repo_http": 200,
+      "repo_state": "tool",
+      "status": "NOT A PORT",
+      "stage": 0,
+      "stage_label": "Utility · Story-Mode Trainer",
+      "approach": "MIT Open-Source Story-Mode Mod Menu & Trainer",
+      "fps_note": "N/A — story-mode plugin for LARP, VODKA, Darner & VIctory runners",
+      "detail_url": "https://gta6pcportstatus.com/projects/kerosene/",
+      "board_anchor_url": "https://gta6pcportstatus.com/#p-kerosene",
+      "verdict_short": "NOT a port: MIT mod menu/trainer (533★, v0.11.1).",
+      "checked_on": "2026-12-14"
+    },
+    {
+      "order": 17,
       "id": "xsemu",
       "name": "XSEmu",
       "repo": "zortos293/XSEmu",
@@ -247,11 +332,11 @@
       "fps_note": "Depends on runner (Stage 4 early scenes; not completable)",
       "detail_url": "https://gta6pcportstatus.com/projects/xsemu/",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-xsemu",
-      "verdict_short": "Qt 6 Launcher (1,674★, v0.7.7, 12 runners).",
-      "checked_on": "2026-12-13"
+      "verdict_short": "Qt 6 Launcher (1,686★, v0.7.7, PR #729 pins).",
+      "checked_on": "2026-12-14"
     },
     {
-      "order": 13,
+      "order": 18,
       "id": "revictory",
       "name": "ReVIctory",
       "repo": "ReTerryDavis/ReVIctory",
@@ -264,11 +349,11 @@
       "fps_note": "28–31.5 FPS PortWatch tested on RX 9070 XT / 7900 XT (ReVictory-RDNA3) · 15.8 FPS RX 7800 XT",
       "detail_url": "https://gta6pcportstatus.com/projects/revictory/",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-revictory",
-      "verdict_short": "Win AMD fork (1,189★, v0.10.0; RDNA3 v3.8.1).",
-      "checked_on": "2026-12-13"
+      "verdict_short": "Win AMD fork (1,185★, v0.10.0; RDNA3 v3.8.1).",
+      "checked_on": "2026-12-14"
     },
     {
-      "order": 14,
+      "order": 19,
       "id": "broadside-rt",
       "name": "Broadside-RT",
       "repo": "Kemerd/Broadside-RT",
@@ -278,14 +363,15 @@
       "stage": 4,
       "stage_label": "Stage 4 · In-Game 3D",
       "approach": "Experimental DXR Ray-Tracing Branch",
-      "fps_note": "About 29 FPS median in early scenes (RTX 5090, repo test 14)",
+      "fps_note": "NO LONGER MAINTAINED (Dec 12) · ~29 FPS median RTX 5090 (final rt-test-14, Nov 30)",
       "detail_url": "https://gta6pcportstatus.com/projects/broadside-rt/",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-broadside-rt",
-      "verdict_short": "NVIDIA RT branch on Foxhound (~29 FPS 5090).",
-      "checked_on": "2026-12-09"
+      "verdict_short": "NO LONGER MAINTAINED Dec 12 (HTTP 200; rt-test-14).",
+      "checked_on": "2026-12-14",
+      "maintenance_status": "unmaintained (officially discontinued 2026-12-12 via commit 2ae8887bd6; frozen at rt-test-14)"
     },
     {
-      "order": 15,
+      "order": 20,
       "id": "whiplash",
       "name": "Project Whiplash",
       "repo": "vishhhh999/Whiplash-NVIDIA",
@@ -302,7 +388,7 @@
       "checked_on": "2026-12-09"
     },
     {
-      "order": 16,
+      "order": 21,
       "id": "victory",
       "name": "VIctory",
       "repo": "Marvisak/VIctory",
@@ -321,7 +407,7 @@
       "dmca_notice_url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-6.md"
     },
     {
-      "order": 17,
+      "order": 22,
       "id": "victory-nvidia",
       "name": "VIctory-NVIDIA",
       "repo": "trustno1-coder/VIctory-NVIDIA",
@@ -340,7 +426,7 @@
       "dmca_notice_url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-2.md"
     },
     {
-      "order": 18,
+      "order": 23,
       "id": "scarlettport",
       "name": "ScarlettPort",
       "repo": "ZigZagBoi1/ScarlettPort",
@@ -359,7 +445,7 @@
       "dmca_notice_url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-9.md"
     },
     {
-      "order": 19,
+      "order": 24,
       "id": "veyra",
       "name": "Veyra (LTT 60FPS Stream)",
       "repo": "Likely7/Veyra-NRVideo",
@@ -372,11 +458,11 @@
       "fps_note": "Interpolates real 30 FPS console video feed to 60 FPS on PC",
       "detail_url": "https://gta6pcportstatus.com/projects/veyra/",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-veyra",
-      "verdict_short": "NOT a port: console capture + DLSS 5 FG.",
-      "checked_on": "2026-12-09"
+      "verdict_short": "NOT a port (7.1k★, v2.2.5; veyra-nrv[.]com trojan).",
+      "checked_on": "2026-12-14"
     },
     {
-      "order": 20,
+      "order": 25,
       "id": "xcl",
       "name": "XCL",
       "repo": "xcl-dev/xcl",
@@ -395,7 +481,7 @@
       "dmca_notice_url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two-3.md"
     },
     {
-      "order": 21,
+      "order": 26,
       "id": "belobug",
       "name": "Belobug",
       "repo": "Belobug/VIctory-Belobug-AMD",
@@ -412,7 +498,7 @@
       "checked_on": "2026-12-09"
     },
     {
-      "order": 22,
+      "order": 27,
       "id": "neptune",
       "name": "Project Neptune",
       "repo": "nebb31/ProjectNeptuneVI",
@@ -429,7 +515,7 @@
       "checked_on": "2026-12-09"
     },
     {
-      "order": 23,
+      "order": 28,
       "id": "hyphennn",
       "name": "victory-fork (hyphennn)",
       "repo": "fxceless/victory-fork",
@@ -448,7 +534,7 @@
       "dmca_notice_url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-8.md"
     },
     {
-      "order": 24,
+      "order": 29,
       "id": "anyxboxx",
       "name": "AnyXboxX & KLBF Lab",
       "repo": "LooperSalty/AnyXboxX",
@@ -467,7 +553,7 @@
       "dmca_notice_url": "https://github.com/github/dmca/tree/master/2026/12"
     },
     {
-      "order": 25,
+      "order": 30,
       "id": "victory-macos",
       "name": "VIctory-macOS",
       "repo": "halfwave50/VIctory-macOS-halfwave50",
@@ -480,13 +566,13 @@
       "fps_note": "Experimental Metal/x86-64 translation; unverified stability",
       "detail_url": "https://gta6pcportstatus.com/projects/#p-victory-macos",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-victory-macos",
-      "verdict_short": "Mac/Metal DMCA 451; moved to macbox-gdk.",
-      "checked_on": "2026-12-09",
+      "verdict_short": "Mac/Metal DMCA 451; source-only ScarlettMac.",
+      "checked_on": "2026-12-14",
       "dmca_notice": "2026-12-01 Wave 2 Take-Two DMCA (HTTP 451)",
       "dmca_notice_url": "https://github.com/github/dmca/tree/master/2026/12"
     },
     {
-      "order": 26,
+      "order": 31,
       "id": "leonida",
       "name": "Project Leonida",
       "repo": "ItsNotRexed/Leonida",
@@ -505,7 +591,7 @@
       "dmca_notice_url": "https://github.com/github/dmca/blob/master/2026/11/2026-11-24-take-two.md"
     },
     {
-      "order": 27,
+      "order": 32,
       "id": "fivestar",
       "name": "five-star-recomp",
       "repo": "ThatRecompDev/five-star-recomp",
@@ -522,7 +608,7 @@
       "checked_on": "2026-12-09"
     },
     {
-      "order": 28,
+      "order": 33,
       "id": "cgbj",
       "name": "CGBJ / cool_fox (MP Clip)",
       "repo": "codec-d/cool_fox",
@@ -539,7 +625,7 @@
       "checked_on": "2026-12-09"
     },
     {
-      "order": 29,
+      "order": 34,
       "id": "vicehex",
       "name": "ViceHex (Save Editor)",
       "repo": "spk-c/ViceHex",
@@ -552,8 +638,8 @@
       "fps_note": "N/A — save file editor & converter utility",
       "detail_url": "https://gta6pcportstatus.com/projects/vicehex/",
       "board_anchor_url": "https://gta6pcportstatus.com/#p-vicehex",
-      "verdict_short": "NOT a port: PS5/Xbox save editor (v1.39.0).",
-      "checked_on": "2026-12-10"
+      "verdict_short": "NOT a port: save editor (v1.39.0; Save Garage v1.61).",
+      "checked_on": "2026-12-14"
     }
   ]
 }

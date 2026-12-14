@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "source_url": "https://gta6pcportstatus.com/crash-fixes/",
   "interactive_decoder_url": "https://gta6pcportstatus.com/crash-fixes/#interactive-tool",
-  "count": 18,
+  "count": 20,
   "entries": [
     {
       "id": "err-dec-exit-78",
@@ -39,7 +39,7 @@
         "gpu-lost"
       ],
       "cause": "NVIDIA's default 512 MiB D3D12 shader heap limit overflows right after world load, a manual NVIDIA Profile Inspector override (#3281) overrides larp.exe, OptiScaler + DLSS trips on save load, or 8–10 GB RTX cards exhaust VRAM residency.",
-      "fix": "Delete manual Profile Inspector profiles for larp.exe, run Administrator .\\bin\\larp.exe nv-profile --mb 2048 (--mb 1024 on 8–10 GB RTX), enable ReBAR + HAGS, boot series-s.cmd, or run VODKA v0.7.0 (tighter memory + Blackwell shadow shader rework) / LarpCity v1.3.1 Final Stable (<10 GB residency alias pool on by default) + DelusionFix v1.7.2.",
+      "fix": "Delete manual Profile Inspector profiles for larp.exe, run Administrator .\\bin\\larp.exe nv-profile --mb 2048 (--mb 1024 on 8–10 GB RTX), enable ReBAR + HAGS, boot series-s.cmd, or run VODKA v0.7.1 (tighter memory + Blackwell shadow rework + 32-lane particle fix) / LarpCity v1.3.1 Final Stable (<10 GB residency alias pool on by default) + DelusionFix v1.7.2 (or experimental Delusion v2.0.0-experimental.3.rc.1 Hybrid UM).",
       "powershell_label": "Admin PowerShell (12 GB+ RTX; use --mb 1024 on 8-10 GB)",
       "powershell_command": ".\\bin\\larp.exe nv-profile --mb 2048",
       "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-nv-2005270523"
@@ -57,7 +57,7 @@
         "gpu-lost"
       ],
       "cause": "RDNA 2 RT/tile map hang, 8 GB XeSS FG VRAM spill (amd-4.6 RX 7600 22→8 FPS / RX 6600 3–6 FPS), Adrenalin 26.11.2 page faults on v1.3.0 AMD (#4192), or installing the NVIDIA zip because AmericasLauncher defaults LarpCity to Windows-Nvidia.",
-      "fix": "Use LARP-AMD amd-4.7.2 (includes amd-4.7.1 RX 6000 device-loss fix, #698 tile sync, and xess_fg = off) via series-s.cmd + stream_budget = 2500-3000, or test VGLALALA/vodka-rdna v1.3.0 (slotfree + t255 RX 6800 XT / 9070 XT hang fix) / VODKA v0.7.0 Experimental Radeon (start FSR + FG off; RX 9000 car glass stays off by default). In AmericasLauncher v3.0.6, switch LarpCity to Windows-AMD or pick Larp-AMD. On v1.3.0 AMD, add $env:LARP_OWNED_SLAB = \"0\" inside bin\\launch.ps1.",
+      "fix": "Use LARP-AMD amd-4.7.3 (includes amd-4.7.1 RX 6000 device-loss fix, low-memory stall fix #1140/#1142, #698 tile sync, and xess_fg = off) via series-s.cmd + stream_budget = 2500-3000, or test VGLALALA/vodka-rdna v1.4.0 stable (RX 9000 hang fix; v1.4.1-pre.1 for 5–15 min RT hangs) / VODKA v0.7.1 (upstreamed VGLALALA Radeon fixes). In AmericasLauncher v3.2.2, switch LarpCity to Windows-AMD or pick Larp-AMD. On v1.3.0 AMD, add $env:LARP_OWNED_SLAB = \"0\" inside bin\\launch.ps1.",
       "powershell_label": "Add inside bin\\launch.ps1 or user.ps1 (v1.3.0 AMD #4192 workaround)",
       "powershell_command": "$env:LARP_OWNED_SLAB = \"0\"",
       "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-amd-2005270522"
@@ -75,7 +75,7 @@
         "amd-crash"
       ],
       "cause": "AMD's Windows DXIL compiler (amdxc64.dll) hits a null-pointer fault on RX 9060 XT, RX 9070, and RX 9070 XT (0x887A0020 appears on multithreaded shader build races; FSR 4.0.2 FG can also crash on world entry with Ultra GI).",
-      "fix": "Update to LARP-AMD amd-4.7.2 (standalone launcher, HDR10, #419 + #584 LARP_COMPILER_GUARD + #622 0-black-frame FSR FG) or LarpCity v1.3.1 Win-AMD. On experimental VODKA v0.7.0 Radeon, start with FSR + FG off and keep car glass off on RX 9000. Delete Larp\\cache once (never touches data\\7952987A\\ saves), set wave_lanes = Auto, set Shader build threads to Fewer for 0x887A0020, pin fsr_fg_version = 3.1, and drop GI to High.",
+      "fix": "Update to LARP-AMD amd-4.7.3 (standalone launcher, HDR10, #419 + #584 LARP_COMPILER_GUARD + #622 0-black-frame FSR FG) or VGLALALA/vodka-rdna v1.4.0 (RX 9000 RDNA 4 world-entry hang fix) / LarpCity v1.3.1 Win-AMD. On VODKA v0.7.1 Radeon, start with FSR + FG off and keep car glass off on RX 9000. Delete Larp\\cache once (never touches data\\7952987A\\ saves), set wave_lanes = Auto, set Shader build threads to Fewer for 0x887A0020, pin fsr_fg_version = 3.1, and drop GI to High.",
       "powershell_label": "Safe shader cache wipe (keeps data\\7952987A saves intact)",
       "powershell_command": "Remove-Item -Recurse -Force .\\cache",
       "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-amdxc64"
@@ -94,7 +94,7 @@
         "watertarget"
       ],
       "cause": "STATUS_STACK_BUFFER_OVERRUN triggered by missing ID3D12Device10 Enhanced Barriers (host device: no D3D12 device in logs\\play.log), silent Windows routing onto Ryzen 7000/9000 or Intel iGPUs (~90% of cases), or low commit pagefile on 16–32 GB PCs.",
-      "fix": "Check logs\\play.log first for no D3D12 device and process commit; update GPU drivers (Darner v2026.12.12.03 auto-unpacks Microsoft's D3D12 runtime; older Win10 builds use .\\darner.exe get-d3d12), pin bin\\larp.exe to High-Performance dGPU, and set a 32–64 GB NVMe pagefile.",
+      "fix": "Check logs\\play.log first for no D3D12 device and process commit; update GPU drivers (Darner v2026.12.13.02 auto-unpacks Microsoft's D3D12 runtime and adds 6 GB VRAM stream budgets; older Win10 builds use .\\darner.exe get-d3d12), pin bin\\larp.exe to High-Performance dGPU, and set a 32–64 GB NVMe pagefile.",
       "powershell_label": "Inspect play.log for D3D12 device and commit ceiling",
       "powershell_command": "Select-String -Path .\\logs\\play.log -Pattern \"no D3D12|host device|commit\"",
       "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-watertarget"
@@ -132,7 +132,7 @@
         "offsets"
       ],
       "cause": "int3 assertion in data\\7952987A\\crashes.log at +0x247af2d caused by a manual resolution = ... line in settings.ini or a Series S ultrawide UI memory-pool overflow.",
-      "fix": "Delete any custom resolution = ... line from data\\7952987A\\settings.ini, configure aspect ratio inside F10, and update to LarpCity v1.3.1 Final Stable (adds native 3840x1200 #1117), LARP-AMD amd-4.7.2, or VODKA v0.7.0 (native 3440x1440 + 5440x1440 Series X buffer fix).",
+      "fix": "Delete any custom resolution = ... line from data\\7952987A\\settings.ini, configure aspect ratio inside F10, and update to LarpCity v1.3.1 Final Stable (adds native 3840x1200 #1117), LARP-AMD amd-4.7.3, or VODKA v0.7.1 (native 3440x1440 + 5440x1440 Series X buffer fix).",
       "powershell_label": "Extract exact +0x offsets from crashes.log",
       "powershell_command": "Select-String -Path .\\data\\7952987A\\crashes.log -Pattern \"\\+0x[0-9a-fA-F]+\"",
       "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-247af2d"
@@ -151,8 +151,6 @@
       ],
       "cause": "Running the Xbox Series S profile (series-s.cmd) with native 1.0 DLAA scaling (upscaler_scale = 1.0) triggers an immediate title-side breakpoint assertion at +0x2219650.",
       "fix": "Edit data\\7952987A\\settings.ini and change upscaler_scale from 1.0 to quality (0.67) or performance (0.5). Native DLAA is Series X-only (16 GB+ GPUs via series-x.cmd).",
-      "powershell_label": null,
-      "powershell_command": null,
       "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-2219650"
     },
     {
@@ -208,8 +206,6 @@
       ],
       "cause": "Booting 3840x2160 with all-Ultra settings on RTX 4090 / 5090 cards overflows v1.3.0's 2 GiB alias pool during startup (#4585), aborting at +0x2473e88.",
       "fix": "Fixed in LarpCity v1.3.1 Final Stable (alias pool doubled from 2 GiB to 4 GiB, verified on an RTX 5090). On legacy v1.3.0, drop Global Illumination from Ultra to High or lower internal output resolution below 4K.",
-      "powershell_label": null,
-      "powershell_command": null,
       "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-2473e88"
     },
     {
@@ -228,8 +224,6 @@
       ],
       "cause": "+0x2237178 / +0x2237320 indicates missing or misplaced appdata0.rpf; +0x1ce6e13 / +0x29defb1 indicates a truncated or corrupt .rpf archive read from an incomplete console dump.",
       "fix": "Confirm appdata0.rpf sits at the root level of your Xbox 1.0.2.1 folder alongside game_scarlett_master.exe, and verify archive integrity against your original console dump before relaunching.",
-      "powershell_label": null,
-      "powershell_command": null,
       "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-rpf-offsets"
     },
     {
@@ -246,8 +240,6 @@
       ],
       "cause": "+0x4dcbc9d hits a ~15-second Frame 82 Windows Sonic Spatial Audio deadlock. +0x2215c35 / +0x23cf683 trips the 30-second shader-compile stall watchdog (CardWait) on 8 GB GPUs during initial warm-up.",
       "fix": "For +0x4dcbc9d, toggle Windows Sonic for Headphones off and back on once in Windows Sound settings, then relaunch. For CardWait, simply relaunch without deleting cache\\ — already compiled pipelines resume immediately.",
-      "powershell_label": null,
-      "powershell_command": null,
       "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-4dcbc9d"
     },
     {
@@ -263,7 +255,7 @@
         "gpu-lost"
       ],
       "cause": "Official vodka.exe builds compile with -C target-cpu=x86-64-v3 (AVX2 required; older CPUs abort with 0xC000001D, #308/#319). Pre-v0.5.4 VODKA shut off DLSS-G past ~7 GB VRAM (eWarnOutOfVRAM=39).",
-      "fix": "Update to VODKA v0.7.0 (fixes 8 GB DLSS-G shutoff, 5440x1440 Series X buffer sizing, RTX 50 Blackwell shadow memory, background saves, ~10s Warm Pipeline Manifest, and Experimental AMD Radeon RDNA 2+ with RX 9000 car glass off by default). Non-AVX2 CPUs still cannot run prebuilt vodka.exe or darner.exe.",
+      "fix": "Update to VODKA v0.7.1 (fixes 8 GB DLSS-G shutoff, 32-lane blinking particle plumes, 5440x1440 Series X buffer sizing, RTX 50 Blackwell shadow memory, ~10s Warm Pipeline Manifest with 8 configs, upstreamed VGLALALA Radeon fixes, and dedicated portable Linux desktop launcher). Non-AVX2 CPUs still cannot run prebuilt vodka.exe or darner.exe.",
       "powershell_label": "Fetch verified VODKA runtimes (~620 MB, SHA-256 checked)",
       "powershell_command": ".\\scripts\\get-runtimes.ps1 -Components D3D12,DLSS,Streamline,MFG,FSR,XeSS,SDL3",
       "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-vodka-0xc000001d"
@@ -282,8 +274,6 @@
       ],
       "cause": "LarpCity intentionally locks F10/F9/keyboard overlays until top-edge shader compilation reaches 100% and you press Enter (or controller Start) past the grey screen (#922). Dropping optional SDL3.dll into bin\\ disables native DualSense HID adaptive triggers.",
       "fix": "Wait until shader progress hits 100%, press Enter, then press F10 (settings), F9 (HUD), or F7 (first-person). Delete bin\\SDL3.dll if using a PS5 DualSense controller; only keep SDL3.dll for Switch Pro / 8BitDo gamepads.",
-      "powershell_label": null,
-      "powershell_command": null,
       "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-f10-sdl3"
     },
     {
@@ -301,9 +291,7 @@
         "controls-build"
       ],
       "cause": "larpcity/larp, VODKA, and Darner hardcode Xbox Series 1.0.2.1 (BLAKE3 prefix b99f876b74d4a77f) and its memory offsets. Rockstar's Dec 8 console patch (Title Update 930.087.001: Xbox 1.0.3.1 / PS5 1.003.001) fails the hash gate and disables title hooks.",
-      "fix": "Keep your original Xbox 1.0.2.1 dump intact and do not overwrite it with 1.0.3.1. No active runner supports 1.0.3.1 offsets as of Dec 13, 2026.",
-      "powershell_label": null,
-      "powershell_command": null,
+      "fix": "Keep your original Xbox 1.0.2.1 dump intact and do not overwrite it with 1.0.3.1. No active runner supports 1.0.3.1 offsets as of Dec 14, 2026.",
       "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-1031-lock"
     },
     {
@@ -321,8 +309,6 @@
       ],
       "cause": "Double-clicking game_scarlett_master.exe directly in Windows Explorer. xmem.dll is an Xbox Series GDK memory import intercepted in RAM by a runner — Linux VIctory-xmem never builds a Windows DLL.",
       "fix": "Always launch through series-s.cmd, vodka-launcher.exe, darner.exe, or Foxhound.exe. Never download standalone xmem.dll files from DLL-fixer sites (100% trojan traps).",
-      "powershell_label": null,
-      "powershell_command": null,
       "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-xmem-dll"
     },
     {
@@ -339,11 +325,54 @@
       "tags": [
         "controls-build"
       ],
-      "cause": "Pre-Dec 3 AmericasLauncher builds query DMCA-disabled Marvisak/VIctory (451); git.gtahub.st TLS bursts time out on darner.exe; unsigned runners trigger Defender Bearfoos.A!ml, abused by clones (kelvaroq/kelvaroq Kelvaroq-x64.7z, gitapp.click password-123 cluster, larpamd/larp-amd, Larp-City/larp, Viztay/vodka-Copia) and Issue iex (irm ...) bots.",
-      "fix": "Update AmericasLauncher to v3.0.6 (switched LarpCity back to official github.com/larpcity/larp/releases, adds Gimzzy + Windows-Arc), sync Windows clock, use Check manually added exe or Select Build(All), and verify SHA-256 via Get-FileHash before running — never disable Defender globally or paste iex (irm ...) commands.",
+      "cause": "Pre-Dec 3 AmericasLauncher builds query DMCA-disabled Marvisak/VIctory (451); git.gtahub.st TLS bursts time out on darner.exe; unsigned runners trigger Defender Bearfoos.A!ml, abused by live *-build/* .7z trojans (kelvaroq-build/kelvaroq, build-vodka/vodka, vodka-amd-build/vodka-amd, larpcity-build/larpcity), Installer-x64 botnets, gitapp[.]click password-123 lures, fake veyra-nrv[.]com, larpamd/larp-amd, Larp-City/larp, and syslab[.]sbs iex (irm ...) ClickFix bots.",
+      "fix": "Update AmericasLauncher to v3.2.2 (switched LarpCity back to official github.com/larpcity/larp/releases, adds Gimzzy + Windows-Arc + 7-mod Mods Installer), sync Windows clock, use Check manually added exe or Select Build(All), and verify SHA-256 via Get-FileHash before running — never disable Defender globally or paste iex (irm ...) commands.",
       "powershell_label": "Verify archive SHA-256 locally before bypassing SmartScreen",
       "powershell_command": "Get-FileHash -Algorithm SHA256 .\\larp-v1.3.1-windows-FULL.zip",
       "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-launcher-bearfoos"
+    },
+    {
+      "id": "err-dec-529697949",
+      "code": "exit -529697949 (0xE06D7363) — C++ Unhandled Exception on VODKA / LARP",
+      "display_title": "exit -529697949 (0xE06D7363) — C++ Unhandled Exception",
+      "severity": "C++ EXCEPTION",
+      "runners": [
+        "VODKA",
+        "LarpCity",
+        "LARP-AMD",
+        "MiniXS"
+      ],
+      "tags": [
+        "cpp-exception",
+        "gpu-lost"
+      ],
+      "cause": "Windows MSVC C++ unhandled exception (0xE06D7363 = -529697949 signed) triggered on VODKA or LARP startup/load by: (1) missing/outdated Microsoft Visual C++ 2022 x64 Redistributable, (2) a corrupt or Dec 8 patched 1.0.3.1 dump instead of untouched Xbox 1.0.2.1, (3) stale settings.ini or incompatible shader cache across updates, or (4) immediate VRAM/commit exhaustion.",
+      "fix": "Install the latest x64 VC++ 2015–2022 Redistributable, confirm your untouched Xbox 1.0.2.1 dump (BLAKE3 b99f876b74d4a77f), back up/reset settings.ini and clear cache\\ (never touching data\\7952987A\\ saves), update to VODKA v0.7.1 (or MiniXS v2.1.2 on 6–8 GB VRAM), and keep a 32–64 GB NVMe pagefile.",
+      "powershell_label": "Reset stale cache + settings.ini safely (keeps 7952987A saves intact)",
+      "powershell_command": "if (Test-Path .\\cache) { Remove-Item -Recurse -Force .\\cache }; if (Test-Path .\\data\\7952987A\\settings.ini) { Move-Item -Force .\\data\\7952987A\\settings.ini .\\data\\7952987A\\settings.ini.bak }",
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-529697949"
+    },
+    {
+      "id": "err-dec-rt-delusion-va",
+      "code": "0x80000003 Frame 0 (+0x19f4f58) / LARP_ALLOW_NO_RT=1 / DelusionFix 8 GB / MiniXS LARP_RT_DEFER_UNMAP=never",
+      "display_title": "0x80000003 Frame 0 / LARP_ALLOW_NO_RT=1 / DelusionFix / MiniXS RT-ON",
+      "severity": "VA / RT / 8 GB FIXES",
+      "runners": [
+        "VODKA-RDNA",
+        "MiniXS",
+        "DelusionFix",
+        "LarpCity"
+      ],
+      "tags": [
+        "gpu-lost",
+        "offsets",
+        "exit-78"
+      ],
+      "cause": "Four high-frequency Dec 2026 GPU/VRAM faults: (1) Frame 0 0x80000003 at larp-image+0x19f4f58 when Radeon allocations breach 32-bit VA guards; (2) non-RT GPUs testing LARP_ALLOW_NO_RT=1 (ignored unless the card passes PR #2761 SM 6.6 Mesh Shaders + SV_Barycentrics); (3) 8 GB VRAM residency thrashing on mainline LARP; and (4) MiniXS RT-ON (rt=hw) 0x887A0006 / 0x887A0005 device hangs.",
+      "fix": "For Frame 0 +0x19f4f58 or 8–10 GB Radeon paging, use VGLALALA/vodka-rdna v1.4.1-pre.1 (32-bit VA guard + deferred TLAS swaps; v1.4.0 stable for RX 9000). Set LARP_ALLOW_NO_RT=1 only on SM 6.6 non-RT configs (legacy GTX 10/16 & RX 580 require AURA / Vodka NoMesh / victory-rx580). For 8 GB VRAM, test DelusionFix v1.7.2 or Delusion v2.0.0-experimental.3.rc.1 (Hybrid UM). For MiniXS RT-ON 0x887A0006 hangs, update to MiniXS v2.2.0-rc.8 (defaults LARP_RT_DEFER_UNMAP=never).",
+      "powershell_label": "MiniXS RT-ON defer-unmap fix & SM 6.6 non-RT override (add to user.ps1)",
+      "powershell_command": "$env:LARP_RT_DEFER_UNMAP = \"never\"; # Optional on SM 6.6 GPUs without RT: $env:LARP_ALLOW_NO_RT = \"1\"",
+      "canonical_url": "https://gta6pcportstatus.com/crash-fixes/#err-dec-rt-delusion-va"
     }
   ]
 }
