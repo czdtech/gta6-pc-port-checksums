@@ -181,8 +181,13 @@ def main(argv: list[str]) -> int:
     )
     parser.add_argument(
         "targets",
-        nargs="+",
+        nargs="*",
         help="One or more local file paths or 64-hex SHA-256 digests to verify.",
+    )
+    parser.add_argument(
+        "--stats",
+        action="store_true",
+        help="Print ledger summary counts and verify digest uniqueness, then exit.",
     )
     parser.add_argument(
         "--ledger",
@@ -202,6 +207,36 @@ def main(argv: list[str]) -> int:
     except Exception as exc:
         print(f"[ERROR] Failed to read ledger {args.ledger}: {exc}", file=sys.stderr)
         return 3
+
+    if args.stats:
+        official = ledger.get("official", [])
+        malware = ledger.get("malware_blocklist", [])
+        decoys = ledger.get("fileless_decoys", [])
+        all_hashes = [e["sha256"].lower() for e in official + malware]
+        unique_ok = len(all_hashes) == len(set(all_hashes))
+        summary = {
+            "dataset_version": ledger.get("dataset_version", "unknown"),
+            "updated_at": ledger.get("updated_at"),
+            "official": len(official),
+            "malware_blocklist": len(malware),
+            "total_sha256": len(all_hashes),
+            "fileless_decoys": len(decoys),
+            "unique_hashes": len(set(all_hashes)),
+            "uniqueness_ok": unique_ok,
+        }
+        if args.json:
+            print(json.dumps(summary, indent=2))
+        else:
+            print(
+                f"Ledger {summary['dataset_version']} ({summary['updated_at']}): "
+                f"{summary['official']} official + {summary['malware_blocklist']} malware = "
+                f"{summary['total_sha256']} SHA-256 digests (+ {summary['fileless_decoys']} .github decoys), "
+                f"unique={summary['unique_hashes']} (ok={unique_ok})"
+            )
+        return 0 if unique_ok else 3
+
+    if not args.targets:
+        parser.error("the following arguments are required: targets (unless --stats is used)")
 
     worst_rc = 0
     results = []

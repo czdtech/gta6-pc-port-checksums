@@ -3,10 +3,46 @@
   <channel>
     <title>GTA 6 PC Port Status — Checksums, DMCA &amp; News Feed</title>
     <link>https://gta6pcportstatus.com/</link>
-    <description>Public open-data changelog and news dispatches from gta6pcportstatus.com: 386 verified SHA-256 release hashes &amp; malware blocklist alerts, 34-project HTTP/DMCA status updates, and 20 crash-code diagnostics. Zero game files or binaries.</description>
+    <description>Public open-data changelog and news dispatches from gta6pcportstatus.com: 433 verified SHA-256 release hashes (413 official + 20 malware blocklist + 2 .github decoys), 34-project Wave 4 HTTP/DMCA status updates (23 notices / ~15,600+ repos), and 20 crash-code diagnostics. Zero game files or binaries.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 04:50:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 GMT</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/czdtech/gta6-pc-port-checksums/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[v29: 433-Hash Verifier &amp; Wave 4 Checksum Sync] 413 official + 20 malware SHA-256 digests (+ 2 .github decoys) &amp; VODKA Legacy v0.8.8 / VODKA-RDNA v1.4.1 / JAXE v2026.12.18.5</title>
+      <link>https://gta6pcportstatus.com/scam-check/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-18:v29-433-hash-sync</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 GMT</pubDate>
+      <description>Expanded SHA-256 verifier &amp; open-data ledger to 433 unique digests (413 official + 20 blocklisted trojans + 2 fileless .github decoys), adding VODKA-RDNA v1.4.1, JAXE v2026.12.18.5 (superseded by v2026.12.18.7), and Vodka Legacy (NoMesh, cgz12345/vodka-legacy) v0.8.6–v0.8.8 alongside Wave 4 status (8 live ports + 5 tools HTTP 200, 14 DMCA 451, 7 offline 404 across 23 notices / ~15,600+ repos).</description>
+      <category>Changelog</category>
+      <category>v29: 433-Hash Verifier &amp; Wave 4 Checksum Sync</category>
+    </item>
+    <item>
+      <title>[v28: No AdSense &amp; Dec 18 Sync] Removed Google AdSense (PVEarn hold) &amp; synced Dec 17–18 releases + 433-hash verifier</title>
+      <link>https://gta6pcportstatus.com/projects/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-18:v28-no-adsense-dec-18-sync</guid>
+      <pubDate>Fri, 18 Dec 2026 07:30:00 GMT</pubDate>
+      <description>Synced Dec 17–18 releases: VODKA v0.7.7 (13,481★, VSH5 shader rebuild; vodka-rdna v1.4.2-pre.3, tequila v0.3.0), Clancy v1.9.9 (465★), JAXE v2026.12.18.7 (97.85 MB, #160 crash fix), Gimzzy V5-1 (238.39 MB), Darner v2026.12.17.01 (48.78 MB Gitea), ByBogdy GTAHub launcher-v2.0.0, git.larpcity.xyz v1.4-rc.2 &amp; neo-t15, AmericasLauncher v3.4.8, VILauncher v2.5.1, Kerosene v0.13.1-alpha, Veyra v2.2.5, Save Garage v1.64.0, VIctory-RX580 (vodka-legacy v0.8.8), and 20 malware blocklist hashes + 2 .github decoys.</description>
+      <category>Changelog</category>
+      <category>v28: No AdSense &amp; Dec 18 Sync</category>
+    </item>
+    <item>
+      <title>[v27: Wave 4 DMCA &amp; v0.7.6] Wave 4 DMCA flips 7 GitHub ports; synced VODKA v0.7.6 + 6 releases &amp; upgraded /scam-check/ triage</title>
+      <link>https://gta6pcportstatus.com/dmca-takedowns/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-16:v27-wave-4-dmca</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 GMT</pubDate>
+      <description>Take-Two Wave 4 DMCA (2026-12-15-take-two.md; 23 notices / ~15,600+ repos) flipped 7 previously LIVE ports off GitHub (8 LIVE / 14 DMCA / 7 GONE / 5 Tools): larpcity/larp (GH API 451 / Web 404) &amp; larpcity-neo offline while git.larpcity.xyz stays 200; Androtim/MiniXS flipped 404; LARP-AMD, VIctory-xmem, tyr0nsur/Darner, Foxhound &amp; ReVIctory flipped HTTP 451.</description>
+      <category>Changelog</category>
+      <category>v27: Wave 4 DMCA &amp; v0.7.6</category>
+    </item>
+    <item>
+      <title>[v25: Whiskey 404 &amp; Dec 15 Sync] Whiskey goes HTTP 404 (not DMCA); launched live release &amp; SHA-256 telemetry pipeline + Dec 15 repo sync</title>
+      <link>https://gta6pcportstatus.com/projects/whiskey/</link>
+      <guid isPermaLink="false">gta6pcportstatus:changelog:2026-12-15:v25-whiskey-404</guid>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+      <description>Whiskey (nerofrizzy/Whiskey &amp; user nerofrizzy) flipped HTTP 404 on Dec 15 (account/repo removed, NOT 451 DMCA; read-only source snapshot archived on git.gtahub.st/github/nerofrizzy--Whiskey).</description>
+      <category>Changelog</category>
+      <category>v25: Whiskey 404 &amp; Dec 15 Sync</category>
+    </item>
     <item>
       <title>[v23: 5 New Ports &amp; Malware] Added Whiskey, Clancy, JAXE, VIctory-RX580 &amp; Kerosene (34 repos), VODKA v0.7.1 Linux GUI, Darner DLSS 5, Gimzzy V4.8 &amp; veyra-nrv[.]com alert</title>
       <link>https://gta6pcportstatus.com/projects/whiskey/</link>

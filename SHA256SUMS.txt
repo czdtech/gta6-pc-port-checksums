@@ -1,0 +1,830 @@
+# GTA 6 PC Port Checksums — v29 Official Release Ledger (2026-12-18)
+# 413 verified official & community-pinned SHA-256 digests (0 game files, 0 malware).
+# Confirmed malware blocklist (20 hashes) & 2 .github decoys are tracked separately in data/sha256-ledger.json.
+
+# VODKA v0.7.7 | skuza-oss/vodka | 24205186 B | stable
+33adef9bf127396137a40876e6ff0eae59da65ca95745c61224234db10961971  vodka-win64.zip
+# VODKA v0.7.7 | skuza-oss/vodka | 18413347 B | stable
+2c9cfd25b29b2b6980ac545e1ec53665e6c90a0ecb4b18db9e21b9b604372be7  VODKA-Setup.exe
+# VODKA v0.7.7 | skuza-oss/vodka | 26318743 B | stable
+b1f7d2a418094d909a6667dba03966fdd00ecd4346929645201b8852c22fdd4e  vodka-linux-x86_64.tar.gz
+# VODKA-RDNA v1.4.2-pre.3 | VGLALALA/vodka-rdna (mirror: git.gtahub.st/VGLALALA/vodka-rdna) | 20758789 B | test
+a4f8846c7f861d146a8ab45ea2e254fa7dceeafc14a621ffb67da67e73c4a024  vodka-rdna-win64.zip
+# Clancy v1.9.9 | ka1qux/clancy-larp | 26133033 B | stable
+2c917de338a0e7c9a37458e24c138e0b163524e58e12a195a7de92cc79c855c5  Clancy-1.9.9.zip
+# Clancy v1.9.9 | ka1qux/clancy-larp | 21961089 B | stable
+8e7f3fc78daba42806639cc1c76f380e3f3fba9206f6250c30cd722e528cf5f5  Clancy-1.9.9-linux.zip
+# Tequila v0.3.0 | recompdev/tequila | 19448044 B | stable
+494ddccdd5665491e39e94e85629bf83e1e6904dab33a7e0827359a9289d6553  tequila-win64.zip
+# AmericasLauncher v3.4.8 | isaac-btw/AmericasLauncher | 73784123 B | stable
+68bcf838f2c2caf1cb42b4a33c04d826965e63472e463c13f8751d117bdd838a  AmericasLauncher-v3.4.8-win-x64.zip
+# Kerosene v0.13.1-alpha | ACDevkit/Kerosene | 9073383 B | stable
+c52a9c74a5204abc10d77c9ac7b42534f9a026adea42d8bdcd27c3c6240cf1ba  Kerosene-0.13.1-alpha-larp.zip
+# Kerosene v0.13.1-alpha | ACDevkit/Kerosene | 7812595 B | stable
+ffe26dffeab0b7d89740ae6cce684645bef7d5b07c057fdec60a197454d7ab06  Kerosene-0.13.1-alpha-victory-darner.zip
+# Save Garage v1.64.0 | NotHGM/save-garage | 46593022 B | stable
+23f47ea148998c00facc5593bb44cc3819a31c8080562b70c0725e734e8d7a17  SaveGarage-1.64.0-windows-x64.zip
+# Save Garage v1.64.0 | NotHGM/save-garage | 83215387 B | stable
+c53fcfedc81a19a01e627e65fd4099afddd9c24db41460376b9191c482acb2ed  SaveGarage-1.64.0-windows-x64-setup.exe
+# JAXE v2026.12.18.5 | git.gtahub.st/MrEikka/jaxe | 97850489 B | stable
+d2ad8d796c36f3e7dafe1602217122a83ffbedfad89f2a33bd5ee0118f5abd35  jaxe-v2026.12.18.5.zip
+# VODKA v0.7.6 | skuza-oss/vodka | 20368307 B | stable
+7424562edf1573cb1d5254295c37c36cba9babbf3b1a753a00c5515a9a706b72  vodka-win64.zip
+# VODKA v0.7.6 | skuza-oss/vodka | 15140437 B | stable
+f2995378555e5ba2cc65b09ee324ebdabf971acd6cde5225d0a6c2e60950219b  VODKA-Setup.exe
+# Clancy v1.9.3 | ka1qux/clancy-larp | 21057032 B | stable
+242a9e79333400c36d55b5e230e3e9d911926e1897f7bc97b0583621661832b1  Clancy-1.9.3-linux.zip
+# Clancy v1.9.3 | ka1qux/clancy-larp | 25180147 B | stable
+e656b173e12ca877939083febdbaf4b1a765f9f0da2cf897aaf16a838484361f  Clancy-1.9.3.zip
+# AmericasLauncher v3.4.5 | isaac-btw/AmericasLauncher | 73750800 B | stable
+f375bd33a2f38075281dcd6474a1950da72f26c6cda3d51c41a3b6f27f88be7f  AmericasLauncher-v3.4.5-win-x64.zip
+# Kerosene v0.13.0-alpha | ACDevkit/Kerosene | 8866618 B | stable
+33a200f8edf30075c761b999ea4f0fbc10a15a06d10a95efa26d8c95dc9ac4a5  Kerosene-0.13.0-alpha-larp.zip
+# Kerosene v0.13.0-alpha | ACDevkit/Kerosene | 7606827 B | stable
+f888c220ef71e498bf624baa20ec034f3fb8d6ea4252d55445a97339bbc3b6d6  Kerosene-0.13.0-alpha-victory-darner.zip
+# JAXE v2026.12.16.1 | git.gtahub.st/MrEikka/jaxe | 96878260 B | stable
+c3384b1e1b418d5c8d24adb4b50ae6db98e4bd68b1e152e41361f7816a91c9b3  jaxe-v2026.12.16.1.zip
+# VILauncher v2.5.1 | dazacode/vilauncher | 60335104 B | stable
+1c3171af0308a5d2e15971a43c95ee9ddbce1046896558eae4fcf4efaeef4ed2  VILauncher.exe
+# VILauncher v2.5.1 | dazacode/vilauncher | 42427967 B | stable
+c277398cd3c1aeea7e23806563794ea396c2820e6e1b230d0ec2b648f3bfff62  VILauncher_2.5.1_x64-setup.exe
+# VILauncher v2.5.1 | dazacode/vilauncher | 122255864 B | stable
+7c78fc4897e027bd9697476f95b2aa9bca8d26b05e0d2b2ab24a360c4465f1dd  VILauncher_2.5.1_amd64.AppImage
+# VILauncher v2.5.1 | dazacode/vilauncher | 86466755 B | stable
+832b915db2999824fcd337066d0d50df5fd8e7ea8eadde2d3898a6b4d9dae665  VILauncher-macos.app.tar.gz
+# XSEmu v0.7.8 | zortos293/XSEmu | 46666853 B | stable
+ed893d2483bc7e72ebc96373c311de5caaaa60f5f7ce496c0c02e9de83bbb49b  XSEmuLauncher-windows.zip
+# XSEmu v0.7.8 | zortos293/XSEmu | 33393144 B | stable
+ac30856e670ec8c3984681f4a80383aeda52347c04a1be7a26829371daa78d4d  XSEmuLauncher-linux-x86_64.AppImage
+# VODKA-RDNA v1.4.1 | VGLALALA/vodka-rdna (mirror: git.gtahub.st/VGLALALA/vodka-rdna) | 12778765 B | stable
+c3e189d847b7343b54243db480b13e946f72a5fd5fd2c24f9510c5457277e9f1  vodka-rdna-win64.zip
+# VODKA-RDNA v1.4.1-pre.4 | VGLALALA/vodka-rdna (mirror: git.gtahub.st/VGLALALA/vodka-rdna) | 12778878 B | test
+320b0e90f8d9c355839b0b4217c5848241608aa85e34d397b5ece59eaab7cdbc  vodka-rdna-win64.zip
+# VODKA-Linux-AMD v0.7.5-linux-amd.1 | Mhyster/vodka-linux-amd | 21992687 B | stable
+84461d2c6e51b5bcb2da14bc981c862a8d95242e1f1219847a63379b84cae060  vodka-v0.7.5-linux-amd.tar.gz
+# Tequila v0.3.0-pre | recompdev/tequila | 19087306 B | test
+0c20969da02c63be1d406414de72b1026782e7f8414f5bd1b5e1d95d5f18a85b  tequila-win64.zip
+# GIMZZY V4.8 | git.gtahub.st/gimzzy/GimzzyLarp (audited via XSEmu catalog.json) | 235390282 B | community
+34ad1ef250492efd21a52eae10505f6fa9bf8a06df4bb361aad55a563b0994c4  GimzzyLarpV4.8.zip
+# VIctory Bogdy launcher-v1.8.0 | git.gtahub.st/ByBogdy/victory-bogdy (GH 451 Wave 4 DMCA) | 15595520 B | stable
+df0beb8cd16ccb727a5e789f616c8058776d386c54b7e1da0186a860d1f55269  VIctory-Bogdy-Launcher.exe
+# Save Garage v1.63.1 | NotHGM/save-garage | 46489584 B | stable
+61a3ccd2be0be30f4805abb202e8b51f87b9a43a7b145b2b4df7f3e75d13b917  SaveGarage-1.63.1-windows-x64.zip
+# Save Garage v1.63.1 | NotHGM/save-garage | 83169655 B | stable
+4f6054abe37afc3475e86cd2815363f915ed712b0c2ec56867113efdf8a78f2f  SaveGarage-1.63.1-windows-x64-setup.exe
+# Vodka NoMesh v0.8.8 | cgz12345/vodka-legacy | 201406178 B | stable
+5bae52410780a4f5446ac9d705e174f38271b0d4c90e0e66b4303fff6812b8cd  vodka-nomesh-v0.8.8-win64.zip
+# Vodka NoMesh v0.8.7 | cgz12345/vodka-legacy | 200997535 B | stable
+89269dbbe0777095684eda1e461a202f4dd3a4726d8b1a2621608cc5bde8919b  vodka-nomesh-v0.8.7-win64.zip
+# Vodka NoMesh v0.8.6 | cgz12345/vodka-legacy | 199307081 B | stable
+3543b5bc6e5e87c01e94e700fd07aabfc0d244829aeb27934389f15472f9fc92  vodka-nomesh-v0.8.6-win64.zip
+# VODKA v0.7.1 | skuza-oss/vodka (mirror: git.gtahub.st/skuza/vodka) | 18398054 B | stable
+6a71a72e4ff896dda4811592e2cf4f1107b3929305f9e206e0d177a18bf158ff  vodka-win64.zip
+# VODKA v0.7.1 | skuza-oss/vodka (mirror: git.gtahub.st/skuza/vodka) | 13742259 B | stable
+82f371c24d23b82b4462471563e6d3676b18ab4f953c89f2fe77e8882adb1d42  VODKA-Setup.exe
+# VODKA v0.7.1 | skuza-oss/vodka (mirror: git.gtahub.st/skuza/vodka) | 13201406 B | stable
+c26d034c2a29a81552bf81014f072dba3f54a965cb2217c9f34a3d5ddf8541d2  vodka-linux-x86_64.tar.gz
+# Whiskey v0.1.1 | nerofrizzy/Whiskey | 18977937 B | stable
+c3520e69999eee2b51a87ca44243b2a01d0ea21ee82785e66c06b87e0e77c066  whiskey-win64.zip
+# Clancy v1.8.6 | ka1qux/clancy-larp | 24675433 B | stable
+a5bd5e7068ac16283c717169636f5b8ad24aa534cdb9fa613340b01befef626d  Clancy-1.8.6.zip
+# LarpCity v1.3.1 | github.com/larpcity/larp/releases (official) | 133940605 B | stable
+646510d49837cad8b7efc6adb5b48a7e1abcad36da95a07bee05cde66e6dd7a8  larp-v1.3.1-windows-FULL.zip
+# Darner v2026.12.13.02 | git.gtahub.st/TrustNo1/Darner (mirror: tyr0nsur/Darner) | 318203392 B | stable
+1597bf8713fccab3a31e9ed6ea27474acf4e0318e2f5c1f50d8191b222bd0692  darner.exe
+# AmericasLauncher v3.2.2 | isaac-btw/AmericasLauncher | 73439911 B | stable
+9bc1cb24b3eb5a44a88cb3d43e7bcd9cb6fea0f1069cb8db0b9584b8620c8d5b  AmericasLauncher-v3.2.2-win-x64.zip
+# MiniXS v2.2.0-rc.8 | Androtim/MiniXS | 35654144 B | test
+74178c7dd9d64fe6e7f69cb542229d8b9485252adfe8fb298976633a03ac1281  MiniXS.exe
+# MiniXS v2.1.2 | Androtim/MiniXS | 34950656 B | stable
+d8bd77189c3ff87c620523120db5b9bf2748b9b304709493afd6a24d280f91e6  MiniXS.exe
+# VODKA-RDNA v1.4.0 | VGLALALA/vodka-rdna | 12385730 B | stable
+7093a12c917558f1acbc2d111f66a70bc15a83e5408fab03e1ec4f4f3559c622  vodka-rdna-win64.zip
+# LarpCity Neo neo-t12 | larpcity/larpcity-neo | 133510783 B | test
+96ba41e9c86162bff26c4ef5cb88c051a9e389ad4d05a614efd52b839ec9e0b4  larpcity-neo-t12-windows-nvidia-FULL.zip
+# LARP-AMD amd-4.7.3 | iceboerg00/larp-amd | size N/A | stable
+37cf0273d5cd5eafaaea2547756636b1fe6449d5000b39c9d4401b3813176d85  larp-amd-4.7.3.zip
+# Kerosene v0.11.1-alpha | ACDevkit/Kerosene | 6840350 B | stable
+8e30717aecf466633bc9ca058170e75a6cb30553d0585643ba00c863b0623d9c  Kerosene-0.11.1-alpha-larp.zip
+# VIctory-RX580 v0.3.5 | bymsec/victory-rx580 | 71947706 B | stable
+f8f46a24860ac2dfe895b54a5a27efc527da623787d32e9a3a5c186f8e8f872d  OldWolf-rx580-simo.zip
+# Veyra v2.2.5 | Likely7/Veyra-NRVideo (github.com/Likely7/Veyra-NRVideo/releases ONLY) | 801517967 B | stable
+33570e6958582fc73304f470ec5e0d1b88c1d7225cb042a5ee521b286eca5e4e  Veyra-2.2.5-NVIDIA-win64-portable.zip
+# VODKA-RDNA v1.4.1-pre.1 | VGLALALA/vodka-rdna | 12550404 B | test
+5e056d96591ce606cbd9c368aa41890de77cc288b813264264051f5eb11ba5ca  vodka-rdna-win64.zip
+# VODKA-RDNA v1.3.3 | VGLALALA/vodka-rdna | 12358346 B | stable
+7b70213ed97fd0b1030c014f08e5c6178745fed75bd654b8137caa8f7493d1e0  vodka-rdna-win64.zip
+# VODKA-RDNA v1.3.2 | VGLALALA/vodka-rdna | 12357909 B | stable
+66c38ce7a5716e2954b8eb13085674aca564b2fc2fcbc58dcb892854fc25e429  vodka-rdna-win64.zip
+# VODKA-RDNA v1.3.1 | VGLALALA/vodka-rdna | 12353679 B | stable
+af29bf2e2093d07efc230ef2286ad1272caeb1c62fd423c2e871d26543e00dd9  vodka-rdna-win64.zip
+# VODKA-Linux-AMD v0.7.0-linux-amd.1 | Mhyster/vodka-linux-amd | 18888107 B | stable
+ee5a2675a5eca2d48ca8594053edfe479ead1cf6b974bd7fe04a45388bca43b7  vodka-v0.7.0-linux-amd.tar.gz
+# LarpCity Neo neo-t12 | larpcity/larpcity-neo | 133520607 B | test
+85caf3d0f84b4ac0935b106626a53deedc72036977058d3f6c3efce12350accf  larpcity-neo-t12-windows-amd-FULL.zip
+# LarpCity Neo neo-t12 | larpcity/larpcity-neo | size N/A | test
+dfa213fb276cd2a9c70c91db3562585956ee66c2f0a469c36328343c489bc14e  LarpNeo/bin/larp.exe (NVIDIA)
+# LarpCity Neo neo-t12 | larpcity/larpcity-neo | size N/A | test
+ca36fc3ecb3a9e329652574204028ec0be7e6f737a7aebd6faac120b582e2c47  LarpNeo/bin/larp.exe (AMD)
+# LarpCity Neo neo-t11 | larpcity/larpcity-neo | 133359603 B | test
+11de99cb9a3a4a8d6c22059bf07c5d619e7a24fa29456acae496860599a88b8a  larpcity-neo-t11-windows-nvidia-FULL.zip
+# LarpCity Neo neo-t11 | larpcity/larpcity-neo | 133369182 B | test
+906c19f159e5cfac447d9f0a109c49e48c63e7381af0a27be9aea612765cf095  larpcity-neo-t11-windows-amd-FULL.zip
+# LarpCity Neo neo-t11 | larpcity/larpcity-neo | size N/A | test
+2903d14702ccdd247417b77e8c922264a3a0eb0f7a2070ef6cd51876e99d1a46  LarpNeo/bin/larp.exe (NVIDIA)
+# LarpCity Neo neo-t11 | larpcity/larpcity-neo | size N/A | test
+a6ba929e44d661506eabfa4952e5dc972b5ac0457aa1cfb335e3ae6d3d56e3ad  LarpNeo/bin/larp.exe (AMD)
+# MiniXS v2.2.0-rc.7 | Androtim/MiniXS | 35644928 B | test
+c309e348ddeda3b159dd4a8bdc56208042ec3bed645afb2fdf18f6ebae604875  MiniXS.exe
+# MiniXS v2.2.0-rc.5 | Androtim/MiniXS | 35638784 B | test
+85d8763d811c9ff0a00bb27735dec8f4b2b94cb34a72b83e63b10f1f6865b794  MiniXS.exe
+# MiniXS v2.2.0-rc.4 | Androtim/MiniXS | 35644416 B | test
+9b55c338848378dc4278978398b32fcfa7416f8bf8c72196d2f8850befc6d037  MiniXS.exe
+# MiniXS v2.2.0-rc.3 | Androtim/MiniXS | 35722240 B | test
+9949d794c8bf874948ba483168264944b60b6c485866db87676d29811e40cb39  MiniXS.exe
+# VIctory-xmem xmemlauncher-latest (v0.3.3) | lobomfz/VIctory-xmem | 180224 B | test
+7b120cb0b66ca137d87131fe117d4ea8cb8fe9a06be67cdec52eaa8dea653c25  xmemlauncher-x86_64.flatpak
+# Broadside-RT rt-test-14 | Kemerd/Broadside-RT | 14716207 B | stable
+3d5f9120950b68068f6695fa965d9ea3addc50173639605dc10a0267938afc66  Broadside-RT-test-14.zip
+# Veyra v2.2.5 | Likely7/Veyra-NRVideo (github.com/Likely7/Veyra-NRVideo/releases ONLY) | 987337062 B | stable
+64e59f6b8cddc4e131ef4b3237a3198965ffe9f8728fc97e6f1b4c491b5f1b52  Veyra-2.2.5-AMD-win64-portable.zip
+# Veyra v2.2.5 | Likely7/Veyra-NRVideo (github.com/Likely7/Veyra-NRVideo/releases ONLY) | 1887436800 B | stable
+59385b889b75aba8c1bc4d94f5f8ad68301229b065dbc8c0d91a55ff44ec1321  Veyra-2.2.5-NVIDIA-win64-portable-RadioSub.zip.001
+# Veyra v2.2.5 | Likely7/Veyra-NRVideo (github.com/Likely7/Veyra-NRVideo/releases ONLY) | 1273913659 B | stable
+492dd3b77e86079fa84d7a35dff472b4bd4b466d9b96e81c8873f435ab4a5af5  Veyra-2.2.5-NVIDIA-win64-portable-RadioSub.zip.002
+# Veyra v2.2.5 | Likely7/Veyra-NRVideo (github.com/Likely7/Veyra-NRVideo/releases ONLY) | size N/A | stable
+5739ab42524bc1f0d081b905386c50401fc9d9c00e28c736b2bc9d7a4e12090d  Veyra-2.2.5-NVIDIA-win64-portable-RadioSub.zip
+# Veyra v2.2.5 | Likely7/Veyra-NRVideo (github.com/Likely7/Veyra-NRVideo/releases ONLY) | 1887436800 B | stable
+e352a57cb453788e77fda587879a6b761403fadd4a36d6441a584ef37c0a5094  Veyra-2.2.5-AMD-win64-portable-RadioSub.zip.001
+# Veyra v2.2.5 | Likely7/Veyra-NRVideo (github.com/Likely7/Veyra-NRVideo/releases ONLY) | 1459733000 B | stable
+f3f8316825a6009471c6ccf4558d24566efc4465dda3b81925c183e544b06826  Veyra-2.2.5-AMD-win64-portable-RadioSub.zip.002
+# Veyra v2.2.5 | Likely7/Veyra-NRVideo (github.com/Likely7/Veyra-NRVideo/releases ONLY) | size N/A | stable
+d6e134dcada7ca6ebff957b5c50f93f073ae18f57cbac6c4387578b4211221d6  Veyra-2.2.5-AMD-win64-portable-RadioSub.zip
+# Veyra v2.2.5 | Likely7/Veyra-NRVideo (github.com/Likely7/Veyra-NRVideo/releases ONLY) | 1303 B | stable
+c795f8bfa4e205b74217ca8edfbec3f20a9a220bbf5b59161163d5017e945d1a  Veyra-portable-update-v1.json
+# Veyra v2.2.5-sources | Likely7/Veyra-NRVideo (github.com/Likely7/Veyra-NRVideo/releases ONLY) | 26978232 B | stable
+e5d28cdf201a287964e146cf68a36ce1576ba3fa68bfd506ee633fa00305c268  FFmpeg-9.0.2-Veyra-patched-source.zip
+# Veyra v2.2.5-sources | Likely7/Veyra-NRVideo (github.com/Likely7/Veyra-NRVideo/releases ONLY) | 54235649 B | stable
+badadf44952d13b316a03d7ca20e2a8d200a4449346bf06b0e11802a48ca80d4  Veyra-2.2.1-remoteplay-dovi-source.zip
+# Veyra v2.2.5-sources | Likely7/Veyra-NRVideo (github.com/Likely7/Veyra-NRVideo/releases ONLY) | 29336 B | stable
+20a21b3eacba798bb60a057f78238ab20ef4f14c229507dda9436d5dce80815a  Veyra-2.2.2-rdna3-network-source.zip
+# Veyra v2.2.5-sources | Likely7/Veyra-NRVideo (github.com/Likely7/Veyra-NRVideo/releases ONLY) | 97006631 B | stable
+9d60fdc14f28adb37bae6adc0e792016f775f2aa2923030f283cb5992a1f1732  Veyra-2.2.5-source.zip
+# Clancy v1.8.6 | ka1qux/clancy-larp | 20481461 B | stable
+c8b17f7b84d56e7f0b812bf18554671655ad8543355232c366e2b20ffa08609c  Clancy-1.8.6-linux.zip
+# Clancy v1.8.5 | ka1qux/clancy-larp | 20474521 B | stable
+10fc14e184c0b8d971c1792774668032330ab4784b23696d36ee5607e893ae2f  Clancy-1.8.5-linux.zip
+# Clancy v1.8.5 | ka1qux/clancy-larp | 24546454 B | stable
+48e86db658b4ce046d30fadc48d9f5db8eae6d4bd4b850f7780df2c45695772e  Clancy-1.8.5.zip
+# Whiskey v0.1.1 | nerofrizzy/Whiskey | 11601591 B | stable
+80a87ff5ef1868e1f154db9069e0e837df700b088ac5d5aa3314fd1fdd717dcf  whiskey-source.zip
+# Whiskey v0.1.0 | nerofrizzy/Whiskey | 11310177 B | stable
+b6fec15c313c453eece73f2adfadd0b46b4855fbc8f6db2281a3ec3177c4a261  whiskey-source.zip
+# Whiskey v0.1.0 | nerofrizzy/Whiskey | 18663478 B | stable
+e7c4fd45aa1fc1186dcc18fed1853bfa760aa2aa355eb901ccde16be3ec7bc0e  whiskey-win64.zip
+# Kerosene v0.11.1-alpha | ACDevkit/Kerosene | 5580583 B | stable
+b6069c4090c636363d76500c0fe7e4861459a19b6c776d8b7c1866822f970611  Kerosene-0.11.1-alpha-victory-darner.zip
+# Kerosene v0.11.0-alpha | ACDevkit/Kerosene | 5883760 B | stable
+62445e2197a55662655d963144290cd380a122e01d7e3689a072107523ceb257  Kerosene-0.11.0-alpha-larp.zip
+# Kerosene v0.11.0-alpha | ACDevkit/Kerosene | 4624231 B | stable
+31625a58fd42f284420ef4fe5c8d87adec7735cea2e54a761bf8f56189cd843b  Kerosene-0.11.0-alpha-victory-darner.zip
+# VIctory-RX580 v0.3.4 | bymsec/victory-rx580 | 71763998 B | stable
+995639a3fdf6d0032ff54301875f738b626e56ed5456b6a0ac7e6a66321561ca  OldWolf-rx580-simo.zip
+# VIctory Bogdy v2.2.0 | ByBogdy/victory-bogdy | 28461568 B | stable
+c97f06c07697192ac087e097eb950659e10051a320c31f789347990677a3f4e5  victory-amd.exe
+# VIctory Bogdy v2.2.0 | ByBogdy/victory-bogdy | 150764023 B | stable
+2feed771f3cb614cde53374bc1b11306c5793e1ca86296bc27798d06aa57aad9  victory-bogdy-v2.2.0-windows-x64-x86-64-v3.zip
+# VIctory Bogdy launcher-v1.5.0 | ByBogdy/victory-bogdy | 14811648 B | stable
+8755e2acc8bf63462fa8aa901c4b88a86b74ea2b841ffd59f6634fee8e99ef9b  VIctory-Bogdy-Launcher.exe
+# Leila v2.1.0 | tshadofr/Leila | 132911104 B | stable
+fa65557ef146d87bf2ab5327ec17a4d207d3195fc14a0ec2b1448bcbb0abb8a8  Leila.exe
+# Leila v2.0.0 | tshadofr/Leila | 117934080 B | stable
+c79f95799a0ee554d5de333501f6ab49a69e43b8af66a9a3231060c94b48be64  leila.exe
+# OceanDrive v0.9.41 | oceanport.site/SpaYco/OceanDrive | 124142576 B | stable
+dcac2e7b1d8f946ffe446c23577e5c334cb3a7f752fd59118351a7304fb7ae93  OceanDrive-0.9.41-by-SpaYco-windows-x64.zip
+# OceanDrive v0.9.40 | oceanport.site/SpaYco/OceanDrive | 124109298 B | stable
+7449db6bef82ca3e1888c309eea932b3cc30f98b381d278458a1eca4525e5a48  OceanDrive-0.9.40-by-SpaYco-windows-x64.zip
+# DropItLikeItsHot v1.4.1 | RicerBoy/DropItLikeItsHot | 167187996 B | stable
+b56f969f8a7409ab5228eaad29e9de359f7dbd6fbb2c1b2fdb219577c6b2a1b2  dilih-stable-1.4.1.zip
+# DropItLikeItsHot v1.4 | RicerBoy/DropItLikeItsHot | 161244245 B | stable
+6479fee7a37423849b7ea050d55ac3b9017810c343764d89d51d8f337234224e  dilih-stable-1.4.zip
+# AURA v1.1.0-amd | nogueiraaaabb/aura | 144180712 B | stable
+4cb2d98f6d4784e7045741e76e0a61404693e5a879925e411f378078d4afebd2  AURA-v1.1.0-AMD-windows.zip
+# AURA v1.1.0 | nogueiraaaabb/aura | 331395608 B | stable
+ad1277dc7b31ef06fc6214e19d031b4580107a2db272b5c5a73407bbf621280a  AURA-v1.1.0-NVIDIA-windows.zip
+# Vodka NoMesh v0.8.5 | cgz12345/larp-nomesh-patch | 196779930 B | stable
+feb1838e7cfee38290de5e1275041f5b344b5c021eab37ef4cdbb9e532e68de0  vodka-nomesh-v0.8.5-win64.zip
+# Vodka NoMesh v0.8.4 | cgz12345/larp-nomesh-patch | 199256378 B | stable
+a08abcdfd1b8cd4a0a32c9d0b3444e140ecab603f55eca833e3684ec501a72f6  vodka-nomesh-v0.8.4-win64.zip
+# VIctory-SandBar v0.3.2 | SandBar-developer/VIctory-SandBar | 7801519 B | stable
+76890d0eb222a66d6009bbd5d734d3868288b7a1884db4296ee80220c7e73cfd  VIctory-SandBar-0.3.2-5f53e6a5.zip
+# VIctory-SandBar v0.3.1 | SandBar-developer/VIctory-SandBar | 7864558 B | stable
+6b1806b97a2add033956f7943fc260f04930e66b3672101d52a117ef0c3e388e  VIctory-SandBar-0.3.1-d16230da.zip
+# SHADDER v10.0 | shadder6/SHADDER | 11324132 B | stable
+4852a13534cc71fd87a4d149e35df2454d2e34fdc98a8619f7bc44206d96bd67  SHADDER-v10.0-Source.zip
+# SHADDER v10.0 | shadder6/SHADDER | 357248305 B | stable
+e8f8bd9144bad00a4ae2bc1afa531bfc6ba4011b980ead08588e7d59a0ac4cce  SHADDER-v10.0-Windows.zip
+# SHADDER v9.0 | shadder6/SHADDER | 19594137 B | stable
+8a148cd939f174b13904247175a37d0b58463bb9cb6b0db138c27be7d3e9ac87  SHADDER-v9.0-Windows.zip
+# SixM p11.193 | traidy2222/sixm | 9393629 B | stable
+53bc66a876da3296984ea4cf94587fec239869d7fa3fc11d1c91d1acb09109a0  sixm-mod-p11.zip
+# SixM p11.193 | traidy2222/sixm | 5313952 B | stable
+353e1b547993038e44f9365f47d20114b524f75dc3b66f9e10154adb593be1cb  sixm-server-p11.zip
+# SixM p11.193 | traidy2222/sixm | 12901376 B | stable
+8b3f81b06f0394acfcd16b1e17e3c57729616d5912d1742a82dc4d82c77df523  sixm-server.exe
+# SixM p11.193 | traidy2222/sixm | 2212 B | stable
+5f6a7ffe55698c9bf06ffe78ede8eda5fa75c40fff9fab5300b25fc487c2b36d  sixm-voice-resource.zip
+# SixM p11.193 | traidy2222/sixm | 21153280 B | stable
+1b3e0116bec7717a125a2e5883e9ae337fd87fb50dbd6f13c2380f4a8feae3e5  sixm.dll
+# SixM p11.193 | traidy2222/sixm | 1090048 B | stable
+108b93dcb6513b320ea1546a84878f6a929b5508e173483b07abc3f4db14088d  sixm_host.dll
+# Tequila v0.2.0 | recompdev/tequila | 17976107 B | stable
+ea85d99d77fac8f90e704af1949cc5141e32ce493bb00b799d5fbcf5a1b50146  tequila-win64.zip
+# Tequila v0.1.0 | recompdev/tequila | 17666004 B | stable
+7937edad31dc58ff4ed9b6664c3790ce5e8be84a8f4428815533e401d3fa42da  tequila-win64.zip
+# JustCity v0.1.5 | JustNowaa/JustCity | 9956456 B | stable
+3f1f3cef27abbea7bd402ff3bc019ec023f159a26cd9887d377a63671b220cde  JustCity-v0.1.5.zip
+# JustCity v0.1.4 | JustNowaa/JustCity | 9756426 B | stable
+eae5d538e16b29648383bb8eb1bd228615de16953932216293108a50ee5eed8e  JustCity-v0.1.4.zip
+# funk-larp v1.5.5 | funkyraptorzz/funk-larp | 18824279 B | stable
+c552e46201222dd7d494f53a36a9d993da0e9aa7ab9596c94caa28f02044681b  funk-larp-v1.5.5-win64.zip
+# funk-larp v1.5.4 | funkyraptorzz/funk-larp | 18812318 B | stable
+05a4160e070bb653166cc5cf5de27299bf4ce304d7593cbaaf3921c26b3bfcb2  funk-larp-v1.5.4-win64.zip
+# LumeGX-RDNA1 v1.0.8-beta.2 | gabztoo/LumeGX-RDNA1 | 15200109 B | test
+acfb2de4eb83c37b53ddb98924a1f713aeea2712ec2d08bc2b09109f2c44bdc1  LumeGX-1.0.8-beta.2.zip
+# LumeGX-RDNA1 v1.0.8-beta.1 | gabztoo/LumeGX-RDNA1 | 15197337 B | test
+24f63b5dbadd778a563efcbaed637998103f827a9af97841711e37d8503aa41a  LumeGX-1.0.8-beta.1.zip
+# AmericasLauncher v3.2.1 | isaac-btw/AmericasLauncher | 73181488 B | stable
+c3bfa1f5bb319323d15b36f8cd1960e71f3f1d3db597e2fea1b4fd679602cf03  AmericasLauncher-v3.2.1-win-x64.zip
+# LARP-AMD amd-4.7.3 | iceboerg00/larp-amd | size N/A | stable
+a2cb53ac29d8ccd6167be4f5f1bc39f47744b49aa44a2e1fe1f23e19dd8f9abe  bin/larp.exe
+# Clancy v1.8.3 | ka1qux/clancy-larp | size N/A | stable
+48a7eb1519690154cec0b66ff2642e58b7092c42346e045f1e357c1bddec827b  Clancy-1.8.3.zip
+# Clancy v1.8.3 | ka1qux/clancy-larp | size N/A | stable
+057628c456049d264fce30ed6404ca92107302821dbb45ac227c95050a17682b  bin/clancy.exe
+# VODKA v0.7.0 | skuza-oss/vodka | size N/A | stable
+5b13c9a6b0df6579185e0d856c015afacced2a65d93d4817838ba18f98880a19  vodka-win64.zip
+# VODKA v0.7.0 | skuza-oss/vodka | size N/A | stable
+f2b06d8bcc588ec130666e1b19244b726ebd2d172a4820aaa7f4288450e1c41d  vodka.exe
+# VODKA-RDNA v1.4.0 | VGLALALA/vodka-rdna | size N/A | stable
+3d601aafb7614bdd8741599c0f2685a23f23dc2a3ea239c5b0696deb1f7b1adb  vodka.exe
+# Save Garage v1.61.0 | NotHGM/save-garage | 40302962 B | stable
+76521059949e395c541e64de46845461b4c69d29514558a18754f2ae34eec447  SaveGarage-1.61.0-linux-x64.tar.gz
+# Save Garage v1.61.0 | NotHGM/save-garage | 59269167 B | stable
+bae5b6df8472844ffea444614f5c8bfb7c376fa3a01e3b39ca8e9d4e4288bc60  SaveGarage-1.61.0-macos.dmg
+# Save Garage v1.61.0 | NotHGM/save-garage | 29847155 B | stable
+21b3e75f5c928085c2f1ed7fe141e10512a068f6705a0998bfc24377adb0c562  SaveGarage-1.61.0-macos.zip
+# Save Garage v1.61.0 | NotHGM/save-garage | 82826587 B | stable
+b9d8c94890061180abea699ed2458d6a6c18fc039f4ecfcf27d3e1daf012c361  SaveGarage-1.61.0-windows-x64-setup.exe
+# Save Garage v1.61.0 | NotHGM/save-garage | 45798565 B | stable
+4b9852eaceb11b9ba73ff8c5e74dae4f6458f78695b490c5518e7d500e919829  SaveGarage-1.61.0-windows-x64.zip
+# Save Garage v1.61.0 | NotHGM/save-garage | 350552 B | stable
+1d00f78c46c3d0c5d3c6d855a07075838b45bae9d87a3c2722e302b5222144d3  savegarage-worker-ps5.elf
+# DelusionFix v2.0.0-experimental.3.rc.1 | DelusionalWizard/DelusionFix | 9383004 B | test
+8fc1903f73679ec130a4d1111149f2cc3c276a08e1eeec5dd36a774ae48654e8  Delusion-source.zip
+# DelusionFix v2.0.0-experimental.3.rc.1 | DelusionalWizard/DelusionFix | 12150401 B | test
+7b49c389f4234a3414d67edf41f57a8fa3015ec90d1ef18cbc011dc2c93a62cb  Delusion.zip
+# DelusionFix v2.0.0-experimental.2 | DelusionalWizard/DelusionFix | 9182924 B | test
+90a57ec6f612fcbe1f30366ef179ce2958cfc09a343d93139d070e3c7a98c166  Delusion-source.zip
+# DelusionFix v2.0.0-experimental.2 | DelusionalWizard/DelusionFix | 12409273 B | test
+175808213f91f7cc3e30fa45f990d2f46b7d7ea955f54dc832fb290429237b13  Delusion.zip
+# DelusionFix v1.7.2 | DelusionalWizard/DelusionFix | 16953929 B | stable
+8b7a60abf27c12ccd91554e2d8dcdd236ad915e10632a9c3f0d8fc0b0b1c28d8  DelusionFix.zip
+# DelusionFix v1.7.2 | DelusionalWizard/DelusionFix | 16953924 B | stable
+1caeeb55a6e56735c929eb5b12b32c18b336ccf4edcae8bff55d5a662e9dd0d7  DelusionFix8GB.zip
+# DelusionFix v1.7.2 | DelusionalWizard/DelusionFix | 301056 B | stable
+c3974cc6f1abc166f81475bd01ea9bde681992bf0ce1c6b7daf0ca53154fdf82  LarpGpuFixer.exe
+# ViceHex v1.39.0 | spk-c/ViceHex | 33920929 B | stable
+af15d247467b55c235620578ac92b98221fe2ed76f7e99b2a19f09d610a78e21  ViceHex-1.39.0-linux-x64-desktop.tar.gz
+# ViceHex v1.39.0 | spk-c/ViceHex | 17665599 B | stable
+ea82eba6805027843d1dd3af7daf57b10345b0e1289a323039ad79d40f77f5cd  ViceHex-1.39.0-macos-arm64-desktop.zip
+# ViceHex v1.39.0 | spk-c/ViceHex | 16824651 B | stable
+1fbad83df56e98050a0b919a1383c96c869826082d408ba69db53719785087cc  ViceHex-1.39.0-macos-x64-desktop.zip
+# ViceHex v1.39.0 | spk-c/ViceHex | 18598503 B | stable
+cc20e7c6c9f100a705ba686c2de5b994757d7dc0adcb2771648c3c09b0a43c21  ViceHex-1.39.0-windows-x64-desktop.zip
+# ViceHex v1.39.0 | spk-c/ViceHex | 16544517 B | stable
+5cd2af3b1316814012e06c06ca43291b9a0ab1a6e92f99a2bbeda586d1d8869c  ViceHex-1.39.0-windows-x64-setup.exe
+# ViceLauncher v2.4.5 | LuckyHead11/ViceLauncher | 35514872 B | stable
+6fedeb38f32f87c56d2a5632565f6389e99a0302dbf76fb5ef99be573a737188  ViceLauncher-2.4.5-linux-x86_64.AppImage
+# ViceLauncher v2.4.5 | LuckyHead11/ViceLauncher | 30993838 B | stable
+b762cc2d048b49bd0df43cc49f99e1c29cf0870580af086f90471445040a7666  ViceLauncher-2.4.5-linux-x86_64.deb
+# ViceLauncher v2.4.5 | LuckyHead11/ViceLauncher | 34678170 B | stable
+535d6246bc8640a59f546c0f29e62e39980b18fea2df6470bfdb7f02b6540c01  ViceLauncher-2.4.5-linux-x86_64.rpm
+# ViceLauncher v2.4.5 | LuckyHead11/ViceLauncher | 34642417 B | stable
+d6ca9c23f80aba9149c5a4241ccb33218eb7ea0666e0019bf5f5776501ee02c0  ViceLauncher-2.4.5-linux-x86_64.tar.gz
+# ViceLauncher v2.4.5 | LuckyHead11/ViceLauncher | 34818093 B | stable
+c0631060463cebf4e0e7c052529b2d03021f8aa7973b079838aa6d8846808e53  ViceLauncher-2.4.5-linux-x86_64.zip
+# ViceLauncher v2.4.5 | LuckyHead11/ViceLauncher | 95495290 B | stable
+d14681e0041dcd489ba8604336f3127d1ef217457a1a003f2625b5b13d3ae6a9  ViceLauncher-2.4.5-portable-win-x64.zip
+# ViceLauncher v2.4.5 | LuckyHead11/ViceLauncher | 71574898 B | stable
+e0a843c5bff8a5d54e39a5c00079e538b1a1331816606e0753c0e610a7845acb  ViceLauncher-Setup-2.4.5.exe
+# Launcher-do-rafa vodka-v0.7.1 | RParagon/Launcher-do-rafa | 19676610 B | stable
+bf044e2b8dca6e7662a5323df1d5578cb3d3090222872735e0dcd1dde247428a  larp-leve.zip
+# Launcher-do-rafa vodka-v0.7.1 | RParagon/Launcher-do-rafa | 13079574 B | stable
+908d74356172e385774b96b70c12c9d4725f40c97610cadf6410f6bc6e4cd3bb  vodka-v0.7.1-source.zip
+# Launcher-do-rafa vodka-v0.7.1 | RParagon/Launcher-do-rafa | 111871229 B | stable
+b9e84a78f9bb0600ddb6bf74f00c5d45e22ea695ee30e70f37f77447e51e0cc4  vodka-windows.zip
+# AmericasLauncher-linux v0.1.7 | isaac-btw/AmericasLauncher-linux | 43801080 B | stable
+13a36c62e89946b42a1b01c79a4e8011be8d666b005ce69b4e558e67532c3acb  AmericasLauncher-v0.1.7-linux-x64.AppImage
+# AmericasLauncher-linux v0.1.7 | isaac-btw/AmericasLauncher-linux | 46653793 B | stable
+879a406d10a383386fd60edfa372b13a7a8f1989d82063189d586c4f6ef0360a  AmericasLauncher-v0.1.7-linux-x64.tar.gz
+# ScriptHook VI v0.6.0 | modpapi/scripthook-vi | 12083883 B | stable
+8e28f3771555c5111860012a368726129e4a83543ed434cb5837cfa7abe9d54f  scripthook-vi-0.6.0-game-folder.zip
+# ScriptHook VI v0.6.0 | modpapi/scripthook-vi | 12030345 B | stable
+a069006a3162150a7f10bdb9324ec57fc72ddf75387958ffce52fa6a16082d07  scripthook-vi-0.6.0-mods-folder.zip
+# ScriptHook VI v0.6.0 | modpapi/scripthook-vi | 12084081 B | stable
+9b5edc2455472389dd9b27439521893e55797d24f64888e9ce0da994bd0d19a1  scripthook-vi-0.6.0-runner.zip
+# ScriptHook VI v0.6.0 | modpapi/scripthook-vi | 7449477 B | stable
+6b57d1c708ceed000af546ec6ba3aeccea70defc67b06167fa88ac0767adc295  shvi-sdk-0.6.0.tar.gz
+# ScriptHook VI v0.6.0 | modpapi/scripthook-vi | 7879515 B | stable
+bbb7042854da6360883b976e0145422ecca48384694ef1d409312ca30fe5cef5  shvi-sdk-0.6.0.zip
+# chiev-vi v0.7.5 | Lechefdev/chiev-vi | 8913408 B | stable
+eab358ee6c3113b187d1695432ffc6a59f0f58e5ccef4738bce03d0b2db93cde  Chiev-VI-Setup.exe
+# chiev-vi v0.7.5 | Lechefdev/chiev-vi | 4928661 B | stable
+230dafb38295c9826d607c042305283bf1d9ee221fca1368edd3e68921c984b6  Chiev-VI-v0.7.5.zip
+# Menyoo DX12 v4.2.8 | joeplenty/menyoo-dx12 | 86456490 B | stable
+8a3b475180231f57fcacf0a833afbc03e7b71b0471d9a179a726c3c665bef9ec  Menyoo-DX12-v4.2.8-Windows-x64.zip
+# Menyoo DX12 v4.2.8 | joeplenty/menyoo-dx12 | 7484307 B | stable
+1351a2e96b7dfc122a94bb8d4d2675cda0cada9cb9597ac4a47e568d714197c6  Menyoo-Online-v4.2.8-Windows-x64.zip
+# Truekeys v0.4.4 | FiveNine/truekeys | 2232857 B | stable
+07aca668f166bd896512e932180bb188855a1e194add10555a74284da28ce8d5  truekeys-0.4.4-windows.zip
+# Truekeys v0.4.4 | FiveNine/truekeys | 4241408 B | stable
+4ebb94184d58d735cb01f2101cfa27b61ae34dd8d09fe2bc6ee6b7e76abc647d  truekeys-installer.exe
+# VODKA v0.7.0 | skuza-oss/vodka (mirror: git.gtahub.st/skuza/vodka) | 13542992 B | stable
+ce0abf26e39e8f995debce429fe40a3aebd2c2413cf762b18199d9a428b743d4  VODKA-Setup.exe
+# VILauncher v2.5.0 | dazacode/vilauncher | 60427264 B | stable
+6aee3c374510177a7379bdf16ff46ee56ce1837c2713e83eab04cc186cf8d3db  VILauncher.exe
+# VILauncher v2.5.0 | dazacode/vilauncher | 42463451 B | stable
+4a5a4afe2a642a6d62717b9b5f5b349d2b90defc1234aa0b01eae2221e98e8e8  VILauncher_2.5.0_x64-setup.exe
+# XSEmu v0.7.7 | zortos293/XSEmu | 46633861 B | stable
+caa3caec433d7b22b1bbaa1abda772f9fc93484f1dfffec80239e7eb717c2d91  XSEmuLauncher-windows.zip
+# LarpCity Neo neo-t10 | larpcity/larpcity-neo | 132458814 B | test
+a782142c337fa1f09d8b9c66695fb714c241cc11cf384477f2242bd2479eab8c  larpcity-neo-t10-windows-nvidia-FULL.zip
+# MiniXS v2.2.0-rc.6 | Androtim/MiniXS | 35648512 B | test
+9b5dbafa9a0cdfa9d036483c3bcd8cb6679f8346c8217123e7e83fd431f560a2  MiniXS.exe
+# Darner v2026.12.12.03 | git.gtahub.st/TrustNo1/Darner (mirror: tyr0nsur/Darner) | 41252864 B | stable
+689958981de7d5d15a6807651ea147c9c063bee49de99a92bed54b1c8d3b1ded  darner.exe
+# AmericasLauncher v3.2.0 | isaac-btw/AmericasLauncher | 73162499 B | stable
+72833a81b09e70468f9991f435ec8656750bffd09a1d3df72dcafead7a0c902d  AmericasLauncher-v3.2.0-win-x64.zip
+# AmericasLauncher v3.1.0 | isaac-btw/AmericasLauncher | 73097530 B | stable
+ac0687983fc4400bc33d75183ea55997a21d30a22e9a6edaf99001d9b2c6686b  AmericasLauncher-v3.1.0-win-x64.zip
+# XSEmu v0.7.7 | zortos293/XSEmu | 33372664 B | stable
+706881d73793854d0016611c83b521df0f3bf1552476e644cf44191a52c02f1d  XSEmuLauncher-linux-x86_64.AppImage
+# LarpCity Neo neo-t10 | larpcity/larpcity-neo | 132468701 B | test
+f5c8112628f2a239f8c9c38eb11127cbe3770ba3bf05acb580031787f059eff4  larpcity-neo-t10-windows-amd-FULL.zip
+# LarpCity Neo neo-t10 | larpcity/larpcity-neo | 4688721 B | test
+8e6f036f95089f30024e13217cfa2629e06bc80b0ab736db4229a0833f7f44a3  neo-t10-amd-r2-candidate.zip
+# LarpCity Neo neo-t10 | larpcity/larpcity-neo | 20340 B | test
+04172e8d728d3281efb7d220cec883b28adaedbac8000a1db01e28c1622abd30  neo-t10-amd-r2.patch
+# LarpCity Neo neo-t10 | larpcity/larpcity-neo | 4564 B | test
+a212e385964b0d3d7b699b621d15ea064ada2a969e68ba6763a16ebee3d62639  neo-t10-amd-sdk.zip
+# MiniXS v0.2.21 | Androtim/MiniXS-Launcher | 23858176 B | stable
+4bb12b89de7c7aafa91a327b8de6dceeae2d489577b0acb12d6d84a4a095dc45  MiniVI-Launcher-portable.exe
+# MiniXS v0.2.21 | Androtim/MiniXS-Launcher | 5443729 B | stable
+05fbd13e1b6c5f1b58fe376d9674fbab42614a94e84474778cbee964a145d129  MiniVI-Launcher-setup.exe
+# MiniXS v0.2.21 | Androtim/MiniXS-Launcher | 9564044 B | stable
+4037c7297e4e84c5caa6b53427444d582d1bc1a20f36ce5f4b6e8d82199c18dd  MiniXS-Launcher-linux-amd64.deb
+# MiniXS v0.2.21 | Androtim/MiniXS-Launcher | 92150264 B | stable
+d8c94d9af1ec604a1a21d09c782e34d0db08be1cf31ca55fea229903fac61f97  MiniXS-Launcher-linux-x86_64.AppImage
+# VILauncher v2.5.0 | dazacode/vilauncher | 86678854 B | stable
+abc66d0fbf450420da92187dd713deff6e879054bc6ca63b465559dd1d1234de  VILauncher_2.5.0_universal.dmg
+# VILauncher v2.5.0 | dazacode/vilauncher | 122251768 B | stable
+3016301e8063365f4903ad8e1ab51dd029f4e3ca4444d50e0d95374f46ef2686  VILauncher_2.5.0_amd64.AppImage
+# VILauncher v2.5.0 | dazacode/vilauncher | 44384268 B | stable
+2e103e863b0f7e3ecde764526c189f4b3c07c2760919962f4a67f6b3a804d3a1  VILauncher_2.5.0_amd64.deb
+# VILauncher v2.5.0 | dazacode/vilauncher | 44389068 B | stable
+7badf2346a7d4f5e08f64a659b91c2944aff28f62504e4dcc73b9901eba30243  VILauncher-2.5.0-1.x86_64.rpm
+# VILauncher v2.5.0 | dazacode/vilauncher | 86480716 B | stable
+16b7ead36ce933e9aa31cbd91619afd14d3cf9287e3bc8f5f88cd7ee8978ec15  VILauncher-macos.app.tar.gz
+# VILauncher v2.3.0 | dazacode/vilauncher | 58741760 B | stable
+7e42fc921332b0332a444856d6bdc688d7f1e39ce4d389ff59dc5f0a9eaa2187  VILauncher.exe
+# VILauncher v2.3.0 | dazacode/vilauncher | 42039431 B | stable
+1936f6a7686cf132835011595a4b5688ee848069ca431a7a766db1e2e2a3082e  VILauncher_2.3.0_x64-setup.exe
+# VILauncher v2.3.0 | dazacode/vilauncher | 85920533 B | stable
+a0c43a29dcc55ff49b4326951a4aeb45e4acccbab903713d83986e658e7e1d86  VILauncher_2.3.0_universal.dmg
+# VILauncher v2.3.0 | dazacode/vilauncher | 121854456 B | stable
+abf9a1b23daf6f7d5d2079186f3a653b9221c2b99fa7825302baf9955076a5f1  VILauncher_2.3.0_amd64.AppImage
+# VILauncher v2.3.0 | dazacode/vilauncher | 43970626 B | stable
+7914b9d03c49c3dda0b9279022870fea636655dc64f2e6e9fa36efdd8e94a173  VILauncher_2.3.0_amd64.deb
+# VILauncher v2.3.0 | dazacode/vilauncher | 85687675 B | stable
+edd8e8fbbcc14be5d99e68be6e54dcf11aa1d45fb4007f90b4f5622e9fc2b91f  VILauncher-macos.app.tar.gz
+# VILauncher v2.2.1 | dazacode/vilauncher | 57844224 B | stable
+4f55d894dd2aa19c82fbc78678e7ef3bfee20a2dd6a8546ee042e4a3d577b903  VILauncher.exe
+# VILauncher v2.2.1 | dazacode/vilauncher | 41856557 B | stable
+ada6203a9d2a966c6ca3f9d0744c4fc2c8541e24241324a024f820a07e02ce94  VILauncher_2.2.1_x64-setup.exe
+# VILauncher v2.2.1 | dazacode/vilauncher | 85423777 B | stable
+671aefb4451c495067d9750ebff9effaffcca207887d7bfbe1288098845023ba  VILauncher_2.2.1_universal.dmg
+# VILauncher v2.2.1 | dazacode/vilauncher | 121604600 B | stable
+7710ddb7606d546d6d831f3c9265336ab6ef249552e837847d412921a6e4c773  VILauncher_2.2.1_amd64.AppImage
+# VILauncher v2.2.1 | dazacode/vilauncher | 43701176 B | stable
+bd90ca984fe267ba00b66de26296a73856b091c5ac5aab9d64a4f378a004708a  VILauncher_2.2.1_amd64.deb
+# VILauncher v2.2.1 | dazacode/vilauncher | 85227586 B | stable
+7c6fbd706688344aa5014e0a3ee5e100751c36bcd49e02d1883faefb582851d5  VILauncher-macos.app.tar.gz
+# VILauncher v2.2.0 | dazacode/vilauncher | 57609728 B | stable
+7f8ddea98fce89a585508089257f6170f68c56289679aa7cfd492466d0a30c7c  VILauncher.exe
+# VILauncher v2.2.0 | dazacode/vilauncher | 41802039 B | stable
+46b1895f7201b6f68b9a6d349b3deca83e5757a5c54b937af6dff1b3d991bcd0  VILauncher_2.2.0_x64-setup.exe
+# VILauncher v2.2.0 | dazacode/vilauncher | 85317374 B | stable
+190b6a61795da10272b85cdb5f9905093089e4eeb65cd6f34b99d8900ae12c81  VILauncher_2.2.0_universal.dmg
+# VILauncher v2.2.0 | dazacode/vilauncher | 121575928 B | stable
+3225e5626a652aa8f16ee56df70781db374abe7580f72d28c98a5d1612f233f5  VILauncher_2.2.0_amd64.AppImage
+# VILauncher v2.2.0 | dazacode/vilauncher | 43640084 B | stable
+d24f0e79d9b119508a2a70a1d1385b7705f682b1509e55c13e9f8d58c43b6904  VILauncher_2.2.0_amd64.deb
+# VILauncher v2.2.0 | dazacode/vilauncher | 85119093 B | stable
+968d156078fcbeb81a8d1f42d67be4a3a949ba21df0377898bef6624265aaffd  VILauncher-macos.app.tar.gz
+# VILauncher v2.1.1 | dazacode/vilauncher | 55625216 B | stable
+eb687d425d82b69277e546d3b1c2089cfbe947084156c11dcfa74704c256cfaf  VILauncher.exe
+# VILauncher v2.1.1 | dazacode/vilauncher | 41242853 B | stable
+8d8630207e6026c668680d93419591efe062bd3c49f3586565fb11489dbe5c4a  VILauncher_2.1.1_x64-setup.exe
+# VILauncher v2.1.1 | dazacode/vilauncher | 84092341 B | stable
+45879403c62b5d31d9a94269f9276e6fca5ee3baed33d390ce34f7958460a04d  VILauncher_2.1.1_universal.dmg
+# VILauncher v2.1.1 | dazacode/vilauncher | 70666744 B | stable
+f2d2be1f78a91a15d2988ca01f8e8a42b13a1d8fabaeae9bba6901950282cff4  VILauncher_2.1.1_amd64.AppImage
+# VILauncher v2.1.1 | dazacode/vilauncher | 42993326 B | stable
+7492e849cc391c9674b48e197702506afc402c4a1ebb1010bd8a4a569fa62521  VILauncher_2.1.1_amd64.deb
+# VILauncher v2.1.1 | dazacode/vilauncher | 83889103 B | stable
+a6629a73f1a10467eaed79716d6667409b209e96cb48955494589ce7b6e23b26  VILauncher-macos.app.tar.gz
+# LarpCity v1.3.1 | github.com/larpcity/larp/releases (official) | 18052269 B | stable
+48bab3736681e32bf7bf2c4271a26dbaa7c0c32b3fc109ee647c818c0ac2b67b  larp-v1.3.1-windows-UPDATE.zip
+# LarpCity v1.3.1 | github.com/larpcity/larp/releases (official) | 134476888 B | stable
+cc0a6fc2a5e7551d432a38a36b60c4f24f2aca9f9630ce2b7064aab55f50fa50  larp-v1.3.1-amd-windows-amd-FULL.zip
+# LarpCity v1.3.1 | github.com/larpcity/larp/releases (official) | 18588424 B | stable
+6f8ba3566c6250c236971159fbf3d913c2168178d2738fc8f3dc2d092f31c996  larp-v1.3.1-amd-windows-amd-UPDATE.zip
+# LarpCity v1.3.1 | github.com/larpcity/larp/releases (official) | 135903790 B | stable
+165a771190c5693ceb1f7d63743f861cf1ee8e04ffa4935ebc94bc4f14e17e2b  larp-v1.3.1-arc-windows-arc-FULL.zip
+# LarpCity v1.3.1 | github.com/larpcity/larp/releases (official) | 20015327 B | stable
+9261f0902ad991a871ea4375dd60f124c421f1578b18d68f6c45f0f63dcf5e43  larp-v1.3.1-arc-windows-arc-UPDATE.zip
+# LarpCity v1.3.1 | github.com/larpcity/larp/releases (official) | 134542175 B | stable
+f290cb841ea9287383e3ba559795ff3d44477ae27f0ca99d64f7c9e738be999e  larp-v1.3.1-linux-linux-FULL.zip
+# LarpCity v1.3.1 | github.com/larpcity/larp/releases (official) | 18657703 B | stable
+d411960823a1d35d21ecbc1869a5df03827a22b64a7ab446233e013af21f58ba  larp-v1.3.1-linux-linux-UPDATE.zip
+# LarpCity v1.3.1 | github.com/larpcity/larp/releases (official) | size N/A | stable
+8e0461e4868939d031b71e47aa9490d1a5b1c22535f41941280db9664ea2da96  larp.exe (Windows NVIDIA)
+# LarpCity v1.3.1 | github.com/larpcity/larp/releases (official) | size N/A | stable
+a50d13ed91163236030e2c72ccb65831ed09431790933973930877d6afb95b96  larp.exe (Windows AMD)
+# LarpCity v1.3.1 | github.com/larpcity/larp/releases (official) | size N/A | stable
+26d887c986b60bec49e82927c2afb868598262f0e07a77c381a0245fc2275969  larp.exe (Windows Intel Arc)
+# LarpCity v1.3.1 | github.com/larpcity/larp/releases (official) | size N/A | stable
+d3ca942e2c0905c43d046448eab7c949ab3c6d0372744a6db6a99087bf6b7a55  larp.exe (Linux/Proton)
+# VODKA v0.6.3 | skuza-oss/vodka (mirror: git.gtahub.st/skuza/vodka) | 13234036 B | stable
+45c1a1c37902264d595fc162a465881ba8adac56d41cb56d40b2a07fb8ce7f35  VODKA-Setup.exe
+# VODKA v0.6.3 | skuza-oss/vodka (mirror: git.gtahub.st/skuza/vodka) | 17717542 B | stable
+648141989cbd35a587e784c62411f35020a91a6a2b477e69dbe3951f2b952786  vodka-win64.zip
+# VODKA v0.6.2 | skuza-oss/vodka (mirror: git.gtahub.st/skuza/vodka) | 13232803 B | stable
+940215ef97c545e4691102d22b4db0f0273a4fc1d62942d1d0d2d91416653e3e  VODKA-Setup.exe
+# VODKA v0.6.2 | skuza-oss/vodka (mirror: git.gtahub.st/skuza/vodka) | 17716227 B | stable
+a40de0eb46cb157386fb10579c5914c4d994a1fd2949e558f588ec07847cb14f  vodka-win64.zip
+# VODKA v0.6.1 | skuza-oss/vodka (mirror: git.gtahub.st/skuza/vodka) | 12889218 B | stable
+f442f05f825e35d41cb2c20a4a5595d1df3e0b6376ec3de05f757f97698afa7a  VODKA-Setup.exe
+# VODKA v0.6.1 | skuza-oss/vodka (mirror: git.gtahub.st/skuza/vodka) | 17351992 B | stable
+c8ad9fe90938b6ad6d34b4731242c82a784f9336a2f5aef1c100bb2020b69ec4  vodka-win64.zip
+# VODKA v0.6.0 | skuza-oss/vodka (mirror: git.gtahub.st/skuza/vodka) | 12895386 B | stable
+07d3c0fe99782f8d978a5ef38afa6847422bd6ced2484c2895a66b1cb1e594ea  VODKA-Setup.exe
+# VODKA v0.6.0 | skuza-oss/vodka (mirror: git.gtahub.st/skuza/vodka) | 17353251 B | stable
+9ac826fb485f3254a298e916caa51d4e573095656cbdcdcdd3ad3a01b820607b  vodka-win64.zip
+# VODKA-RDNA v1.3.0 | VGLALALA/vodka-rdna | 12480335 B | stable
+5fdbbea942188ccbd7871d61167f27f6aa670c779e44a94fb5d95d35c221f059  vodka-rdna-win64.zip
+# VODKA-RDNA v1.2.3 | VGLALALA/vodka-rdna | 12462720 B | stable
+e2d5909b5fc80701da7591aecfa8e7188c08ebbd53bcb1f2ab4524514228243c  vodka-rdna-win64.zip
+# VODKA-RDNA v1.2.2 | VGLALALA/vodka-rdna | 12460247 B | stable
+56f425e6e8796fa3ae2cf3b34ebe6d90a2b6fd9df64a081e03f0baaf44653ddf  vodka-rdna-win64.zip
+# VODKA-Linux-AMD v0.6.3-linux-amd.1 | Mhyster/vodka-linux-amd | 18509366 B | stable
+6545877e39842fa6d4a1540d58498cf3b34dd740ad0e1687e8b9449ea76476f1  vodka-v0.6.3-linux-amd.tar.gz
+# VODKA-Linux-AMD v0.5.5-linux-amd.1 | Mhyster/vodka-linux-amd | 18140946 B | stable
+70041ee5942cba3ddf22530f6d78723b9e1d0b5b64f0bbbd24b240ed0047e7ce  vodka-v0.5.5-linux-amd.tar.gz
+# LarpCity Neo neo-t9 | larpcity/larpcity-neo | 132443719 B | test
+db9047158eb789ef865bebd08f5e85327d9a1c95ad3a8dc2853be81369d6b974  larpcity-neo-t9-windows-amd-FULL.zip
+# LarpCity Neo neo-t9 | larpcity/larpcity-neo | 132434279 B | test
+f4aa002b36fe11260fba630ede274662415ea00c8bef5d095b2adc959517ac24  larpcity-neo-t9-windows-nvidia-FULL.zip
+# LarpCity Neo neo-t8 | larpcity/larpcity-neo | 134955310 B | test
+d964aaffed6525eda113398d960b8ecb40e14f8dc9410235de63c975fc8d75ce  larpcity-neo-t8-windows-nvidia-FULL.zip
+# LarpCity Neo neo-t7 | larpcity/larpcity-neo | 135402917 B | test
+f310a23a19376c910aea16f3a1a936cb9a21c8e86e02fb050ecf4bea4f5e1001  larpcity-neo-t7-windows-nvidia-FULL.zip
+# LarpCity Neo neo-t9 | larpcity/larpcity-neo | size N/A | test
+059dad35d6c24b82dc269c05809cd36a4fecf5bd819b7e87e807993b73092054  LarpNeo/bin/larp.exe (NVIDIA)
+# LarpCity Neo neo-t9 | larpcity/larpcity-neo | size N/A | test
+4f8b16f3de63131913469c5b17605fdf303990901135e3d4bacaa1a84fdf6699  LarpNeo/bin/larp.exe (AMD)
+# LARP-AMD amd-4.7.2 | iceboerg00/larp-amd | 128634116 B | stable
+e1cae645f45c6a446f11ef8c1abf4332b454d019090fb4bd35cb2dea05329757  larp-amd-4.7.2.zip
+# LARP-AMD amd-4.7.1 | iceboerg00/larp-amd | 128633730 B | stable
+6ac81aebfdd9c121ecc73f4a149df2395d6a1db676d141f9039269051c5b6556  larp-amd-4.7.1.zip
+# LARP-AMD amd-4.7 | iceboerg00/larp-amd | 128633917 B | stable
+cb9674a31ddf39e366c6399623e5072fad92d0894a1d68e5688eac9089418ced  larp-amd-4.7.zip
+# Darner v2026.12.12.02 | git.gtahub.st/TrustNo1/Darner (mirror: tyr0nsur/Darner) | 41270784 B | stable
+854c23402c4463e1656853d921a5cddf9bfa9ca320fa64db297d02f5239bd314  darner.exe
+# Darner v2026.12.12.01 | git.gtahub.st/TrustNo1/Darner (mirror: tyr0nsur/Darner) | 41194496 B | stable
+9e87a4055995178c665882245b51cc4e1c691ecaaccebc61202e18151990abf0  darner.exe
+# Darner v2026.12.11.02 | git.gtahub.st/TrustNo1/Darner (mirror: tyr0nsur/Darner) | 40551424 B | stable
+a4c412888760d0855c73a72faed0ab6830afd368de0d8b3e838c2e92694b2803  darner.exe
+# AmericasLauncher v3.0.6 | isaac-btw/AmericasLauncher | 70167877 B | stable
+6fb206f50e57019c39ad275262ee57f24df2b3da556440b561137d4587b73701  AmericasLauncher-v3.0.6-win-x64.zip
+# AmericasLauncher v3.0.5 | isaac-btw/AmericasLauncher | 70105326 B | stable
+f6d7462f41f66d52ffec43a91a5ea14d65001464bff306c94f3542e7445cd0fd  AmericasLauncher-v3.0.5-win-x64.zip
+# AmericasLauncher v3.0.4 | isaac-btw/AmericasLauncher | 70105486 B | stable
+9e9159a84db5cf2b09cd2d4ef38a91e6c60d0cc19e4176687db8c70c10cd661e  AmericasLauncher-v3.0.4-win-x64.zip
+# AmericasLauncher v3.0.3 | isaac-btw/AmericasLauncher | 70105165 B | stable
+0a3ac9994761c8e9b0504ece26986cda04c8c0ffa591534def531f22baa61686  AmericasLauncher-v3.0.3-win-x64.zip
+# AmericasLauncher v3.0.2 | isaac-btw/AmericasLauncher | 70105823 B | stable
+e3d4eb975f6b9388e7a2b028d94f482489bdacccfcfaaa09e3154f86080cb7ef  AmericasLauncher-v3.0.2-win-x64.zip
+# AmericasLauncher v3.0.1 | isaac-btw/AmericasLauncher | 70085096 B | stable
+c8e53651088ba84a979084ae89cfff3d721baf2c5c5751be5ce609220436af6c  AmericasLauncher-v3.0.1-win-x64.zip
+# AmericasLauncher v3.0.0 | isaac-btw/AmericasLauncher | 70084160 B | stable
+fd729941789131724320adbd210824dd2ba4df4bcd3bce8a995ee764cff5ce0e  AmericasLauncher-v3.0.0-win-x64.zip
+# AmericasLauncher v2.7.3 | isaac-btw/AmericasLauncher | 70013183 B | stable
+cb43dde2ea12f2c5613793857b3162fb9606df81c7615632bbc73bd8522de2c5  AmericasLauncher-v2.7.3-win-x64.zip
+# AmericasLauncher v2.7.2 | isaac-btw/AmericasLauncher | 69910369 B | stable
+5e2c54a2ddcedd89d4fde69cf850e7faded795cb174040534da702392d916586  AmericasLauncher-v2.7.2-win-x64.zip
+# XSEmu v0.7.6 | zortos293/XSEmu | 33339896 B | stable
+6aa7935d3404749aa7edfd271e30aa3b903b59c83ed79852646bb6e4bc023d8b  XSEmuLauncher-linux-x86_64.AppImage
+# XSEmu v0.7.6 | zortos293/XSEmu | 46600922 B | stable
+4a48f0ed75ab9908b2e993e631fdde8b6146ad6df087f66e6a42a61671928864  XSEmuLauncher-windows.zip
+# XSEmu v0.7.5 | zortos293/XSEmu | 33335800 B | stable
+28aba1c7ff94c9bcf5f7dd7b6e56032d17f72d84f735fcb6ec2ba0bd5db03b7c  XSEmuLauncher-linux-x86_64.AppImage
+# XSEmu v0.7.5 | zortos293/XSEmu | 46596914 B | stable
+070c6b406d9b55c40865f31dba45227953158b50410da9a49d5cf8aa809fcb0f  XSEmuLauncher-windows.zip
+# GIMZZY 4.7 | git.gtahub.st/gimzzy/GimzzyLarp (pinned in XSEmu) | size N/A | stable
+088fe67c1c6ebe93a5262448ffbd5e01ca57d5824388d786a02d302081fd2756  GimzzyLarpV4.7-xsemu.zip
+# GIMZZY 4.7 | git.gtahub.st/gimzzy/GimzzyLarp (pinned in XSEmu) | size N/A | stable
+0f73de2fde1e192316d83ae2cfadafe957841a48d8d5537dd17424d26084a758  Gimzzy-Larp1/bin/larp.exe
+# Clancy v1.8.1 | ka1qux/clancy-larp | 20460682 B | stable
+916f782b49743cc081f8c3f5ed00d1a5f56f108d8ffb67fb475623073a895c9b  Clancy-1.8.1-linux.zip
+# Clancy v1.8.1 | ka1qux/clancy-larp | 24127580 B | stable
+05c7ef9ecfa6fe51ef8f130a9fd00117edbb56389267f4df2e2a2a2fdc3e5f80  Clancy-1.8.1.zip
+# Clancy v1.8.0 | ka1qux/clancy-larp | 20459439 B | stable
+80a61fbee06569922a1365dc081b41460163f906ffa07704fdbccfefc0768806  Clancy-1.8.0-linux.zip
+# Clancy v1.8.0 | ka1qux/clancy-larp | 24104749 B | stable
+135535a973da3b73620451737dde39a9ae674081eceb733b3f3b9db43c4fbd50  Clancy-1.8.0.zip
+# Clancy v1.7.8 | ka1qux/clancy-larp | 23894609 B | stable
+07e873e1e1d3fdbd2681dad89952ff040b38588bf687b9254a001ac2f93cbad0  Clancy-1.7.8.zip
+# MiniXS v2.2.0-rc.2 | Androtim/MiniXS | 35039232 B | test
+42b399f1b3b750f776956f375f64f5d1d99ab0a41e10b0453905b479840d21f0  MiniXS.exe
+# MiniXS v2.2.0-rc.1 | Androtim/MiniXS | 35039232 B | test
+3d797f1ad02d4c6067538de6a3de2d8800161ef101aaf8400f900db9ba9eaceb  MiniXS.exe
+# MiniXS v2.1.3-rc.1 | Androtim/MiniXS | 34954240 B | test
+96726a31e53731dfd016b49f4b810861cbd7b07af0808204a39b26f43c5bc833  MiniXS.exe
+# DropItLikeItsHot v1.3.2 | RicerBoy/DropItLikeItsHot | 140762185 B | stable
+a7f99d1369fe81122666f1ca9fe3440c08ec6f06d3bf2be0adf345f5665f3c0b  Larp-dilih-1.3.2.zip
+# JAXE v2026.12.12.2 | git.gtahub.st/MrEikka/jaxe (Community-pinned via XSEmu) | size N/A | community
+41bd0f641b2a997d000b90e40e0b9e85dd25e864bdd4019fb978e2e50fbe49e9  jaxe-v2026.12.12.2.zip
+# JAXE v2026.12.12.2 | git.gtahub.st/MrEikka/jaxe (Community-pinned via XSEmu) | size N/A | community
+ff4c1c6741747c794b32d2aa4ab551f59467d766bee9c34af754db5337b1d233  bin/jaxe.exe
+# VIctory-xmem xmemlauncher-latest | lobomfz/VIctory-xmem | 179896 B | test
+9fcf553c07e5ce5df076bd5f1fd8d9b41c6f8dff4ccbb85a3f13d191c91fcdf7  xmemlauncher-x86_64.flatpak
+# VIctory Bogdy v2.1.0 | ByBogdy/victory-bogdy | 18858496 B | stable
+597ad2efeedb282ac5301d5ccf0d01d657423a0521b4773206cd175db0316bc9  victory-amd.exe
+# VIctory Bogdy v2.1.0 | ByBogdy/victory-bogdy | 72214737 B | stable
+a52d0c3ad9eb4ff156eb0585729b5eb98cf8ea40fee20b1e3b03c9da3c34d045  victory-bogdy-v2.1.0-windows-x64-x86-64-v3.zip
+# VIctory Bogdy v2.0.0 | ByBogdy/victory-bogdy | 18164736 B | stable
+0aa270dafd939a4fb346972586b2c1a3ffe6f32f167db95f054ef943ffc0a178  victory-amd.exe
+# VIctory Bogdy v2.0.0 | ByBogdy/victory-bogdy | 14134078 B | stable
+696a6f67a5d24da2002428942edd67e64bd2ec24304056d35117df370997f2cd  victory-bogdy-v2.0.0-windows-x64-x86-64-v3.zip
+# Bandaid 1.0.7 | dasidk/bandaid | 147005382 B | stable
+ab34d551f3f79358fa71102575dfc16686815bd15f6e1226610c179d08339842  bandaid-20261208.zip
+# LarpCeption v1.2.0-rea-super2 | larpalpatin/LarpCeption | 19663872 B | stable
+30b43f90c21df94f054ca8292aece94ea86f24812289bb8c37644ea2f2147077  larp.exe
+# LarpCeption v1.2.0-rea-super2 | larpalpatin/LarpCeption | 172082365 B | stable
+45b5e820fc91934d4f0a77111db3ef5e7b2ae3ccf771337a9a35af1b6865e418  LarpCeption-v1.2.0-rea-super2-windows-x64.zip
+# LarpCity v1.3.1-rc.4 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 133214404 B | test
+472225c05981ab0f7782abb4a5a41bf082a5a736b6d083bebc2f249c25059c6b  larp-v1.3.1-rc.4-windows-FULL.zip
+# LarpCity v1.3.1-rc.4 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 18014158 B | test
+512989e98c6bee6bb726486a4de5a8828a692e5a125e79c9f2da6dcfabd23ded  larp-v1.3.1-rc.4-windows-UPDATE.zip
+# LarpCity v1.3.1-linux-rc.4 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 133812982 B | test
+563c92d63fa9481085730c0edcd50ebd93394a82161132ee13f04791655cb1ef  larp-v1.3.1-linux-rc.4-linux-FULL.zip
+# LarpCity v1.3.1-linux-rc.4 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 18616598 B | test
+303006565cdc704a0ec8d4a40fee8bfe6c528ce1db31af39a4c75299cc7de241  larp-v1.3.1-linux-rc.4-linux-UPDATE.zip
+# LarpCity v1.3.1-arc-rc.4 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 135174557 B | test
+5d680f5f4a721dfad7878c89ca231d77fe0c39a73bf27173dde4f55c142cf65c  larp-v1.3.1-arc-rc.4-windows-arc-FULL.zip
+# LarpCity v1.3.1-arc-rc.4 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 19974184 B | test
+2f2692f6e1012223e5e2d01b143b9a3f6353a5ee6b2a7565f9e1e1a6a99954d7  larp-v1.3.1-arc-rc.4-windows-arc-UPDATE.zip
+# LarpCity v1.3.1-amd-rc.4 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 133747868 B | test
+5453b8e75df84b4e25277dea33fd084bf4bb545e7c658f2edbdef4ae75c962cf  larp-v1.3.1-amd-rc.4-windows-amd-FULL.zip
+# LarpCity v1.3.1-amd-rc.4 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 18547494 B | test
+05931c2d04e75aa10ed5efc415105b8ba940924842f8dee44f32176c858bdda4  larp-v1.3.1-amd-rc.4-windows-amd-UPDATE.zip
+# LarpCity v1.3.1-rc.3 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 133089465 B | test
+e7e207fec26bb310bde473882786e10e3e223ba57e42b1031380293f4b8562e0  larp-v1.3.1-rc.3-windows-FULL.zip
+# LarpCity v1.3.1-rc.3 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 17889272 B | test
+01b9da7003c82354dee938b3edbec9ad6e1632c2f68120f7875560330609f07c  larp-v1.3.1-rc.3-windows-UPDATE.zip
+# LarpCity v1.3.1-rc.2 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 133093563 B | test
+6b5be4d99d7417928e1667678c722d9a23bf4dd73391468c13592bbf9c0ddca3  larp-v1.3.1-rc.2-windows-FULL.zip
+# LarpCity v1.3.1-rc.2 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 17893332 B | test
+58ba896cc95f29b0e616b10f69c75adf41b7b6751548f90caee950fd73dc5811  larp-v1.3.1-rc.2-windows-UPDATE.zip
+# LarpCity v1.3.1-rc.1 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 133006146 B | test
+0de3f815f2f0d19600293763abf1a102852a527bda9d9755606d534559a60819  larp-v1.3.1-rc.1-windows-FULL.zip
+# LarpCity v1.3.1-rc.1 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 17805870 B | test
+e49eebd531a6217796cd1b6903d8957dc1e8ceb001b048453fa3d3edf41ffc1f  larp-v1.3.1-rc.1-windows-UPDATE.zip
+# LarpCity v1.3.1-linux-rc.3 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 133659886 B | test
+708469254aa466d49b430da19adcc6dede839c57970750e6b39f2d655288c999  larp-v1.3.1-linux-rc.3-linux-FULL.zip
+# LarpCity v1.3.1-linux-rc.3 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 18463576 B | test
+1afe50d91ae47a3617bf71e4835e9dc635308dac2be1efce6b961fac2a57deef  larp-v1.3.1-linux-rc.3-linux-UPDATE.zip
+# LarpCity v1.3.1-linux-rc.2 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 133658763 B | test
+81c3950bb057ed3c5e341dad45c020278d789f2052bde8194bf0cad1f39df350  larp-v1.3.1-linux-rc.2-linux-FULL.zip
+# LarpCity v1.3.1-linux-rc.2 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | 18462409 B | test
+70820781d0343f5d3eefc70de9578426a0eb22cc6debb22043f2c77166ac45a4  larp-v1.3.1-linux-rc.2-linux-UPDATE.zip
+# LarpCity v1.3.1-rc.4 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | test
+a8adbce46244e714f715e2bed0d6b56a47f12ab8dc01ac31a0ab1e869ea79782  bin\larp.exe (Win NVIDIA)
+# LarpCity v1.3.1-amd-rc.4 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | test
+d648b88dff2d9a256729e9f67bc9484f4e87877487ede52251ff145eeab6931a  bin\larp.exe (Win AMD)
+# LarpCity v1.3.1-linux-rc.4 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | test
+3e8358c7160e8b40ca5086005ff1aa78611019a81aaf75048d2b7f04107fe45f  bin/larp.exe (Linux)
+# LarpCity v1.3.1-arc-rc.4 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | test
+c703deb690607611c1c53255fb08cb325d2bd60a70775f4dd975d6b12ba3941b  bin\larp.exe (Intel Arc)
+# LarpCity Neo neo-t6 | larpcity/larpcity-neo | 135016638 B | test
+7f26eca0d2219733013378ad5270641dcea530711bb6adf8235ae0ec678a6362  larpcity-neo-t6-windows-nvidia-FULL.zip
+# LarpCity Neo neo-t6 | larpcity/larpcity-neo | size N/A | test
+6b52fbb1a0f891acdb3f690442b13fd747c003d969cc11d44ce768eef6684ab0  LarpNeo/bin/larp.exe (Neo NVIDIA)
+# LarpCity Neo neo-t6 | larpcity/larpcity-neo | 135613401 B | test
+1d6d8fd1d515428b86421b1ba46fa2213f579e242b6527bcae571c8860482294  larpcity-neo-t6-windows-amd-FULL.zip
+# LarpCity Neo neo-t6 | larpcity/larpcity-neo | size N/A | test
+1018b644997dfe19678c58eb160292d8f17757fdbf667d9e4b2f757519a432c1  LarpNeo/bin/larp.exe (Neo AMD)
+# LarpCity v1.3.0 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | stable
+4b8e5aa91feb90ff199679624efef402dc9864d11773533fc7d075d734873be7  larp-v1.3.0-windows-FULL.zip
+# LarpCity v1.3.0 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | stable
+19497e9de1002550fe7faa16444a5367b49a94ea1d125d4dc5bb083cf5828841  larp-v1.3.0-windows-UPDATE.zip
+# LarpCity v1.3.0 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | stable
+486050ec3b81a4688138f298db549116249ffe67e558eeb55b51638903c4115c  bin\larp.exe (Win NVIDIA)
+# LarpCity v1.3.0 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | stable
+e767d83f171e1fbbe5526382f6fc766b973d24fcb01e4c45d59fa1bdea256f73  larp-v1.3.0-amd-windows-amd-FULL.zip
+# LarpCity v1.3.0 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | stable
+db7e5873a7be1deea8575e87b510d8714a0351322b7f2aa7475bc19e98ad0d38  larp-v1.3.0-amd-windows-amd-UPDATE.zip
+# LarpCity v1.3.0 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | stable
+31dc46a7a7c46732b7b8bca0a7e2efe91008fc9c763eca566b15e85564d41e4b  bin\larp.exe (Win AMD)
+# LarpCity v1.3.0 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | stable
+42d5b11d2e86e531f76470e1449bd21944e72e65a7ecc9f38112c673b10b13fd  larp-v1.3.0-linux-linux-FULL.zip
+# LarpCity v1.3.0 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | stable
+110aa2298ffd310f6ad690ea44dc5cdda91a9377ccd8afce6ed19672a29198aa  larp-v1.3.0-linux-linux-UPDATE.zip
+# LarpCity v1.3.0 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | stable
+dae9523d791a8c30c191e04e3de927996c8227f96490fe0e62d5a2287f041e9d  bin/larp.exe (Linux)
+# LarpCity arc-rc.1 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | test
+04a4e44f265edc249f7f4332b996f833317b42b5c9538874d6264ddf30207f78  larp-v1.3.0-arc-rc.1-windows-arc-FULL.zip
+# LarpCity arc-rc.1 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | test
+ca5a385ac0b2cabbf27737a5551b74985b68d8b8030f2c43b69356d4369f6d60  larp-v1.3.0-arc-rc.1-windows-arc-UPDATE.zip
+# LarpCity 1.2.6-rc.2 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | test
+8e430a951163d12076b67bb015b2a76583d97828f240f2226361bc5cbfe1e5fc  larp-v1.2.6-rc.2-windows-FULL.zip
+# LarpCity 1.2.6-rc.2 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | test
+c256d6e84dc21032c17211a8215af629c2996834a37bcfca2dc4c21df67deeed  larp-v1.2.6-rc.2-windows-UPDATE.zip
+# LarpCity v1.3.1-rc.3 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | test
+cb992ae9a72b8b2f34d681796bf3fdd59bf88f9ea70cad04a57653709dac1081  bin\larp.exe (Win NVIDIA)
+# LarpCity v1.3.1-amd-rc.3 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | test
+eb418aaace1bd9c9b9ed25cd9a9465422b657ffc5d06d4134a32d69d6d3804a8  larp-v1.3.1-amd-rc.3-windows-amd-FULL.zip
+# LarpCity v1.3.1-amd-rc.3 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | test
+719b798ab20010e1ebfdebb7470962d215ee1d2bf15016a155f549ca9cc6519e  larp-v1.3.1-amd-rc.3-windows-amd-UPDATE.zip
+# LarpCity v1.3.1-amd-rc.3 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | test
+3a8cd33b357541fffb2439e2cd5fe3ba1356b9516d1e7be224f5bebe9f257a1f  bin\larp.exe (Win AMD)
+# LarpCity v1.3.1-arc-rc.3 | github.com/larpcity/larp (git.larpcity.xyz stops at rc.4) | size N/A | test
+bc00945630e38b42316d289fdc28b818c9a7088819606006b539b5f6e742a612  larp-v1.3.1-arc-rc.3-windows-arc-FULL.zip
+# LarpCity Neo neo-t5 | larpcity/larpcity-neo | 135010442 B | test
+a2b02ad4a638063cc1c4cf64f66d390b1876a9c8ff938217944cda28d0660c8c  larpcity-neo-t5-windows-nvidia-FULL.zip
+# LarpCity Neo neo-t5 | larpcity/larpcity-neo | 135609027 B | test
+5fd86bc89bfa03c4151efff859132ab16c86389a36959fbbb793615f363cf90c  larpcity-neo-t5-windows-amd-FULL.zip
+# LarpCity Neo neo-t4 | larpcity/larpcity-neo | 135597889 B | test
+65bb65315dfeb11736e8d441310bdd04facfc5405642824b8bb7cf6626b0d543  larpcity-neo-t4-windows-amd-FULL.zip
+# LarpCity Neo neo-t4 | larpcity/larpcity-neo | 134997428 B | test
+aca7d10a110ced46c0ef817930f9b529915a187ece801ef1218a5e0d2e1ec8fa  larpcity-neo-t4-windows-nvidia-FULL.zip
+# LarpCity Neo neo-t3 | larpcity/larpcity-neo | 135196996 B | test
+6acdd0eecf349742775641815c20a0acc432c48dc2727034b81b29d9f9660d44  larpcity-neo-t3-windows-amd-FULL.zip
+# LarpCity Neo neo-t3 | larpcity/larpcity-neo | 134597389 B | test
+6c94bba536da541619be0c0c1b0ea2ed428365c8206d48c0dba5a293be39ac10  larpcity-neo-t3-windows-nvidia-FULL.zip
+# VODKA v0.5.5 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | size N/A | stable
+19043e468089703b21f64eff8963138685ce194f60ef6ed1f82b6b791fe1e037  vodka.exe (inside v0.5.5 zip)
+# VODKA v0.5.5 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 17181336 B | stable
+a7d809ff99f24631cb1c5fc1fb583a1cd3e889ec0c46d1b867d0f00262e7e1f8  vodka-win64.zip
+# VODKA v0.5.4 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 17200059 B | stable
+390db9da2c6b7a8dfd61b92788b3648462d8c8716c157499d5423fb32dea4381  vodka-win64.zip
+# VODKA v0.5.3 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 17181020 B | stable
+4ad6612ed02a2d1de852102e0a27a810c59111c1bea5e6054291c4be5c01d60d  vodka-win64.zip
+# VODKA v0.5.2 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 17154694 B | stable
+659a120aa4ff25b19b3583ebfadd97192c55f950f0a72569b39c22de8cc32a91  vodka-win64.zip
+# VODKA v0.5.1 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 17114770 B | stable
+0be69a9f84609f14d2aee8b662e4fee0d05d08e6796649ca66f8e83b2268f13f  vodka-win64.zip
+# VODKA v0.5.0 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 17114404 B | stable
+c62b6fdf73f6766963241c9411a66955a4be7e4f88a0cf7535489ae99906f839  vodka-win64.zip
+# VODKA v0.4.15 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 16952918 B | stable
+d28c5b079406cd8a0d933fdbe1c2e3a8fa865bc2c17d693f932375cec6dd6ac0  vodka-win64.zip
+# VODKA v0.4.14 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 16792052 B | stable
+823c48236a1b2f9ca13b171c555b5b853c9e998c6464626e296606fa67a9c212  vodka-win64.zip
+# VODKA v0.4.13 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 16677361 B | stable
+f34f1bce2cd7d70593319d167e9b0dd4cc19ceaefa3571d49d6287328d90371e  vodka-win64.zip
+# VODKA v0.4.12 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 16658600 B | stable
+dde54407160c84a445743cd5e81c9eb3dce69c1e102d58a2e65d5bcea242ddfb  vodka-win64.zip
+# VODKA v0.4.11 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 16562079 B | stable
+3b7ef56f4de175e5ccc048ba7c2f4e025895cb865e7e506df22914191f85add4  vodka-win64.zip
+# VODKA v0.4.10 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 16562394 B | stable
+37ee721040524e97099d3a8d342c80e15d982ca7596f94f6551f2c2b8c64dccf  vodka-win64.zip
+# VODKA v0.4.9 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 16558522 B | stable
+930785cb130392544c07d5c79f5671357f8eee38cd4a40d8c9a550950abe8784  vodka-win64.zip
+# VODKA v0.4.8 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 16625206 B | stable
+a06323f5fa07f866b457986d39191c236681e487f4405890ff320291846fa48e  vodka-win64.zip
+# VODKA v0.4.7 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 16618129 B | stable
+398c23b87e817030b23dfbcf8bfe768d559ada7a3b859c88d93623a6f74e88a1  vodka-win64.zip
+# VODKA v0.4.0 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 16204929 B | stable
+092d9faeffbd15751caac42f5576559e9bd9c6c972edebd83fa67a5af8a5a960  vodka-win64.zip
+# VODKA v0.3.0 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 16150540 B | stable
+a1706abf1f4d66ea9ee6444c77990009c9dd6ce3d50066908cfc75b4493d917a  vodka-win64.zip
+# VODKA v0.1.0 | skuza-oss/vodka (failover: git.gtahub.st/skuza/vodka) | 15530824 B | stable
+2e0d72b3d39cd5ca08ecfaf48a352b70a501048d3d64393fad87a8300dcf8568  vodka-win64.zip
+# Darner v2026.12.10.05 | git.gtahub.st/TrustNo1/Darner (mirror: tyr0nsur/Darner) | 40531968 B | stable
+35da4fd34f69c887f06f90761b33bb1f1f202c4b035e585341f2506259beb26e  darner.exe
+# Darner v2026.12.10.04 | git.gtahub.st/TrustNo1/Darner (mirror: tyr0nsur/Darner) | 40583680 B | stable
+f5902db3d96ac9ce14cef42b3479cdee137569864d8cd218bc8a276d4c00442a  darner.exe
+# Darner v2026.12.10.03 | git.gtahub.st/TrustNo1/Darner (mirror: tyr0nsur/Darner) | 35544576 B | stable
+d4b51e53bddc52d00da09a93d079a7566c96d3e761662709b0e6b94a62cde7d1  darner.exe
+# Darner v2026.12.10.02 | git.gtahub.st/TrustNo1/Darner (mirror: tyr0nsur/Darner) | 35515392 B | stable
+6a52b3bba547664dc70afbacca55a2f85858c68a576ef57605704a5290d4fc03  darner.exe
+# Darner v2026.12.10.01 | git.gtahub.st/TrustNo1/Darner (mirror: tyr0nsur/Darner) | 21142528 B | stable
+8034e01d5d16e2641e86eef4737185c650ce79ec8999bab805db58b555afccc3  darner.exe
+# Darner v2026.12.08.01 | git.gtahub.st/TrustNo1/Darner (mirror: tyr0nsur/Darner) | 31400960 B | stable
+8af09ac299e4fe8caacf60412d71be3bdf0c466f5cd5feb7322bdd54771e25c3  darner.exe
+# Darner v2026.12.04.01 | git.gtahub.st/TrustNo1/Darner (mirror: tyr0nsur/Darner) | 21650432 B | stable
+21882f3e20f6462fb3d7ebfad295f9defde65593789289eb0adaaf88ff026669  darner.exe
+# Darner v2026.12.03.02 | git.gtahub.st/TrustNo1/Darner (mirror: tyr0nsur/Darner) | 21150720 B | stable
+907ce3eacef1598ffe90f0634e7bae85832a5193a38dc83abc8b79356eaed973  darner.exe
+# LARP-AMD amd-4.6.1 | iceboerg00/larp-amd | 127027971 B | stable
+6038e5e303c7c490bf4d4977410b5cc571e04837583ec04da2988203399d797d  larp-amd-4.6.1.zip
+# LARP-AMD amd-4.6 | iceboerg00/larp-amd | 127010396 B | stable
+a8f9c2b57d41147a440cc2aa4217c815f78dd9d48d56d27da0259304f5351a1b  larp-amd-4.6.zip
+# LARP-AMD v2026.12.06-amd-4.5.1 | iceboerg00/larp-amd | 126979730 B | stable
+4e53c149008976c042e50523ddd2226dab8c53d5c9bbee5860608b21efe314fe  larp-amd-fix-4.5.1.zip
+# LARP-AMD v2026.12.06-amd-4.5.1 | iceboerg00/larp-amd | 14034944 B | stable
+09f1ae5ad4a386220bff1f63d5ab7361912b561a05165b561e23d414a45e3294  larp.exe
+# LARP-AMD v2026.12.06-amd-4.5 | iceboerg00/larp-amd | 126960020 B | stable
+58b219c8e1c6bfff7189a6e9879d1ed5ea542363b9e1d7e1b98ae68b43010053  larp-amd-fix-4.5.zip
+# LARP-AMD v2026.12.06-amd-4.5 | iceboerg00/larp-amd | 14002688 B | stable
+3cf14f8ad5fe8cc4bb0b3041269dea35b496f01fd5a75251025cfcb551e45ac3  larp.exe
+# LARP-AMD v2026.12.06-amd-4.3-test1 | iceboerg00/larp-amd | 127221575 B | test
+5272742572eadba127b9ecc84f1267f99f1010896eb9a28848a15554e1aded09  larp-amd-fix-4.3-test1.zip
+# LARP-AMD v2026.12.06-amd-4.3-test1 | iceboerg00/larp-amd | 15343104 B | test
+09e72aa85216db3e745b949cbb0013556e6f14bedcee9b00034364cb7533d1a1  larp.exe
+# AmericasLauncher v2.7.1 | isaac-btw/AmericasLauncher | 69792747 B | stable
+f19eff568e1aa35cae75856ad11492efa537ba39610962353fcdb3c0fe53ae89  AmericasLauncher-v2.7.1-win-x64.zip
+# AmericasLauncher v2.7.0 | isaac-btw/AmericasLauncher | 69792828 B | stable
+263cff9c7a8d6e6ff69d9a82a1dc0b07ce08460bc83c51a41b4e754f3f3485ca  AmericasLauncher-v2.7.0-win-x64.zip
+# AmericasLauncher v2.6.12 | isaac-btw/AmericasLauncher | 69794443 B | stable
+e3a79fd6cd7d64badfacb16547813f2b501ab2229aa1a8687303c443fa03453f  AmericasLauncher-v2.6.12-win-x64.zip
+# AmericasLauncher v2.6.11 | isaac-btw/AmericasLauncher | 69794467 B | stable
+a04b76587923b9c5ffb40d04bd4f671a690b2ad5379d7909f0ae511d62703099  AmericasLauncher-v2.6.11-win-x64.zip
+# AmericasLauncher v2.6.9 | isaac-btw/AmericasLauncher | 69796136 B | stable
+684130144778e69644227b23dee3f62df8539f09c268cc01fcf2cad888fb3905  AmericasLauncher-v2.6.9-win-x64.zip
+# AmericasLauncher v2.6.8 | isaac-btw/AmericasLauncher | 69796985 B | stable
+54d0cfc2ec41e1a95c8159d0d2fde581e872585d684c6cb74f836c1edd312eca  AmericasLauncher-v2.6.8-win-x64.zip
+# AmericasLauncher v2.6.7 | isaac-btw/AmericasLauncher | 69694307 B | stable
+7472964874d401dfb75f9590c31ae6744f5dfa6bdd28797eb7bc031c79870203  AmericasLauncher-v2.6.7-win-x64.zip
+# AmericasLauncher v2.6.0 | isaac-btw/AmericasLauncher | 69451230 B | stable
+471a02d1a454bf1756aeaee5b76dc917b5697fb5152c398ce01421a1dd8cb0c0  AmericasLauncher-v2.6.0-win-x64.zip
+# AmericasLauncher v2.5.5 | isaac-btw/AmericasLauncher | 69454228 B | stable
+8e21ceb4d31adb9accf899ea1bb54e246d83b6979cd22c3cc5358a27cb8180b6  AmericasLauncher-v2.5.5-win-x64.zip
+# XSEmu v0.7.4 | zortos293/XSEmu | 33294840 B | stable
+d1ce506efb1f4385f2eab51c38842216e154b3f3f0fba717dbd41d676714d13f  XSEmuLauncher-linux-x86_64.AppImage
+# XSEmu v0.7.4 | zortos293/XSEmu | 46558191 B | stable
+47d6ffc42cdef1bc2d64456502b7d1a6547cfa38f55da73bb87b2b401fd8f94b  XSEmuLauncher-windows.zip
+# XSEmu v0.7.3 | zortos293/XSEmu | 33278456 B | stable
+bb53bdd8d58e7136af7b37d53411772c9493f0cde5171a944a07b4c446705188  XSEmuLauncher-linux-x86_64.AppImage
+# XSEmu v0.7.3 | zortos293/XSEmu | 46540532 B | stable
+b864abe1283af23519f695eb573067e157aae338efc66616d070fa61d1b1a0fe  XSEmuLauncher-windows.zip
+# XSEmu v0.7.2 | zortos293/XSEmu | 33241592 B | stable
+b12fb789af874d78e07521b38e5473379d06596bf7f803a07772047f0892b52f  XSEmuLauncher-linux-x86_64.AppImage
+# XSEmu v0.7.2 | zortos293/XSEmu | 46499828 B | stable
+b5ce7dca7e54797508f105fe12d6ba9ebe893d40c7a82b4b9bcab48837559381  XSEmuLauncher-windows.zip
+# XSEmu v0.7.1 | zortos293/XSEmu | 33217016 B | stable
+e805f92990a2d714462b2d13b51ab54d17d0e145bd6d607baba897e65ed0903c  XSEmuLauncher-linux-x86_64.AppImage
+# XSEmu v0.7.1 | zortos293/XSEmu | 46476766 B | stable
+d999261048b97f51fc92df6dafc2af5c51ba6c0d102dbbd9eddd52c4a71171b7  XSEmuLauncher-windows.zip
+# ReVIctory v0.10.0 | ReTerryDavis/ReVIctory | 117436928 B | stable
+955fbc6d09db554c47140f6d6755d3d81e99d77a9b0d45dc5584ff1dde7aa872  victory.exe
+# ReVIctory v0.9.0 | ReTerryDavis/ReVIctory | 116799488 B | stable
+c02fc50ac836b144218b325d884b6ee6c774a489523c91ae9a434e77d115503d  victory.exe
+# ReVIctory v0.8.0 | ReTerryDavis/ReVIctory | 116701184 B | stable
+984fe72b51bb6b316f85092a7ab625b0adf988777dde36de897924da88743349  victory.exe
+# ReVictory-RDNA3 v3.8.1 | VGLALALA/ReVictory-RDNA3 | 135375533 B | stable
+ba75e1a850c04a42b6864fc46a92231a513faf9bb2e5458729796aef855b0512  ReVictory-RDNA3-Setup.zip
+# ReVictory-RDNA3 v3.8.1 | VGLALALA/ReVictory-RDNA3 | 151300608 B | stable
+88a67cd5b9c04a9feaf2f066308cc83d6c25e7b0f532208644332c9d2cb9a72e  ReVictory-RDNA3.exe
+# ReVictory-RDNA3 v3.8 | VGLALALA/ReVictory-RDNA3 | 135218768 B | stable
+d026c19162985eb7dbb9b24adb274be9007ff1eb11d1bbd8a2fe76c16daf8f2f  ReVictory-RDNA3-Setup.zip
+# ReVictory-RDNA3 v3.8 | VGLALALA/ReVictory-RDNA3 | 150902272 B | stable
+2fdd1da70cb28becafdb6b41eb503d29e8dea1c4d90f030205c9a6b80389c004  ReVictory-RDNA3.exe
+# ReVictory-RDNA3 v3.7 | VGLALALA/ReVictory-RDNA3 | 135213454 B | stable
+cf53c7019cf3d5f8a6ca66fa88f0a2d24b8b17bd1d268e035d1f3ef23e47af15  ReVictory-RDNA3-Setup.zip
+# ReVictory-RDNA3 v3.7 | VGLALALA/ReVictory-RDNA3 | 151021568 B | stable
+ac34f692929c3b0b1ea7166d32bed9288ac3e941a63282d8e2ff8a28e0b2a438  ReVictory-RDNA3.exe
+# Clancy v1.7.5 | ka1qux/clancy-larp | 22708341 B | stable
+9577c90a5d683fa9e12dbfce07d8e799d3afef7d8b1b80e25d7e9955d2912fcb  Clancy-1.7.5.zip
+# Clancy v1.7.4 | ka1qux/clancy-larp | 22624728 B | stable
+8df0ea62a3ae6c65b22558886b89111b346c46614ed919ba12a749507472c054  Clancy-1.7.4.zip
+# Clancy v1.7.3 | ka1qux/clancy-larp | 22559348 B | stable
+8096419a29a5084b4e2e5a0a05feeda187eca3830e8d2be3082bef7a44e4f9cc  Clancy-1.7.3.zip
+# Kerosene v0.10.2-alpha | ACDevkit/Kerosene | 3977108 B | stable
+09f676c91e06bfd9a51e638588f7f458307cdb94a07adc0d8b2ce0551d1b7c2b  Kerosene-0.10.2-alpha-larp.zip
+# Kerosene v0.10.2-alpha | ACDevkit/Kerosene | 2717730 B | stable
+4173dabc6f50dc09a37fb9697a74bf3dc4f87d42c29e592743bc9f3ae8f22930  Kerosene-0.10.2-alpha-victory-darner.zip
+# Kerosene v0.10.1-alpha | ACDevkit/Kerosene | 2720281 B | stable
+eae4d5c6810efa65087279b0241fba6a45cdfaa9b43cee0549d60d37d0fef537  Kerosene-0.10.1-alpha-larp.zip
+# Kerosene v0.10.1-alpha | ACDevkit/Kerosene | 2628676 B | stable
+cfe6988ff0fac7c214da30d61037bd97a295578b27a668cf10f91752321ee0a2  Kerosene-0.10.1-alpha-victory-darner.zip
+# Kerosene v0.10.0-alpha | ACDevkit/Kerosene | 2637402 B | stable
+f744fc508268ba6d8e7d875f1c4e5b081852be67b29f5144a224059421a824fc  Kerosene-0.10.0-alpha-larp.zip
+# Kerosene v0.10.0-alpha | ACDevkit/Kerosene | 2546750 B | stable
+53eef5e41dd450153a7a5a76f8d356d0796dfa7ef14027c61477dce96da18eac  Kerosene-0.10.0-alpha-victory-darner.zip
+# DelusionFix v2.0.0-experimental.1 | DelusionalWizard/DelusionFix | 11315515 B | test
+8dbb975e7e52c54a77a4e000f62c5777cb0195a427c687c83ca445a0db2833d3  Delusion.zip
+# VIctory-xmem xmemlauncher-latest | lobomfz/VIctory-xmem | 136264 B | stable
+50b55496dc20dd848f3799f140dcce97aeeffc504cc704162a037384b21bbb18  xmemlauncher-x86_64.flatpak
