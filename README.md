@@ -2,9 +2,9 @@
 
 > **Compliance Notice:** This repository contains **0 game files, 0 copyrighted assets, 0 binary mirrors, and 0 repacks — read-only metadata and cryptographic checksums only.** Independent public-record tracker; not affiliated with Rockstar Games or Take-Two Interactive.
 
-Public, machine-readable open-data mirror maintained by **[GTA 6 PC Port Status](https://gta6pcportstatus.com/)** (**v29**, snapshot updated **2026-12-18**):
+Public, machine-readable open-data mirror maintained by **[GTA 6 PC Port Status](https://gta6pcportstatus.com/)** (**v30**, snapshot updated **2026-12-18**):
 
-- **`433` unique SHA-256 digests** (`413` verified official & community-pinned releases [`326` stable, `84` test, `3` community-pinned via XSEmu] + **`20` confirmed spoofed malware/impostor blocklist hashes** + **`2` fileless `.github` Org decoys**) + Xbox Series `1.0.2.1` BLAKE3 reference digest
+- **`434` unique SHA-256 digests** (`414` verified official & community-pinned releases [`327` stable, `84` test, `3` community-pinned via XSEmu] + **`20` confirmed spoofed malware/impostor blocklist hashes** + **`2` fileless `.github` Org decoys**) + Xbox Series `1.0.2.1` BLAKE3 reference digest
 - **`34` tracked projects** (`8` live `HTTP 200` port repos [noting `Broadside-RT` officially unmaintained Dec 12] + `5` live `HTTP 200` non-port tools, `14` DMCA `HTTP 451`, `7` offline/removed `HTTP 404` across `23` Take-Two DMCA notices disabling `~15,600+` GitHub repositories through Wave 4)
 - **`20` crash & exit-code diagnostic signatures** (including `-529697949` / `0xE06D7363` C++ unhandled exception, Frame 0 `0x80000003` / `LARP_ALLOW_NO_RT=1` / `DelusionFix` / MiniXS RT-ON, `crashes.log` `+0x...` offsets, DXGI GPU faults & PowerShell checks)
 - **RSS 2.0 feed** (`feed.xml`) combining all 23 telemetry changelog milestones and 4 investigative news dispatches (complementing the live on-site dispatch feed at [https://gta6pcportstatus.com/rss.xml](https://gta6pcportstatus.com/rss.xml))
@@ -18,16 +18,16 @@ Use the zero-upload browser tools on **[gta6pcportstatus.com](https://gta6pcport
 | Tool / Section | Canonical URL | What It Does |
 | :--- | :--- | :--- |
 | **Live Dual-Track Status Board** | [https://gta6pcportstatus.com/](https://gta6pcportstatus.com/) | Official Rockstar PC status (`NOT ANNOUNCED`) + live 34-project HTTP/DMCA tracker (`Stage 4 of 6`, Wave 4 synced) |
-| **Browser-Local SHA-256 Verifier & Scam Check** | [https://gta6pcportstatus.com/scam-check/](https://gta6pcportstatus.com/scam-check/) | Drag-and-drop WebCrypto SHA-256 file & URL/repo/PowerShell verifier (`0` bytes uploaded) across `413` official + `20` malware hashes (`433` total) + `2` `.github` decoys |
+| **Browser-Local SHA-256 Verifier & Scam Check** | [https://gta6pcportstatus.com/scam-check/](https://gta6pcportstatus.com/scam-check/) | Drag-and-drop WebCrypto SHA-256 file & URL/repo/PowerShell verifier (`0` bytes uploaded) across `414` official + `20` malware hashes (`434` total) + `2` `.github` decoys |
 | **Exit-Code & `crashes.log` Decoder** | [https://gta6pcportstatus.com/crash-fixes/](https://gta6pcportstatus.com/crash-fixes/) | Filter all `20` signed exit codes (`-529697949`, `-2005270523`, `-1073741819`, `-1073740791`, `Exit 78`, `LARP_ALLOW_NO_RT=1`) & hex offsets |
 | **WebGL GPU Auto-Detect & Console Parity Checker** | [https://gta6pcportstatus.com/pc-requirements/](https://gta6pcportstatus.com/pc-requirements/) | Local WebGL GPU auto-detect (`0` bytes uploaded), PS5 / Series X\|S / PS5 Pro hardware parity & runner picker (VODKA v0.7.7, Clancy v1.9.9, Vodka Legacy v0.8.8) |
 | **13-Runner Side-by-Side Build Comparator** | [https://gta6pcportstatus.com/compare/](https://gta6pcportstatus.com/compare/) | Compare VODKA v0.7.7, Clancy v1.9.9, JAXE v2026.12.18.7, Gimzzy V5-1, Darner v2026.12.17.01 (Gitea), archived LarpCity / MiniXS / Whiskey & more |
 | **Take-Two DMCA Takedown Log** | [https://gta6pcportstatus.com/dmca-takedowns/](https://gta6pcportstatus.com/dmca-takedowns/) | Wave 1–4 GitHub filings (`23` notices / `~15,600+` disabled repos incl. `2026-12-15-take-two.md`), off-GitHub Gitea survivors & live status |
 
-### Key v29 / Wave 4 Highlights (Dec 18, 2026)
+### Key v30 / Wave 4 Highlights (Dec 18, 2026)
 - **[VODKA v0.7.7](https://gta6pcportstatus.com/projects/vodka/)** (`13,481★`, `skuza-oss/vodka`) — Live `HTTP 200`; triggers one-time VSH5 shader/pipeline rebuild; paired with `vodka-rdna v1.4.2-pre.3` / `v1.4.1` (`556★` + Gitea mirror) & `tequila v0.3.0` (`209★`).
 - **[Clancy (`clancy-larp`) v1.9.9](https://gta6pcportstatus.com/projects/clancy-larp/)** (`465★`, `ka1qux/clancy-larp`) — Live `HTTP 200`; Win + Linux multi-GPU LARP fork (NVIDIA one-time shader re-translate); `motherforge/mothercore` (`26★`) flagged as attribution-stripped clone.
-- **[JAXE v2026.12.18.7](https://gta6pcportstatus.com/projects/jaxe/)** (`29★`, `git.gtahub.st/MrEikka/jaxe`) — Off-GitHub Gitea `HTTP 200` (`97.85 MB`, `#160` RX 7000/9000 damage crash fix); author ships 0 checksum sidecars (`v2026.12.18.5` & XSEmu-pinned `v2026.12.16.1` / `v2026.12.12.2` indexed in ledger).
+- **[JAXE v2026.12.18.7](https://gta6pcportstatus.com/projects/jaxe/)** (`29★`, `git.gtahub.st/MrEikka/jaxe`) — Off-GitHub Gitea `HTTP 200` (`97.85 MB`, `#160` RX 7000/9000 damage crash fix); author ships 0 checksum sidecars (automated patrol `v2026.12.18.7`, `v2026.12.18.5` & XSEmu-pinned `v2026.12.16.1` / `v2026.12.12.2` indexed in ledger).
 - **[Gimzzy V5-1](https://gta6pcportstatus.com/projects/gimzzy/)** (`19★`, `git.gtahub.st/gimzzy/GimzzyLarp`) — Off-GitHub Gitea `HTTP 200` (`238.39 MB`, flicker/FG/F10 freeze fixes; XSEmu-audited `V4.8` digest in ledger).
 - **[VIctory-RX580 v0.3.5](https://gta6pcportstatus.com/projects/victory-rx580/)** (`335★`, `bymsec/victory-rx580`) & **Vodka Legacy (NoMesh) `v0.8.8`** (`263★`, `cgz12345/vodka-legacy`, formerly `larp-nomesh-patch`) — Legacy non-mesh GPU forks (`v0.8.6`–`v0.8.8` added to ledger).
 - **[Darner v2026.12.17.01](https://gta6pcportstatus.com/projects/darner/)** (`tyr0nsur/Darner` GitHub `HTTP 451` Wave 4; claimed Gitea `git.gtahub.st/TrustNo1/Darner` `216★` `HTTP 200`, `48.78 MB` after unbundling `nvngx_dlssnr.dll`).
@@ -85,7 +85,7 @@ Use the zero-upload browser tools on **[gta6pcportstatus.com](https://gta6pcport
 ### 1. Offline Python CLI (Zero Dependencies)
 
 ```bash
-# Inspect ledger totals and verify uniqueness (413 official + 20 malware = 433 + 2 decoys)
+# Inspect ledger totals and verify uniqueness (414 official + 20 malware = 434 + 2 decoys)
 python3 scripts/verify_hash.py --stats
 
 # Verify a local file directly against data/sha256-ledger.json
@@ -115,7 +115,7 @@ Prefer zero-install drag-and-drop verification? Drop any file into **[gta6pcport
 
 ## Featured Latest Official Release Checksums
 
-All **`413`** official & community-pinned digests (`326` stable + `84` test + `3` community-pinned across tracked projects, forks, launchers & utilities) live in [`data/sha256-ledger.json`](data/sha256-ledger.json) and [`SHA256SUMS.txt`](SHA256SUMS.txt).
+All **`414`** official & community-pinned digests (`327` stable + `84` test + `3` community-pinned across tracked projects, forks, launchers & utilities) live in [`data/sha256-ledger.json`](data/sha256-ledger.json) and [`SHA256SUMS.txt`](SHA256SUMS.txt).
 
 | Project | Release Tag | Filename | Bytes | Official SHA-256 |
 | :--- | :--- | :--- | ---: | :--- |
@@ -125,6 +125,7 @@ All **`413`** official & community-pinned digests (`326` stable + `84` test + `3
 | [VODKA-RDNA](https://gta6pcportstatus.com/projects/vodka/) | `v1.4.1` | `vodka-rdna-win64.zip` | 12,778,765 B | `c3e189d847b7343b54243db480b13e946f72a5fd5fd2c24f9510c5457277e9f1` |
 | [Clancy](https://gta6pcportstatus.com/projects/clancy-larp/) | `v1.9.9` | `Clancy-1.9.9.zip` | 26,133,033 B | `2c917de338a0e7c9a37458e24c138e0b163524e58e12a195a7de92cc79c855c5` |
 | [Tequila](https://gta6pcportstatus.com/projects/vodka/) | `v0.3.0` | `tequila-win64.zip` | 19,448,044 B | `494ddccdd5665491e39e94e85629bf83e1e6904dab33a7e0827359a9289d6553` |
+| [JAXE](https://gta6pcportstatus.com/projects/jaxe/) | `v2026.12.18.7` | `jaxe-v2026.12.18.7.zip` | 97,853,717 B | `df722f61fd84e17ca29054f87da04341552135930f2aabcb1ea277ed133725b8` |
 | [JAXE](https://gta6pcportstatus.com/projects/jaxe/) | `v2026.12.18.5` *(superseded by `v2026.12.18.7`)* | `jaxe-v2026.12.18.5.zip` | 97,850,489 B | `d2ad8d796c36f3e7dafe1602217122a83ffbedfad89f2a33bd5ee0118f5abd35` |
 | [JAXE](https://gta6pcportstatus.com/projects/jaxe/) | `v2026.12.16.1` *(XSEmu #740 pin)* | `jaxe-v2026.12.16.1.zip` | 96,878,260 B | `c3384b1e1b418d5c8d24adb4b50ae6db98e4bd68b1e152e41361f7816a91c9b3` |
 | [GIMZZY](https://gta6pcportstatus.com/projects/gimzzy/) | `V4.8` *(XSEmu-audited)* | `GimzzyLarpV4.8.zip` | 235,390,282 B | `34ad1ef250492efd21a52eae10505f6fa9bf8a06df4bb361aad55a563b0994c4` |
@@ -190,8 +191,8 @@ Summary: **`8` live port repos + `5` live non-port tools (`HTTP 200`), `14` DMCA
 
 | File | Description | Raw Endpoint |
 | :--- | :--- | :--- |
-| [`data/sha256-ledger.json`](data/sha256-ledger.json) | `413` official/community-pinned + `20` malware blocklist (`433` total) SHA-256 digests + `2` `.github` decoys + Xbox `1.0.2.1` BLAKE3 | [Raw JSON](https://raw.githubusercontent.com/czdtech/gta6-pc-port-checksums/main/data/sha256-ledger.json) |
-| [`SHA256SUMS.txt`](SHA256SUMS.txt) | Standard `sha256sum`-compatible text ledger of all `413` verified official & community-pinned digests | [Raw Text](https://raw.githubusercontent.com/czdtech/gta6-pc-port-checksums/main/SHA256SUMS.txt) |
+| [`data/sha256-ledger.json`](data/sha256-ledger.json) | `414` official/community-pinned + `20` malware blocklist (`434` total) SHA-256 digests + `2` `.github` decoys + Xbox `1.0.2.1` BLAKE3 | [Raw JSON](https://raw.githubusercontent.com/czdtech/gta6-pc-port-checksums/main/data/sha256-ledger.json) |
+| [`SHA256SUMS.txt`](SHA256SUMS.txt) | Standard `sha256sum`-compatible text ledger of all `414` verified official & community-pinned digests | [Raw Text](https://raw.githubusercontent.com/czdtech/gta6-pc-port-checksums/main/SHA256SUMS.txt) |
 | [`data/projects-status.json`](data/projects-status.json) | All `34` tracked projects (`8` live ports, `5` live tools, `14` DMCA, `7` offline), Wave 4 HTTP/DMCA states & canonical backlinks | [Raw JSON](https://raw.githubusercontent.com/czdtech/gta6-pc-port-checksums/main/data/projects-status.json) |
 | [`data/exit-codes.json`](data/exit-codes.json) | All `20` crash/exit-code diagnostics (`-529697949`, `0x80000003` Frame 0, `crashes.log` offsets & PowerShell commands) | [Raw JSON](https://raw.githubusercontent.com/czdtech/gta6-pc-port-checksums/main/data/exit-codes.json) |
 | [`feed.xml`](feed.xml) | Valid RSS 2.0 feed (all 23 changelog milestones + 4 news dispatches) | [Raw RSS 2.0](https://raw.githubusercontent.com/czdtech/gta6-pc-port-checksums/main/feed.xml) |

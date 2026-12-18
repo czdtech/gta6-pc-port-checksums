@@ -1,5 +1,5 @@
-# GTA 6 PC Port Checksums — v29 Official Release Ledger (2026-12-18)
-# 413 verified official & community-pinned SHA-256 digests (0 game files, 0 malware).
+# GTA 6 PC Port Checksums — v30 Official Release Ledger (2026-12-18)
+# 414 verified official & community-pinned SHA-256 digests (0 game files, 0 malware).
 # Confirmed malware blocklist (20 hashes) & 2 .github decoys are tracked separately in data/sha256-ledger.json.
 
 # VODKA v0.7.7 | skuza-oss/vodka | 24205186 B | stable
@@ -26,6 +26,8 @@ ffe26dffeab0b7d89740ae6cce684645bef7d5b07c057fdec60a197454d7ab06  Kerosene-0.13.
 23f47ea148998c00facc5593bb44cc3819a31c8080562b70c0725e734e8d7a17  SaveGarage-1.64.0-windows-x64.zip
 # Save Garage v1.64.0 | NotHGM/save-garage | 83215387 B | stable
 c53fcfedc81a19a01e627e65fd4099afddd9c24db41460376b9191c482acb2ed  SaveGarage-1.64.0-windows-x64-setup.exe
+# JAXE v2026.12.18.7 | git.gtahub.st/MrEikka/jaxe | 97853717 B | stable
+df722f61fd84e17ca29054f87da04341552135930f2aabcb1ea277ed133725b8  jaxe-v2026.12.18.7.zip
 # JAXE v2026.12.18.5 | git.gtahub.st/MrEikka/jaxe | 97850489 B | stable
 d2ad8d796c36f3e7dafe1602217122a83ffbedfad89f2a33bd5ee0118f5abd35  jaxe-v2026.12.18.5.zip
 # VODKA v0.7.6 | skuza-oss/vodka | 20368307 B | stable

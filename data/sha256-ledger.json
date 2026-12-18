@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
   "updated_at": "2026-12-18",
-  "dataset_version": "v29",
+  "dataset_version": "v30",
   "source_url": "https://gta6pcportstatus.com/scam-check/",
   "interactive_verifier_url": "https://gta6pcportstatus.com/scam-check/#interactive-tool",
   "larpcity_verifier_url": "https://gta6pcportstatus.com/larpcity/#interactive-tool",
   "policy": "Read-only cryptographic digests and release metadata only. Zero game files, zero copyrighted assets, zero binary mirrors, zero repacks.",
   "counts": {
-    "total": 433,
-    "official": 413,
+    "total": 434,
+    "official": 414,
     "malware_blocklist": 20,
-    "official_stable": 326,
+    "official_stable": 327,
     "official_test": 84,
     "official_community": 3,
     "fileless_github_decoys": 2
@@ -174,6 +174,18 @@
       "channel": "stable",
       "note": "Official Save Garage v1.64.0 Windows installer (750 stars, Dec 17-18, 2026; NOT a port)",
       "verify_url": "https://gta6pcportstatus.com/save-file-location/"
+    },
+    {
+      "sha256": "df722f61fd84e17ca29054f87da04341552135930f2aabcb1ea277ed133725b8",
+      "project": "JAXE",
+      "source_repo": "git.gtahub.st/MrEikka/jaxe",
+      "tag": "v2026.12.18.7",
+      "filename": "jaxe-v2026.12.18.7.zip",
+      "bytes": 97853717,
+      "status": "official",
+      "channel": "stable",
+      "note": "Off-GitHub Gitea JAXE v2026.12.18.7 release (Dec 18, #160 damage crash fix; digest from automated patrol of the Gitea release asset)",
+      "verify_url": "https://gta6pcportstatus.com/projects/jaxe/"
     },
     {
       "sha256": "d2ad8d796c36f3e7dafe1602217122a83ffbedfad89f2a33bd5ee0118f5abd35",
